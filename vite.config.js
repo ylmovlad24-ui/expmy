@@ -6,7 +6,6 @@ export default defineConfig({
     outDir: 'dist',
     sourcemap: false,
     minify: 'terser',
-    cssCodeSplit: false,
     rollupOptions: {
       input: {
         main: 'assets/css/main.css',

@@ -7,8 +7,6 @@
 
     <!-- Desktop Navigation -->
     <nav class="header__nav" aria-label="Основная навигация">
-      <!-- Главная -->
-      <a href="/" class="header__nav-link" data-page="home">Главная</a>
 
       <!-- Экспертизы — Mega Menu -->
       <div class="header__nav-dropdown" data-dropdown="expertizy">
@@ -80,45 +78,11 @@
         </div>
       </div>
 
-
-      <!-- Форматы — Dropdown -->
-      <div class="header__nav-dropdown header__nav-dropdown--simple" data-dropdown="formats">
-        <button class="header__nav-link header__nav-link--dropdown" aria-expanded="false" aria-controls="dropdown-formats">
-          Форматы
-          <svg class="header__nav-arrow" viewBox="0 0 12 8" fill="none">
-            <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-        <div class="header__simple-menu" id="dropdown-formats" role="menu">
-          <a href="/sudebnaya/" class="header__simple-menu__item" role="menuitem">
-            <span class="header__simple-menu__icon">??</span>
-            <span>
-              <span class="header__simple-menu__title">Судебная</span>
-              <span class="header__simple-menu__desc">Для суда</span>
-            </span>
-          </a>
-          <a href="/vnesudebnaya/" class="header__simple-menu__item" role="menuitem">
-            <span class="header__simple-menu__icon">??</span>
-            <span>
-              <span class="header__simple-menu__title">Внесудебная</span>
-              <span class="header__simple-menu__desc">Для претензии</span>
-            </span>
-          </a>
-          <a href="/recenziya/" class="header__simple-menu__item" role="menuitem">
-            <span class="header__simple-menu__icon">??</span>
-            <span>
-              <span class="header__simple-menu__title">Рецензия</span>
-              <span class="header__simple-menu__desc">На чужое заключение</span>
-            </span>
-          </a>
-        </div>
-      </div>
+      <!-- Эксперты -->
+      <a href="/eksperty/" class="header__nav-link" data-page="experts">Эксперты</a>
 
       <!-- Цены -->
       <a href="/ceny/" class="header__nav-link" data-page="prices">Цены</a>
-
-      <!-- Кейсы -->
-      <a href="/keysy/" class="header__nav-link" data-page="cases">Кейсы</a>
 
       <!-- О компании — Dropdown -->
       <div class="header__nav-dropdown header__nav-dropdown--simple" data-dropdown="about">
@@ -174,9 +138,6 @@
   <!-- Mobile Menu Panel -->
   <div class="header__menu-panel">
     <nav class="header__menu-nav">
-      <!-- Главная -->
-      <a href="/" class="header__menu-link">Главная</a>
-
       <!-- Экспертизы -->
       <div class="header__menu-accordion">
         <button class="header__menu-accordion__toggle" aria-expanded="false">
@@ -193,24 +154,11 @@
         </div>
       </div>
 
-      <!-- Форматы -->
-      <div class="header__menu-accordion">
-        <button class="header__menu-accordion__toggle" aria-expanded="false">
-          <span>Форматы</span>
-          <svg class="header__menu-accordion__arrow" viewBox="0 0 12 8" fill="none">
-            <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-        <div class="header__menu-accordion__content">
-          <a href="/sudebnaya/" class="header__menu-accordion__item">Судебная</a>
-          <a href="/vnesudebnaya/" class="header__menu-accordion__item">Внесудебная</a>
-          <a href="/recenziya/" class="header__menu-accordion__item">Рецензия</a>
-        </div>
-      </div>
+      <!-- Эксперты -->
+      <a href="/eksperty/" class="header__menu-link">Эксперты</a>
 
       <!-- Прямые ссылки -->
       <a href="/ceny/" class="header__menu-link">Цены</a>
-      <a href="/keysy/" class="header__menu-link">Кейсы</a>
 
       <!-- О компании -->
       <div class="header__menu-accordion">
@@ -241,6 +189,3 @@
     </nav>
   </div>
 </header>
-
-
-

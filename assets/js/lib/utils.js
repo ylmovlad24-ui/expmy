@@ -1,15 +1,15 @@
 /**
  * Utility functions shared across modules
  */
-var AutoExpertUtils = (function () {
+const AutoExpertUtils = (function () {
   "use strict";
 
   function formatPrice(num) {
-    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " \u20BD";
   }
 
   function getCheckedValue(groupName) {
-    var el = document.querySelector('input[name="' + groupName + '"]:checked');
+    const el = document.querySelector('input[name="' + groupName + '"]:checked');
     return el ? el.value : null;
   }
 
@@ -17,12 +17,12 @@ var AutoExpertUtils = (function () {
    * Calculate price based on service, level and extras
    */
   function calculatePrice(pricing, serviceKey, levelKey, extraValues) {
-    var service = pricing.services[serviceKey];
-    if (!service) return null;
+    const service = pricing.services[serviceKey];
+    if (!service) {return null;}
 
-    var basePrice = service.levels[levelKey] || 0;
-    var total = basePrice;
-    var hasExtra = false;
+    const basePrice = service.levels[levelKey] || 0;
+    let total = basePrice;
+    let hasExtra = false;
 
     (extraValues || []).forEach(function (val) {
       hasExtra = true;

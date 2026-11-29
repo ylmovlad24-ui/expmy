@@ -5,28 +5,32 @@
 (function () {
   "use strict";
 
-  var globalClickHandler = null;
+  let globalClickHandler = null;
 
   function getBasePath() {
-    var path = window.location.pathname;
-    if (path === "/" || path === "/index.html") return "";
-    var segments = path.split("/").filter(function(s) { return s.length > 0; });
-    var result = "";
-    for (var i = 0; i < segments.length; i++) { result += "../"; }
+    const path = window.location.pathname;
+    if (path === "/" || path === "/index.html") {return "";}
+    const segments = path.split("/").filter(function (s) {
+      return s.length > 0;
+    });
+    let result = "";
+    for (let i = 0; i < segments.length; i++) {
+      result += "../";
+    }
     return result;
   }
 
   function loadComponent(filePath, containerId) {
-    var basePath = getBasePath();
-    var url = basePath + "components/" + filePath;
+    const basePath = getBasePath();
+    const url = basePath + "components/" + filePath;
 
     fetch(url)
       .then(function (response) {
-        if (!response.ok) throw new Error("Failed to load " + filePath);
+        if (!response.ok) {throw new Error("Failed to load " + filePath);}
         return response.text();
       })
       .then(function (html) {
-        var container = document.getElementById(containerId);
+        const container = document.getElementById(containerId);
         if (container) {
           container.innerHTML = html;
           adaptPathsForGitHubPages(container);
@@ -39,22 +43,22 @@
         }
       })
       .catch(function (error) {
-        console.warn("Component load error:", error);
+        console.error("[components] Component load error:", error);
       });
   }
 
   function adaptPathsForGitHubPages(container) {
-    var host = window.location.host;
-    if (host.indexOf("github.io") === -1) return;
+    const host = window.location.host;
+    if (host.indexOf("github.io") === -1) {return;}
 
-    var pathParts = window.location.pathname.split("/");
-    var repoName = pathParts[1];
-    if (!repoName) return;
+    const pathParts = window.location.pathname.split("/");
+    const repoName = pathParts[1];
+    if (!repoName) {return;}
 
-    var prefix = "/" + repoName + "/";
-    var allLinks = container.querySelectorAll("a[href]");
+    const prefix = "/" + repoName + "/";
+    const allLinks = container.querySelectorAll("a[href]");
     allLinks.forEach(function (link) {
-      var href = link.getAttribute("href");
+      const href = link.getAttribute("href");
       if (
         !href ||
         href.startsWith("tel:") ||
@@ -64,37 +68,37 @@
         href.startsWith("https://") ||
         href.startsWith("javascript:")
       )
-        return;
+        {return;}
 
       if (href.startsWith("/") && !href.startsWith("//")) {
-        var newHref = prefix + href.substring(1);
+        const newHref = prefix + href.substring(1);
         link.setAttribute("href", newHref);
       }
     });
   }
 
   function initHeader() {
-    var header = document.querySelector(".header");
-    if (!header) return;
+    const header = document.querySelector(".header");
+    if (!header) {return;}
 
     // Desktop mega-menu dropdowns — hover + click
-    var desktopToggles = header.querySelectorAll(".header__nav-link--dropdown");
+    const desktopToggles = header.querySelectorAll(".header__nav-link--dropdown");
     desktopToggles.forEach(function (toggle) {
       // Click to toggle
       toggle.addEventListener("click", function (e) {
         e.preventDefault();
         e.stopPropagation();
-        var dropdown = this.closest(".header__nav-dropdown");
-        if (!dropdown) return;
-        var menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
-        var isExpanded = this.getAttribute("aria-expanded") === "true";
+        const dropdown = this.closest(".header__nav-dropdown");
+        if (!dropdown) {return;}
+        const menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
+        const isExpanded = this.getAttribute("aria-expanded") === "true";
 
         header.querySelectorAll(".header__nav-dropdown").forEach(function (d) {
           if (d !== dropdown) {
-            var btn = d.querySelector(".header__nav-link--dropdown");
-            var m = d.querySelector(".header__mega-menu, .header__simple-menu");
-            if (btn) btn.setAttribute("aria-expanded", "false");
-            if (m) m.classList.remove("is-open");
+            const btn = d.querySelector(".header__nav-link--dropdown");
+            const m = d.querySelector(".header__mega-menu, .header__simple-menu");
+            if (btn) {btn.setAttribute("aria-expanded", "false");}
+            if (m) {m.classList.remove("is-open");}
           }
         });
 
@@ -103,28 +107,28 @@
       });
 
       // Hover to open
-      var dropdown = toggle.closest(".header__nav-dropdown");
+      const dropdown = toggle.closest(".header__nav-dropdown");
       if (dropdown) {
-        var closeTimeout = null;
-        var menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
+        let closeTimeout = null;
+        const menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
 
         function openMenu() {
           header.querySelectorAll(".header__nav-dropdown").forEach(function (d) {
-            var btn = d.querySelector(".header__nav-link--dropdown");
-            var m = d.querySelector(".header__mega-menu, .header__simple-menu");
-            if (btn) btn.setAttribute("aria-expanded", "false");
-            if (m) m.classList.remove("is-open");
+            const btn = d.querySelector(".header__nav-link--dropdown");
+            const m = d.querySelector(".header__mega-menu, .header__simple-menu");
+            if (btn) {btn.setAttribute("aria-expanded", "false");}
+            if (m) {m.classList.remove("is-open");}
           });
           toggle.setAttribute("aria-expanded", "true");
-          if (menu) menu.classList.add("is-open");
+          if (menu) {menu.classList.add("is-open");}
         }
 
         function closeMenu() {
           header.querySelectorAll(".header__nav-dropdown").forEach(function (d) {
-            var btn = d.querySelector(".header__nav-link--dropdown");
-            var m = d.querySelector(".header__mega-menu, .header__simple-menu");
-            if (btn) btn.setAttribute("aria-expanded", "false");
-            if (m) m.classList.remove("is-open");
+            const btn = d.querySelector(".header__nav-link--dropdown");
+            const m = d.querySelector(".header__mega-menu, .header__simple-menu");
+            if (btn) {btn.setAttribute("aria-expanded", "false");}
+            if (m) {m.classList.remove("is-open");}
           });
         }
 
@@ -142,21 +146,14 @@
         });
 
         dropdown.addEventListener("mouseleave", function () {
-          closeTimeout = setTimeout(function () {
-            closeMenu();
-          }, 300);
+          closeTimeout = setTimeout(closeMenu, 300);
         });
 
         // Hover on mega-menu itself — keep open when cursor is on menu
         if (menu) {
-          menu.addEventListener("mouseenter", function () {
-            cancelClose();
-          });
-
+          menu.addEventListener("mouseenter", cancelClose);
           menu.addEventListener("mouseleave", function () {
-            closeTimeout = setTimeout(function () {
-              closeMenu();
-            }, 300);
+            closeTimeout = setTimeout(closeMenu, 300);
           });
         }
       }
@@ -167,8 +164,8 @@
           this.click();
         }
         if (e.key === "Escape") {
-          var dropdown = this.closest(".header__nav-dropdown");
-          var menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
+          const dropdown = this.closest(".header__nav-dropdown");
+          const menu = dropdown.querySelector(".header__mega-menu, .header__simple-menu");
           this.setAttribute("aria-expanded", "false");
           menu.classList.remove("is-open");
           this.blur();
@@ -177,21 +174,27 @@
     });
 
     // Mega menu sidebar — hover to switch panels
-    var megaSidebar = header.querySelector(".header__mega-sidebar");
+    const megaSidebar = header.querySelector(".header__mega-sidebar");
     if (megaSidebar) {
-      var sidebarItems = megaSidebar.querySelectorAll(".header__mega-sidebar__item");
-      var panels = header.querySelectorAll(".header__mega-content__panel");
+      const sidebarItems = megaSidebar.querySelectorAll(".header__mega-sidebar__item");
+      const panels = header.querySelectorAll(".header__mega-content__panel");
 
       sidebarItems.forEach(function (item) {
         item.addEventListener("mouseenter", function () {
-          var category = this.getAttribute("data-category");
+          const category = this.getAttribute("data-category");
           // Remove is-active from all items and panels
-          sidebarItems.forEach(function (i) { i.classList.remove("is-active"); });
-          panels.forEach(function (p) { p.classList.remove("is-active"); });
+          sidebarItems.forEach(function (i) {
+            i.classList.remove("is-active");
+          });
+          panels.forEach(function (p) {
+            p.classList.remove("is-active");
+          });
           // Add is-active to current
           this.classList.add("is-active");
-          var panel = header.querySelector(".header__mega-content__panel[data-category=" + category + "]");
-          if (panel) panel.classList.add("is-active");
+          const panel = header.querySelector(
+            ".header__mega-content__panel[data-category=" + category + "]"
+          );
+          if (panel) {panel.classList.add("is-active");}
         });
       });
     }
@@ -200,24 +203,24 @@
     globalClickHandler = function (e) {
       if (!header.contains(e.target)) {
         header.querySelectorAll(".header__nav-dropdown").forEach(function (d) {
-          var btn = d.querySelector(".header__nav-link--dropdown");
-          var m = d.querySelector(".header__mega-menu, .header__simple-menu");
-          if (btn) btn.setAttribute("aria-expanded", "false");
-          if (m) m.classList.remove("is-open");
+          const btn = d.querySelector(".header__nav-link--dropdown");
+          const m = d.querySelector(".header__mega-menu, .header__simple-menu");
+          if (btn) {btn.setAttribute("aria-expanded", "false");}
+          if (m) {m.classList.remove("is-open");}
         });
       }
     };
     document.addEventListener("click", globalClickHandler);
 
     // Mobile accordion
-    var accordions = header.querySelectorAll(".header__menu-accordion__toggle");
+    const accordions = header.querySelectorAll(".header__menu-accordion__toggle");
     accordions.forEach(function (toggle) {
       toggle.addEventListener("click", function (e) {
         e.preventDefault();
         e.stopPropagation();
-        var accordion = this.closest(".header__menu-accordion");
-        if (!accordion) return;
-        var isOpen = accordion.classList.contains("open");
+        const accordion = this.closest(".header__menu-accordion");
+        if (!accordion) {return;}
+        const isOpen = accordion.classList.contains("open");
 
         this.setAttribute("aria-expanded", String(!isOpen));
         accordion.classList.toggle("open", !isOpen);
@@ -229,7 +232,7 @@
           this.click();
         }
         if (e.key === "Escape") {
-          var accordion = this.closest(".header__menu-accordion");
+          const accordion = this.closest(".header__menu-accordion");
           this.setAttribute("aria-expanded", "false");
           accordion.classList.remove("open");
           this.blur();
@@ -239,9 +242,9 @@
   }
 
   // Cleanup function
-  var _destroyed = false;
+  let _destroyed = false;
   function cleanup() {
-    if (_destroyed) return;
+    if (_destroyed) {return;}
     _destroyed = true;
     if (globalClickHandler) {
       document.removeEventListener("click", globalClickHandler);
@@ -251,8 +254,8 @@
 
   // Sticky nav shadow for yuristam page
   function initYuristamNav() {
-    var nav = document.querySelector(".yuristam-nav");
-    if (!nav) return;
+    const nav = document.querySelector(".yuristam-nav");
+    if (!nav) {return;}
 
     function onScroll() {
       nav.classList.toggle("scrolled", window.scrollY > 64);

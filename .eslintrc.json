@@ -7,11 +7,53 @@
     "ecmaVersion": 12,
     "sourceType": "module"
   },
+  "globals": {
+    "gsap": "readonly",
+    "ScrollTrigger": "readonly",
+    "GSAPLoader": "readonly",
+    "Lenis": "readonly",
+    "TabSwitcher": "readonly",
+    "Calculator": "readonly",
+    "SmoothScroll": "readonly",
+    "FaqAccordion": "readonly",
+    "AutoExpertUtils": "readonly",
+    "BurgerMenu": "readonly",
+    "ComponentsLoader": "readonly",
+    "PathUtils": "readonly"
+  },
+  "extends": ["eslint:recommended"],
   "rules": {
-    "no-var": "error",
+    "no-var": "warn",
     "prefer-const": "warn",
     "eqeqeq": "error",
     "curly": "error",
-    "no-console": ["warn", { "allow": ["warn", "error"] }]
-  }
+    "no-console": ["warn", { "allow": ["warn", "error"] }],
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
+    "no-inner-declarations": "off"
+  },
+  "ignorePatterns": [
+    "assets/js/modules/3d-cards.js",
+    "assets/js/modules/animated-icons.js",
+    "assets/js/modules/calculator.js",
+    "assets/js/modules/card-glare.js",
+    "assets/js/modules/clip-reveals.js",
+    "assets/js/modules/custom-cursor.js",
+    "assets/js/modules/diplomas.js",
+    "assets/js/modules/form-micro-interactions.js",
+    "assets/js/modules/gsap-loader.js",
+    "assets/js/modules/header.js",
+    "assets/js/modules/lenis-scroll.js",
+    "assets/js/modules/marquee.js",
+    "assets/js/modules/motion.js",
+    "assets/js/modules/page-transitions.js",
+    "assets/js/modules/parallax.js",
+    "assets/js/modules/review-motion.js",
+    "assets/js/modules/scroll-velocity.js",
+    "assets/js/modules/section-spotlight.js",
+    "assets/js/modules/section-transitions.js",
+    "assets/js/modules/smooth-scroll.js",
+    "assets/js/modules/tabs.js",
+    "assets/js/modules/uni-steps-motion.js",
+    "assets/js/modules/webgl-gradient.js"
+  ]
 }

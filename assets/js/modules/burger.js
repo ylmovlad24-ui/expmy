@@ -5,24 +5,22 @@
 (function () {
   "use strict";
 
-  var burger = null;
-  var menuPanel = null;
-  var menuOverlay = null;
-  var isOpen = false;
-  var previousFocus = null;
-  var keydownEscapeHandler = null;
-  var keydownTrapHandler = null;
-  var resizeHandler = null;
-  var menuLinks = [];
+  let burger = null;
+  let menuPanel = null;
+  let menuOverlay = null;
+  let isOpen = false;
+  let keydownEscapeHandler = null;
+  let keydownTrapHandler = null;
+  let resizeHandler = null;
 
   function trapFocus(e) {
-    if (!isOpen) return;
+    if (!isOpen) {return;}
 
-    var focusableElements = menuPanel.querySelectorAll(
+    const focusableElements = menuPanel.querySelectorAll(
       'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
     );
-    var firstFocusable = focusableElements[0];
-    var lastFocusable = focusableElements[focusableElements.length - 1];
+    const firstFocusable = focusableElements[0];
+    const lastFocusable = focusableElements[focusableElements.length - 1];
 
     if (e.key === "Tab") {
       if (e.shiftKey) {
@@ -40,7 +38,7 @@
   }
 
   function announceToScreenReader(message) {
-    var announcement = document.createElement("div");
+    const announcement = document.createElement("div");
     announcement.setAttribute("aria-live", "polite");
     announcement.setAttribute("aria-atomic", "true");
     announcement.className = "sr-only";
@@ -72,14 +70,14 @@
       closeMenu();
     });
 
-    var directLinks = menuPanel.querySelectorAll(".header__menu-link");
+    const directLinks = menuPanel.querySelectorAll(".header__menu-link");
     directLinks.forEach(function (link) {
       link.addEventListener("click", function () {
         closeMenu();
       });
     });
 
-    var accordionLinks = menuPanel.querySelectorAll(".header__menu-accordion__item");
+    const accordionLinks = menuPanel.querySelectorAll(".header__menu-accordion__item");
     accordionLinks.forEach(function (link) {
       link.addEventListener("click", function () {
         closeMenu();
@@ -108,7 +106,6 @@
 
   function openMenu() {
     isOpen = true;
-    previousFocus = document.activeElement;
 
     burger.classList.add("active");
     burger.setAttribute("aria-expanded", "true");
@@ -118,7 +115,7 @@
     menuPanel.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
 
-    var firstLink = menuPanel.querySelector("a, button, [tabindex]");
+    const firstLink = menuPanel.querySelector("a, button, [tabindex]");
     if (firstLink) {
       setTimeout(function () {
         firstLink.focus();
@@ -143,11 +140,11 @@
       burger.focus();
     }
 
-    var openDropdowns = menuPanel.querySelectorAll(".header__menu-dropdown.open");
+    const openDropdowns = menuPanel.querySelectorAll(".header__menu-dropdown.open");
     openDropdowns.forEach(function (dropdown) {
       dropdown.classList.remove("open");
-      var toggle = dropdown.querySelector(".header__menu-dropdown-toggle");
-      if (toggle) toggle.setAttribute("aria-expanded", "false");
+      const toggle = dropdown.querySelector(".header__menu-dropdown-toggle");
+      if (toggle) {toggle.setAttribute("aria-expanded", "false");}
     });
 
     announceToScreenReader("Меню навигации закрыто");
@@ -175,10 +172,6 @@
       window.removeEventListener("resize", resizeHandler);
       resizeHandler = null;
     }
-    menuLinks.forEach(function (link) {
-      link.removeEventListener("click", closeMenu);
-    });
-    menuLinks = [];
   }
 
   if (typeof window.BurgerMenu !== "undefined") {

@@ -7,9 +7,9 @@
 (function () {
   "use strict";
 
-  var basePath = window.PathUtils.getBasePath();
-  var path = window.location.pathname;
-  var isSubpage =
+  const basePath = window.PathUtils.getBasePath();
+  const path = window.location.pathname;
+  const isSubpage =
     path.indexOf("/sudebnaya/") !== -1 ||
     path.indexOf("/vnesudebnaya/") !== -1 ||
     path.indexOf("/recenziya/") !== -1 ||
@@ -20,14 +20,13 @@
     path.indexOf("/services/review/") !== -1;
 
   // === 1. GSAP LOADER (загружается сразу, НЕ defer) ===
-  // Это единственный источник GSAP для всей страницы
-  var gsapLoader = document.createElement("script");
+  const gsapLoader = document.createElement("script");
   gsapLoader.src = basePath + "assets/js/modules/gsap-loader.js";
   gsapLoader.async = true;
   document.head.appendChild(gsapLoader);
 
   // === 2. ЛЁГКИЕ СКРИПТЫ (defer — не блокируют рендеринг) ===
-  var lightScripts = [
+  const lightScripts = [
     basePath + "assets/js/modules/form-micro-interactions.js",
     basePath + "assets/js/modules/animated-icons.js",
     basePath + "assets/js/modules/clip-reveals.js",
@@ -40,7 +39,7 @@
   ];
 
   lightScripts.forEach(function (src) {
-    var script = document.createElement("script");
+    const script = document.createElement("script");
     script.src = src;
     script.defer = true;
     document.head.appendChild(script);
@@ -48,7 +47,7 @@
 
   // === 3. GSAP АНИМАЦИИ (defer — ждут загрузки GSAP) ===
   if (isSubpage) {
-    var gsapScripts = [
+    const gsapScripts = [
       basePath + "assets/js/modules/motion.js?v=3",
       basePath + "assets/js/modules/uni-steps-motion.js",
       basePath + "assets/js/modules/webgl-gradient.js",
@@ -56,12 +55,15 @@
     ];
 
     // Для страницы рецензий
-    if (path.indexOf("/recenziya/") !== -1 || path.indexOf("/services/review/") !== -1) {
+    if (
+      path.indexOf("/recenziya/") !== -1 ||
+      path.indexOf("/services/review/") !== -1
+    ) {
       gsapScripts.push(basePath + "assets/js/modules/review-motion.js");
     }
 
     gsapScripts.forEach(function (src) {
-      var script = document.createElement("script");
+      const script = document.createElement("script");
       script.src = src;
       script.defer = true;
       document.head.appendChild(script);
@@ -71,14 +73,14 @@
   // === 4. ТЯЖЁЛЫЕ СКРИПТЫ (после load — только на десктопе) ===
   window.addEventListener("load", function () {
     if (!("ontouchstart" in window)) {
-      var heavyScripts = [
+      const heavyScripts = [
         basePath + "assets/js/modules/lenis-scroll.js",
         basePath + "assets/js/modules/custom-cursor.js",
         basePath + "assets/js/modules/3d-cards.js",
       ];
 
       heavyScripts.forEach(function (src) {
-        var script = document.createElement("script");
+        const script = document.createElement("script");
         script.src = src;
         script.async = true;
         document.head.appendChild(script);

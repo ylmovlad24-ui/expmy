@@ -7,17 +7,17 @@
   "use strict";
 
   function getBasePathForAssets() {
-    var path = window.location.pathname;
+    const path = window.location.pathname;
 
     // Root pages
-    if (path === "/" || path === "/index.html") return "";
+    if (path === "/" || path === "/index.html") {return "";}
 
     // Count path segments after the leading slash
-    var segments = path.split("/").filter(function (s) { return s.length > 0; });
-    var depth = segments.length;
+    const segments = path.split("/").filter((s) => s.length > 0);
+    const depth = segments.length;
 
-    var result = "";
-    for (var i = 0; i < depth; i++) {
+    let result = "";
+    for (let i = 0; i < depth; i++) {
       result += "../";
     }
     return result;
@@ -31,7 +31,7 @@
   if (typeof window.PathUtils === "undefined") {
     window.PathUtils = {
       getBasePath: getBasePathForAssets,
-      getComponentsBasePath: getBasePathForComponents
+      getComponentsBasePath: getBasePathForComponents,
     };
   }
 })();

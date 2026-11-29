@@ -1,6 +1,7 @@
-open ruvip69.hostiman.ru 21
 s277847
 !Vlad752312
 cd /www/exper
-ls -la
+ls
+cd assets
+ls
 bye

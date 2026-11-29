@@ -13,12 +13,28 @@ Thumbs.db
 .gigacode/
 .gitverse/
 
+# AI tools
+.gigacode_vsc/
+.gigaide/
+
 # Backups
 *.bak
 *~
 
 # Build
 node_modules/
+dist/
+build/
+
+# Minified files (будут генерироваться автоматически)
+*.min.js
+*.min.css
+
+# Analysis files
+assets/css/*_classes.txt
+assets/css/missing_*.txt
+assets/css/all_main_classes.txt
+assets/css/opt_classes.txt
 
 # Sensitive configs
 api/config.php

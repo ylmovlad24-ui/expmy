@@ -1,7 +1,14 @@
 {
+  "name": "expmy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Независимая экспертиза — центр независимых экспертиз в Барнауле",
   "scripts": {
     "lint": "eslint assets/js/**/*.js",
-    "format": "prettier --write assets/{js,css}/**/*.{js,css}"
+    "format": "prettier --write assets/{js,css}/**/*.{js,css}",
+    "start": "npx serve . -s -l 8000",
+    "dev": "npx serve . -s -l 8000",
+    "build": "node build.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0"
@@ -9,6 +16,8 @@
   "devDependencies": {
     "eslint": "^8.56.0",
     "prettier": "^3.2.0",
-    "terser": "^5.51.2"
+    "terser": "^5.51.2",
+    "vite": "^5.4.0",
+    "serve": "^14.2.0"
   }
 }

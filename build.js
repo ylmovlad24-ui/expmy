@@ -42,6 +42,7 @@ async function buildProject() {
 
   // Static root files
   const staticFiles = [
+    'index.html',
     '404.html',
     'favicon.svg',
     'robots.txt',
@@ -72,10 +73,29 @@ async function buildProject() {
     }
   }
 
-  // Copy fonts separately
+  // Copy fonts and JS separately
   const fontsSrc = path.join(__dirname, 'assets', 'fonts');
   const fontsDest = path.join(__dirname, 'dist', 'assets', 'fonts');
   copyDirSync(fontsSrc, fontsDest);
+
+  const jsSrc = path.join(__dirname, 'assets', 'js');
+  const jsDest = path.join(__dirname, 'dist', 'assets', 'js');
+  copyDirSync(jsSrc, jsDest);
+
+  // Copy components
+  const componentsSrc = path.join(__dirname, 'components');
+  const componentsDest = path.join(__dirname, 'dist', 'components');
+  copyDirSync(componentsSrc, componentsDest);
+
+  // Copy CSS pages
+  const cssPagesSrc = path.join(__dirname, 'assets', 'css', 'pages');
+  const cssPagesDest = path.join(__dirname, 'dist', 'assets', 'css', 'pages');
+  copyDirSync(cssPagesSrc, cssPagesDest);
+
+  // Copy CSS components
+  const cssComponentsSrc = path.join(__dirname, 'assets', 'css', 'components');
+  const cssComponentsDest = path.join(__dirname, 'dist', 'assets', 'css', 'components');
+  copyDirSync(cssComponentsSrc, cssComponentsDest);
 
   console.log('Build complete. Output: dist/');
 }

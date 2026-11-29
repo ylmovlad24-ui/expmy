@@ -10,11 +10,11 @@
    * Определяет относительный путь к components/ от текущей страницы.
    */
   function getComponentsPath() {
-    var scripts = document.querySelectorAll('script[src*="components-loader"]');
-    if (scripts.length === 0) return "../components/"; // fallback
+    const scripts = document.querySelectorAll('script[src*="components-loader"]');
+    if (scripts.length === 0) {return "../components/";} // fallback
 
-    var src = scripts[0].getAttribute("src");
-    var parts = src.split("/");
+    const src = scripts[0].getAttribute("src");
+    const parts = src.split("/");
     parts.pop(); // убираем filename.js
 
     // Если скрипт лежит в js/, убираем ещё 'js'
@@ -25,25 +25,29 @@
     return parts.join("/") + "/components/";
   }
 
-  var base = getComponentsPath();
+  const base = getComponentsPath();
 
   /**
    * Загружает HTML-фрагмент и вставляет в контейнер.
    */
   function loadComponent(containerId, componentFile) {
-    var container = document.getElementById(containerId);
-    if (!container) return;
+    const container = document.getElementById(containerId);
+    if (!container) {
+      console.warn("[components-loader] Контейнер #" + containerId + " не найден");
+      return;
+    }
 
     fetch(base + componentFile)
       .then(function (response) {
-        if (!response.ok) throw new Error("HTTP " + response.status);
+        if (!response.ok) {throw new Error("HTTP " + response.status + " для " + componentFile);}
         return response.text();
       })
       .then(function (html) {
         container.innerHTML = html;
       })
       .catch(function (err) {
-        console.warn("[components-loader] Не удалось загрузить " + componentFile + ":", err);
+        console.error("[components-loader] Критическая ошибка при загрузке " + componentFile + ":", err);
+        container.innerHTML = "<!-- Не удалось загрузить " + componentFile + " -->";
       });
   }
 

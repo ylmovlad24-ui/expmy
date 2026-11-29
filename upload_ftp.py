@@ -1,6 +1,5 @@
 import os
 from ftplib import FTP
-from pathlib import Path
 
 FTP_SERVER = 'ruvip69.hostiman.ru'
 FTP_PORT = 21
@@ -15,49 +14,35 @@ def upload_files():
     ftp.login(FTP_USER, FTP_PASS)
     ftp.cwd(REMOTE_DIR)
     
-    # Удаляем все старые файлы
-    print("Удаляем старые файлы...")
-    for file in ftp.nlst():
-        if file not in ['.htaccess']:  # Сохраняем .htaccess
-            try:
-                ftp.delete(file)
-                print(f"  Удалён: {file}")
-            except:
-                pass
-    
-    # Загружаем файлы из dist
-    print("\nЗагружаем новые файлы...")
+    count = 0
     for root, dirs, files in os.walk(DIST_DIR):
         for file in files:
             local_path = os.path.join(root, file)
             relative_path = os.path.relpath(local_path, DIST_DIR)
             
-            # Создаём поддиректории
+            # Create directories
             parent_dir = os.path.dirname(relative_path)
             if parent_dir:
-                try:
-                    ftp.cwd(parent_dir)
-                except:
-                    # Создаём директорию рекурсивно
-                    parts = parent_dir.split(os.sep)
-                    for part in parts:
-                        try:
-                            ftp.cwd(part)
-                        except:
-                            ftp.mkd(part)
-                            ftp.cwd(part)
+                parts = parent_dir.split(os.sep)
+                for part in parts:
+                    try:
+                        ftp.cwd(part)
+                    except:
+                        ftp.mkd(part)
+                        ftp.cwd(part)
             
-            # Загружаем файл
+            # Upload file
             file_path = os.path.join(root, file)
             with open(file_path, 'rb') as f:
-                ftp.storbinary(f'STOR {relative_path}', f)
-            print(f"  Загружен: {relative_path}")
+                ftp.storbinary(f'STOR {file}', f)
+            print(f"  {relative_path}")
+            count += 1
             
-            # Возвращаемся в корень
+            # Return to root
             ftp.cwd(REMOTE_DIR)
     
     ftp.quit()
-    print("\nГотово!")
+    print(f"\nUploaded {count} files")
 
 if __name__ == '__main__':
     upload_files()
