@@ -306,10 +306,11 @@
 }
 
 .format-card h3 {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   font-weight: 600;
-  margin: 0 0 12px;
+  margin: 0 0 16px;
   color: var(--text, #333333);
+  line-height: 1.5;
 }
 
 .format-card__desc {
