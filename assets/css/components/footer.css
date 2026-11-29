@@ -161,6 +161,38 @@
   box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
 }
 
+/* === Rating badge in footer === */
+
+.footer-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--bg-light, #f8f9fa);
+  border: 1px solid var(--border, #e0e4e8);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text, #333333);
+  margin-bottom: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.footer-rating-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.footer-rating-badge__text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text, #333333);
+  white-space: nowrap;
+}
+
+.footer-rating-badge .star {
+  color: #ff8c00;
+}
+
 /* === Навигация === */
 
 .footer__nav-grid {
