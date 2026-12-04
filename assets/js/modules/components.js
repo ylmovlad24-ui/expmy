@@ -9,13 +9,13 @@
 
   function getBasePath() {
     const path = window.location.pathname;
-    if (path === "/" || path === "/index.html") {return "";}
-    const segments = path.split("/").filter(function (s) {
+    if (path === '/' || path === '/index.html') return '';
+    const segments = path.split('/').filter(function (s) {
       return s.length > 0;
     });
-    let result = "";
+    let result = '';
     for (let i = 0; i < segments.length; i++) {
-      result += "../";
+      result += '../';
     }
     return result;
   }

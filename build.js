@@ -52,7 +52,14 @@ async function buildProject() {
     'privacy.html',
   ];
   for (const file of staticFiles) {
-    copyFileSync(path.join(__dirname, file), path.join(__dirname, 'dist', file));
+    const src = path.join(__dirname, file);
+    const dest = path.join(__dirname, 'dist', file);
+    if (fs.existsSync(src)) {
+      copyFileSync(src, dest);
+      console.log(`Copied: ${file}`);
+    } else {
+      console.warn(`Missing: ${file}`);
+    }
   }
 
   // Page directories
@@ -96,6 +103,14 @@ async function buildProject() {
   const cssComponentsSrc = path.join(__dirname, 'assets', 'css', 'components');
   const cssComponentsDest = path.join(__dirname, 'dist', 'assets', 'css', 'components');
   copyDirSync(cssComponentsSrc, cssComponentsDest);
+
+  // Copy CSS base files (main.css, motion.css)
+  const cssBaseSrc = path.join(__dirname, 'assets', 'css');
+  const cssBaseDest = path.join(__dirname, 'dist', 'assets', 'css');
+  const cssBaseFiles = ['main.css', 'motion.css'];
+  for (const file of cssBaseFiles) {
+    copyFileSync(path.join(cssBaseSrc, file), path.join(cssBaseDest, file));
+  }
 
   console.log('Build complete. Output: dist/');
 }
