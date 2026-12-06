@@ -1,46 +1,96 @@
 import os
 import filecmp
-import shutil
 
 FTP_DOWNLOAD = r'C:\ftp_sync_download'
 LOCAL_DIST = r'C:\Users\Анна\IdeaProjects\expmy\dist'
 
+def get_clean_path(rel_path):
+    """
+    Normalize path to handle FTP duplicates.
+    FTP has files like:
+      - avtotehnicheskaya/index.html (correct)
+      - avtotehnicheskaya/avtotehnicheskaya/index.html (duplicate)
+    We want the shortest/cleanest path.
+    """
+    # Replace backslashes with forward slashes
+    normalized = rel_path.replace('\\', '/')
+    parts = normalized.split('/')
+    
+    # Remove duplicate directory prefixes
+    # e.g., ['avtotehnicheskaya', 'avtotehnicheskaya', 'index.html'] 
+    # should become ['avtotehnicheskaya', 'index.html']
+    result = []
+    i = 0
+    while i < len(parts):
+        if i + 1 < len(parts) and parts[i] == parts[i+1]:
+            # Skip duplicate
+            i += 1
+        else:
+            result.append(parts[i])
+            i += 1
+    
+    return '/'.join(result)
+
 def compare():
+    # Track clean paths and their sources
+    ftp_files = {}  # clean_path -> ftp_path
+    local_files = {}  # clean_path -> local_path
+    
+    # Collect FTP files
+    for root, dirs, files in os.walk(FTP_DOWNLOAD):
+        for file in files:
+            ftp_path = os.path.join(root, file)
+            rel_path = os.path.relpath(ftp_path, FTP_DOWNLOAD)
+            clean = get_clean_path(rel_path)
+            
+            if clean not in ftp_files:
+                ftp_files[clean] = rel_path
+    
+    # Collect local files
+    for root, dirs, files in os.walk(LOCAL_DIST):
+        for file in files:
+            local_path = os.path.join(root, file)
+            rel_path = os.path.relpath(local_path, LOCAL_DIST)
+            clean = get_clean_path(rel_path)
+            
+            if clean not in local_files:
+                local_files[clean] = rel_path
+    
     print("=" * 70)
     print("COMPARISON: FTP (hosting) vs Local (dist/)")
     print("=" * 70)
+    print(f"FTP files (clean): {len(ftp_files)}")
+    print(f"Local files (clean): {len(local_files)}")
     
     only_on_ftp = []
     only_on_local = []
     different = []
     same = []
     
-    # Check FTP files against local
-    for root, dirs, files in os.walk(FTP_DOWNLOAD):
-        for file in files:
-            ftp_path = os.path.join(root, file)
-            rel_path = os.path.relpath(ftp_path, FTP_DOWNLOAD)
-            local_path = os.path.join(LOCAL_DIST, rel_path)
-            
-            if os.path.exists(local_path):
-                if filecmp.cmp(ftp_path, local_path, shallow=False):
-                    same.append(rel_path)
+    # Compare
+    for clean_path in set(ftp_files.keys()):
+        ftp_rel = ftp_files[clean_path]
+        local_rel = local_files.get(clean_path)
+        
+        ftp_full = os.path.join(FTP_DOWNLOAD, ftp_rel.replace('/', os.sep))
+        
+        if local_rel:
+            local_full = os.path.join(LOCAL_DIST, local_rel.replace('/', os.sep))
+            if os.path.exists(local_full):
+                if filecmp.cmp(ftp_full, local_full, shallow=False):
+                    same.append(clean_path)
                 else:
-                    # Get file sizes
-                    ftp_size = os.path.getsize(ftp_path)
-                    local_size = os.path.getsize(local_path)
-                    different.append((rel_path, ftp_size, local_size))
+                    ftp_size = os.path.getsize(ftp_full)
+                    local_size = os.path.getsize(local_full)
+                    different.append((clean_path, ftp_size, local_size))
             else:
-                only_on_ftp.append(rel_path)
+                only_on_ftp.append(clean_path)
+        else:
+            only_on_ftp.append(clean_path)
     
-    # Check local files not on FTP
-    for root, dirs, files in os.walk(LOCAL_DIST):
-        for file in files:
-            local_path = os.path.join(root, file)
-            rel_path = os.path.relpath(local_path, LOCAL_DIST)
-            ftp_path = os.path.join(FTP_DOWNLOAD, rel_path)
-            if not os.path.exists(ftp_path):
-                only_on_local.append(rel_path)
+    for clean_path in set(local_files.keys()):
+        if clean_path not in ftp_files:
+            only_on_local.append(clean_path)
     
     print(f"\nFiles ONLY on FTP (newer on hosting):  {len(only_on_ftp)}")
     print(f"Files ONLY on local (not on hosting):  {len(only_on_local)}")
@@ -58,8 +108,8 @@ def compare():
         print(f"\n{'='*70}")
         print("DIFFERENT FILES (FTP size vs Local size):")
         print(f"{'='*70}")
-        for rel_path, ftp_size, local_size in sorted(different, key=lambda x: x[0]):
-            print(f"  ~ {rel_path}  (FTP: {ftp_size:,} bytes | Local: {local_size:,} bytes)")
+        for clean_path, ftp_size, local_size in sorted(different, key=lambda x: x[0]):
+            print(f"  ~ {clean_path}  (FTP: {ftp_size:,} | Local: {local_size:,})")
     
     return {
         'only_on_ftp': only_on_ftp,

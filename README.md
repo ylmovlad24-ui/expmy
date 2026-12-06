@@ -15,44 +15,53 @@
 ├── 404.html                            # Страница ошибки
 ├── privacy.html                        # Политика конфиденциальности
 │
-├── avtotehnicheskaya/                  # Автотехническая экспертиза
-│   ├── index.html
-│   ├── doroga/                         # Дорога
-│   ├── obstoyatelstva-dtp/             # Обстоятельства ДТП
-│   ├── sledy/                          # Следы на месте ДТП
-│   └── tekhnicheskoe-sostoyanie/       # Техническое состояние ТС
+├── avtotehnicheskaya/                  # Автотехническая экспертиза (род)
+│   ├── index.html                      # Основная страница
+│   ├── obstoyatelstva-dtp/             # 13.1 Обстоятельства ДТП
+│   ├── sledy/                          # 13.3 Трасология
+│   └── tekhnicheskoe-sostoyanie/       # 13.2 Техническое состояние
 │
-├── avtotovarovedcheskaya/              # Автотовароведческая экспертиза
-│   ├── index.html
-│   ├── osago/                          # ОСАГО
-│   └── vne-ramki/                      # Вне рамки
+├── avtotovarovedcheskaya/              # Автотовароведческая экспертиза (род)
+│   ├── index.html                      # Основная страница
+│   ├── osago/                          # В рамках ОСАГО
+│   └── vne-ramki/                      # Вне рамок ОСАГО
 │
-├── uzly-i-agregaty/                    # Экспертиза узлов и агрегатов
-├── tovarovedcheskaya-b2b/              # Товароведческая B2B
+├── tovarovedcheskaya/                  # Товароведческая экспертиза (род)
+│   ├── index.html                      # Главная
+│   ├── transportnye-sredstva/          # Транспортные средства
+│   ├── stroitelnye-tovary/             # Строительные товары
+│   └── oborudovanie/                   # Машины и оборудование
 │
-├── sudebnaya/                          # Судебная экспертиза
-├── vnesudebnaya/                       # Внесудебная экспертиза
-├── recenziya/                          # Рецензия
-├── recenzii-dlya-yuristov/             # Рецензии для юристов
-├── dosudebnye-dlya-yurfirmy/           # Досудебные для юрфирм
-├── yuristam/                           # Юристам
+├── sudebnaya/                          # Судебная экспертиза (вид)
+├── vnesudebnaya/                       # Внесудебная экспертиза (вид)
+├── recenziya/                          # Рецензия на экспертизу (вид)
 │
-├── o-kompanii/                         # О компании
+├── o-kompanii/                         # О нас
+│   └── index.html                      # О компании
 ├── eksperty/                           # Эксперты
-├── partners/                           # Партнёрство
-├── faq/                                # Частые вопросы
+│   └── index.html
+│
 ├── ceny/                               # Цены
+├── faq/                                # Частые вопросы
+│
 ├── kontakty/                           # Контакты
 ├── oferta/                             # Оферта
 ├── politika/                           # Политика конфиденциальности
-├── spasibo/                            # Страница благодарности
 ├── diplomy/                            # Дипломы
 ├── keysy/                              # Кейсы
 │
 ├── assets/                             # Ресурсы
 ├── components/                         # HTML-компоненты
-├── content-extraction/                 # Извлечённый контент (Markdown)
-└── docs/                               # Документация
+└── content-extraction/                 # Справочные и контентные файлы (Markdown)
+    ├── reference-materials.md          # Справочник по проекту
+    └── pages/                          # Контентные файлы (32 файла)
+        ├── services-autotech.md        # Автотехническая экспертиза
+        ├── legal-court.md              # Судебная экспертиза
+        ├── legal-informal.md           # Внесудебная экспертиза
+        ├── legal-review.md             # Рецензия
+        ├── services-autotrade.md       # Автотовароведческая экспертиза
+        ├── services-tovarovedcheskaya.md  # Товароведческая экспертиза
+        └── ...
 ```
 
 ## Ресурсы
