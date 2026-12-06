@@ -18,22 +18,45 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
   '.txt': 'text/plain',
   '.xml': 'application/xml',
-  '.ico': 'image/x-icon',
-  '.webp': 'image/webp',
-  '.ttf': 'font/ttf',
-  '.otf': 'font/otf',
-  '.eot': 'application/vnd.ms-fontobject',
 };
 
-function sendFile(res, filePath, isHtml) {
-  const ext = path.extname(filePath);
-  const contentType = mimeTypes[ext] || 'application/octet-stream';
-
-  fs.readFile(filePath, (err, content) => {
-    if (err) {
-      if (err.code === 'ENOENT') {
-        if (isHtml) {
-          // SPA fallback: serve index.html
+const server = http.createServer((req, res) => {
+  let urlPath = req.url.split('?')[0];
+  
+  // Normalize path
+  if (urlPath === '/' || urlPath === '') {
+    urlPath = '/index.html';
+  }
+  
+  let filePath = path.join(__dirname, urlPath);
+  
+  // Security: ensure file is within __dirname
+  if (!filePath.startsWith(__dirname)) {
+    res.writeHead(403);
+    res.end('Forbidden');
+    return;
+  }
+  
+  // Normalize: if path is a directory or ends with '/', serve index.html
+  fs.stat(filePath, (statErr, stats) => {
+    if (!statErr && stats.isDirectory()) {
+      urlPath = urlPath.replace(/\/?$/, '/index.html');
+      filePath = path.join(__dirname, urlPath);
+    } else {
+      // Remove trailing slash (except for root)
+      if (urlPath.length > 1 && urlPath.endsWith('/')) {
+        urlPath = urlPath.slice(0, -1);
+        filePath = path.join(__dirname, urlPath);
+      }
+    }
+    
+    const ext = path.extname(filePath);
+    const contentType = mimeTypes[ext] || 'application/octet-stream';
+    
+    fs.readFile(filePath, (err, content) => {
+      if (err) {
+        if (err.code === 'ENOENT') {
+          // SPA fallback: serve index.html for non-asset paths
           const indexPath = path.join(__dirname, 'index.html');
           fs.readFile(indexPath, (err2, indexContent) => {
             if (err2) {
@@ -45,64 +68,20 @@ function sendFile(res, filePath, isHtml) {
             }
           });
         } else {
-          res.writeHead(404);
-          res.end('Not found');
+          console.error(`Server error for ${urlPath}:`, err.message);
+          res.writeHead(500);
+          res.end('Read error: ' + err.message);
         }
-        return;
+      } else {
+        // Remove BOM if present
+        if (content.length >= 3 && content[0] === 0xEF && content[1] === 0xBB && content[2] === 0xBF) {
+          content = content.slice(3);
+        }
+        res.writeHead(200, { 'Content-Type': contentType });
+        res.end(content, 'utf-8');
       }
-      console.error(`Server error for ${filePath}:`, err.message);
-      res.writeHead(500);
-      res.end('Read error: ' + err.message);
-      return;
-    }
-
-    // Remove BOM if present
-    if (content.length >= 3 && content[0] === 0xEF && content[1] === 0xBB && content[2] === 0xBF) {
-      content = content.slice(3);
-    }
-    res.writeHead(200, { 'Content-Type': contentType });
-    res.end(content, 'utf-8');
+    });
   });
-}
-
-const server = http.createServer((req, res) => {
-  let urlPath = req.url.split('?')[0];
-
-  // Normalize root path
-  if (urlPath === '/' || urlPath === '') {
-    urlPath = '/index.html';
-  }
-
-  // Remove trailing slash (except for root)
-  if (urlPath.length > 1 && urlPath.endsWith('/')) {
-    urlPath = urlPath.slice(0, -1);
-  }
-
-  // Rewrite: if path contains /assets/, serve from root
-  if (urlPath.includes('/assets/')) {
-    urlPath = urlPath.split('/assets/')[1];
-  }
-
-  let filePath = path.join(__dirname, urlPath);
-
-  // Security: ensure file is within __dirname
-  if (!filePath.startsWith(__dirname)) {
-    res.writeHead(403);
-    res.end('Forbidden');
-    return;
-  }
-
-  // If it's a directory, serve index.html
-  if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
-    filePath = path.join(filePath, 'index.html');
-  }
-
-  // Determine if this is an HTML path (SPA fallback target)
-  const ext = path.extname(filePath);
-  const isHtml = !ext || ext === '.html';
-
-  console.log(`[${new Date().toISOString()}] ${req.method} ${urlPath} -> ${filePath}`);
-  sendFile(res, filePath, isHtml);
 });
 
 server.listen(PORT, () => {
