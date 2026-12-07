@@ -46,6 +46,24 @@
   <link rel="stylesheet" href="assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="assets/css/pages/avtotovarovedcheskaya.css?v=9">
+  <style>
+    /* 5 direction cards grid */
+    .vnesud-directions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 1024px) {
+      .vnesud-directions {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .vnesud-directions {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,7 +98,7 @@
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
           <h1 class="vnesud-hero__title">Автотовароведческая экспертиза</h1>
-          <p class="vnesud-hero__badge">Специальность 13.4 — стоимость ТС, восстановительного ремонта, УТС, страховое возмещение</p>
+          <p class="vnesud-hero__badge">Специальность 13.4 — стоимость ТС, ремонт, УТС, износ, качество · Судебная и внесудебная</p>
           <div class="vnesud-hero__actions">
             <a href="kontakty/" class="btn btn--primary">Получить консультацию</a>
             <a href="#directions" class="vnesud-hero__link">Виды экспертизы ></a>
@@ -124,7 +142,7 @@
     <section class="vnesud-section vnesud-section--alt reveal" id="directions">
       <div class="container">
         <h2 class="vnesud-section__title">Виды автотовароведческой экспертизы</h2>
-        <p class="vnesud-section__subtitle">Стоимость и расчёты зависят от контекста: в рамках ОСАГО по методике ЦБ РФ или вне рамок по методике Минюста</p>
+        <p class="vnesud-section__subtitle">6 видов экспертизы: от расчётов по ОСАГО до проверки качества дилерской машины</p>
         <div class="vnesud-directions reveal-stagger">
           <div class="vnesud-direction">
             <svg class="vnesud-direction__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M19 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M7 17v2a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2"/></svg>
@@ -149,6 +167,42 @@
               <li>Стоимость годных остатков</li>
             </ul>
             <a href="./vne-ramki/" class="vnesud-direction__link">Подробнее ></a>
+          </div>
+          <div class="vnesud-direction">
+            <svg class="vnesud-direction__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <h3 class="vnesud-direction__title">После некачественного ремонта ОСАГО</h3>
+            <p class="vnesud-direction__subtitle">Качество ремонта · Оригинальность запчастей · Соответствие протоколу</p>
+            <p class="vnesud-direction__desc">Проверяем ремонт, выполненный по направлению страховой: устранили ли все повреждения, использовали ли оригинальные запчасти, соответствовали ли технологии.</p>
+            <ul class="vnesud-direction__tasks">
+              <li>Неоригинальные запчасти вместо оригинала</li>
+              <li>Неустранённые повреждения</li>
+              <li>Нарушение технологии ремонта</li>
+            </ul>
+            <a href="./osago-repair/" class="vnesud-direction__link">Подробнее ></a>
+          </div>
+          <div class="vnesud-direction">
+            <svg class="vnesud-direction__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3 class="vnesud-direction__title">После некачественного ремонта</h3>
+            <p class="vnesud-direction__subtitle">Характер дефектов · Причина · Стоимость устранения</p>
+            <p class="vnesud-direction__desc">Проверяем ремонт, выполненный в СТО/дилере вне ОСАГО: кузовной ремонт, покраска, электроника. Определяем характер дефектов, причину и виновную сторону.</p>
+            <ul class="vnesud-direction__tasks">
+              <li>Брак ремонтных работ</li>
+              <li>Некачественные запчасти</li>
+              <li>Гарантийные споры с СТО</li>
+            </ul>
+            <a href="./repair-quality/" class="vnesud-direction__link">Подробнее ></a>
+          </div>
+          <div class="vnesud-direction">
+            <svg class="vnesud-direction__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M19 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M7 17v2a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2"/></svg>
+            <h3 class="vnesud-direction__title">Проверка качества ТС</h3>
+            <p class="vnesud-direction__subtitle">Заводской брак · Дефекты сборки · Комплектация</p>
+            <p class="vnesud-direction__desc">Проверка новой дилерской машины при получении из салона: заводской брак, дефекты сборки и покраски, несоответствие заявленной комплектации.</p>
+            <ul class="vnesud-direction__tasks">
+              <li>Дефекты кузова и покраски</li>
+              <li>Несоответствие комплектации</li>
+              <li>Заводской брак агрегатов</li>
+            </ul>
+            <a href="./quality-check/" class="vnesud-direction__link">Подробнее ></a>
           </div>
         </div>
       </div>

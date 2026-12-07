@@ -72,6 +72,7 @@
 @import url('./pages/sudebnaya.css');
 @import url('./pages/category-shared.css');
 @import url('./pages/tovarovedcheskaya-b2b.css');
+@import url('./pages/prices.css');
 
 /* Utilities */
 @import url('./utilities/utilities.css');

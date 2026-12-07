@@ -106,6 +106,51 @@
           <h2 class="category-detail__title">Контакты</h2>
           <p class="category-detail__desc">656049 г. Барнаул, пер. Прудской 69А, оф. 67<br>Email: info@objektiv-expert.ru<br>Телефон: +7 (905) 983-09-69</p>
         </div>
+
+        <div class="category-detail">
+          <h2 class="category-detail__title">Реквизиты</h2>
+          <dl class="requisites-list">
+            <div class="requisites-item">
+              <dt class="requisites-item__label">Наименование организации</dt>
+              <dd class="requisites-item__value">ИП Шмеер Владислав Александрович</dd>
+            </div>
+            <div class="requisites-item">
+              <dt class="requisites-item__label">ИНН</dt>
+              <dd class="requisites-item__value">222263914729</dd>
+            </div>
+            <div class="requisites-item">
+              <dt class="requisites-item__label">ОГРНИП</dt>
+              <dd class="requisites-item__value">322220200101922</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-container">
+          <h2 class="map-container__title">Как нас найти</h2>
+          <div id="map_yandex" style="width:100%;height:400px;border-radius:8px;"></div>
+          <script type="text/javascript">
+            YMapsJSLoadCallback = function() {
+              var map = new ymaps.Map("map_yandex", {
+                center: [53.311833, 83.797642],
+                zoom: 17
+              }, {
+                searchControlProvider: "yandex#search",
+                toolbar: {
+                  directionStateProvider: "yandex#directionState"
+                }
+              });
+              var placemark = new ymaps.Placemark([53.311833, 83.797642], {
+                balloonContent: "ИП Шмеер В.А. — Кабинет технических экспертиз<br>г. Барнаул, пер. Прудской 69А, оф. 67"
+              }, {
+                preset: "islands#blueOfficeIcon"
+              });
+              map.geoObjects.add(placemark);
+            };
+            var script = document.createElement("script");
+            script.src = "https://api-maps.yandex.ru/2.1/?apikey=6a5fde73-a33b-4a18-b8c4-2578c36dc319&lang=ru_RU";
+            document.head.appendChild(script);
+          </script>
+        </div>
       </div>
     </section>
   </main>
