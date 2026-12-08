@@ -84,10 +84,15 @@
         <div class="cat-hero__text">
           <h1 class="cat-hero__title">Независимая внесудебная экспертиза: объективная оценка</h1>
           <p class="cat-hero__badge">Объективность обеспечивается структурой: вопросы, методика, расчёты — на каждом этапе</p>
+          <div class="cat-hero__badges">
+          <span class="cat-hero__badge">Объективная оценка</span>
+          <span class="cat-hero__badge">Фиксация в договоре</span>
+          <span class="cat-hero__badge">Рекомендации по действиям</span>
+        </div>
         </div>
         <div class="cat-hero__actions">
-          <a href="kontakty/" class="btn btn--primary">Получить оценку</a>
-          <a href="#how-we-work" class="cat-hero__link">Как мы работаем</a>
+          <a href="tel:+79059830969" class="btn btn--primary">?? Бесплатная консультация</a>
+          <a href="kontakty/" class="btn btn--outline">Получить оценку</a>
         </div>
         <div class="cat-hero-uses">
           <div class="cat-hero-use">
@@ -178,31 +183,34 @@
       </div>
     </section>
 
-    <!-- 4. Примеры -->
-    <section class="cat-section cat-section--alt reveal">
+        <!-- 5. Примеры из практики -->
+    <section class="cat-section cat-section--alt reveal" id="cases">
       <div class="container">
         <h2 class="cat-section__title">Примеры из практики</h2>
         <div class="cat-cases reveal-stagger">
           <div class="cat-case">
             <h3 class="cat-case__title">Спор о размере выплаты по ОСАГО</h3>
-            <p class="cat-case__desc">Внесудебная автотехническая экспертиза подтвердила завышенную стоимость ремонта, рассчитанную страховщиком. Клиент получил доплату по разнице рыночной и заниженной стоимости.</p>
-            <p class="cat-case__result">Итог: урегулирование без суда, доплата по претензии</p>
+            <p class="cat-case__text"><strong>Было:</strong> Страховая выплатила на 40% меньше реальной стоимости ремонта</p>
+            <p class="cat-case__text"><strong>Сделали:</strong> Внесудебная автотехническая экспертиза, расчёт реальной стоимости</p>
+            <p class="cat-case__result"><strong>Итог:</strong> Урегулирование без суда, доплата по претензии — 180 000 ₽</p>
           </div>
           <div class="cat-case">
             <h3 class="cat-case__title">B2B-спор о качестве оборудования</h3>
-            <p class="cat-case__desc">Поставщик поставил технологическое оборудование, не соответствующее спецификации. Внесудебная товароведческая экспертиза подтвердила расхождения с договором — поставщик заменил оборудование за свой счёт.</p>
-            <p class="cat-case__result">Итог: замена оборудования без судебных расходов</p>
+            <p class="cat-case__text"><strong>Было:</strong> Поставщик отказался принимать претензию, ссылался на эксплуатацию</p>
+            <p class="cat-case__text"><strong>Сделали:</strong> Товароведческая экспертиза, доказали производственный брак</p>
+            <p class="cat-case__result"><strong>Итог:</strong> Поставщик заменил оборудование за свой счёт</p>
           </div>
           <div class="cat-case">
             <h3 class="cat-case__title">Оспаривание чужого заключения</h3>
-            <p class="cat-case__desc">Оппонент представил экспертизу, в которой методика расчёта УТС не соответствовала Единой методике ЦБ. Подготовили рецензию — суд учёл выводы независимого эксперта.</p>
-            <p class="cat-case__result">Итог: суд принял заключение клиента в качестве доказательства</p>
+            <p class="cat-case__text"><strong>Было:</strong> Оппонент представил экспертизу с завышенной методикой расчёта УТС</p>
+            <p class="cat-case__text"><strong>Сделали:</strong> Рецензия на заключение оппонента, подготовили собственное заключение</p>
+            <p class="cat-case__result"><strong>Итог:</strong> Суд принял заключение клиента в качестве доказательства</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Принципы работы -->
+    <!-- 6. Принципы работы -->
     <section class="cat-section reveal" id="guarantees">
       <div class="container">
         <h2 class="cat-section__title">Принципы работы</h2>
@@ -257,10 +265,40 @@
           <details class="cat-faq-item">
             <summary class="cat-faq-item__summary">Работаете ли вы с клиентами из других городов?</summary>
             <div class="cat-faq-item__answer">Да, проводим экспертизы для клиентов по всей России, включая выезд к месту хранения ТС или оборудования.</div>
+          <details class="cat-faq-item">
+            <summary class="cat-faq-item__summary">Сколько стоит внесудебная экспертиза?</summary>
+            <div class="cat-faq-item__answer">Внесудебная экспертиза от 8 000 ₽. Точная стоимость зависит от рода экспертизы и сложности. Бесплатная оценка материалов — без обязательств. <a href="ceny/" style="color: var(--accent);">Полная таблица цен ></a></div>
+          </details>
           </details>
         </div>
       </div>
     </section>
+
+  
+    <!-- CTA Section -->
+    <section class="cat-cta-section reveal">
+      <div class="container cat-cta__inner">
+        <div class="cat-cta__text">
+          <h2 class="cat-cta__title">Обсудить вашу задачу</h2>
+          <p class="cat-cta__desc">Бесплатно оценим перспективы и предложим формат работы</p>
+        </div>
+        <form class="cat-cta__form" action="/api/contact" method="POST">
+          <div class="cat-cta__fields">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <input type="email" name="email" placeholder="Email">
+          </div>
+          <textarea name="message" placeholder="Опишите задачу" rows="3"></textarea>
+          <label class="cat-cta__agree">
+            <input type="checkbox" required>
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <button type="submit" class="cat-cta__btn">Отправить</button>
+          <p class="cat-cta__note">Ответим в течение 30 минут</p>
+        </form>
+      </div>
+    </section>
+
 
   </main>
 
