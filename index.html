@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <base href="/">
@@ -37,7 +37,7 @@
   "name": "Независимая экспертиза в Барнауле — автотехническая, товароведческая, рецензия",
   "description": "Центр независимых технических экспертиз в Барнауле — автотехнические и товароведческие экспертизы и рецензирование по ФЗ-73. Работаем с 2016 года.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "896675@bk.ru",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -53,6 +53,67 @@
 }
   </script>
 
+  <!-- Organization + LocalBusiness Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://objektiv-expert.ru/#organization",
+      "name": "Центр независимых экспертиз «Объектив-Эксперт»",
+      "url": "https://objektiv-expert.ru/",
+      "telephone": "+79059830969",
+      "email": "896675@bk.ru",
+      "foundingDate": "2016",
+      "logo": "https://objektiv-expert.ru/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "пер. Прудской, д. 69а, оф. 67",
+        "postalCode": "656049",
+        "addressLocality": "Барнаул",
+        "addressRegion": "Алтайский край",
+        "addressCountry": "RU"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+79059830969",
+        "contactType": "customer service",
+        "availableLanguage": "Russian"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://objektiv-expert.ru/#localbusiness",
+      "name": "Центр независимых экспертиз «Объектив-Эксперт»",
+      "image": "https://objektiv-expert.ru/assets/og-image-1200x630.jpg",
+      "url": "https://objektiv-expert.ru/",
+      "telephone": "+79059830969",
+      "email": "896675@bk.ru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "пер. Прудской, д. 69а, оф. 67",
+        "postalCode": "656049",
+        "addressLocality": "Барнаул",
+        "addressRegion": "Алтайский край",
+        "addressCountry": "RU"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "priceRange": "$$",
+      "founder": {
+        "@type": "Organization",
+        "name": "Центр независимых экспертиз"
+      }
+    }
+  ]
+}
+  </script>
+
   <!-- Modular CSS imports -->
   <link rel="stylesheet" href="assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="assets/css/components/footer.css?v=9">
@@ -65,6 +126,22 @@
   <link rel="stylesheet" href="assets/css/components/3d-cards.css?v=9">
   <link rel="stylesheet" href="assets/css/main.css?v=8">
   <link rel="stylesheet" href="assets/css/motion.css?v=8">
+
+  <!-- BreadcrumbList -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://objektiv-expert.ru/"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
@@ -390,7 +467,7 @@
           <details class="faq-seo-item reveal-blur">
             <summary>Где вы находитесь и как связаться?</summary>
             <div class="faq-seo-item__answer">
-              <p>г. Барнаул, пер. Прудской, д. 69а, оф. 67. Телефон: +7 (905) 983-09-69. Email: info@objektiv-expert.ru. Пн–Пт: 9:00–17:00.</p>
+              <p>г. Барнаул, пер. Прудской, д. 69а, оф. 67. Телефон: +7 (905) 983-09-69. Email: 896675@bk.ru. Пн–Пт: 9:00–17:00.</p>
             </div>
           </details>
         </div>
@@ -415,7 +492,7 @@
         <p class="footer__tagline">Кабинет технических экспертиз в Барнауле</p>
         <address class="footer__contact-info">
           <a href="tel:+79059830969" class="footer__contact-link">+7 (905) 983-09-69</a>
-          <a href="mailto:info@objektiv-expert.ru" class="footer__contact-link">info@objektiv-expert.ru</a>
+          <a href="mailto:896675@bk.ru" class="footer__contact-link">896675@bk.ru</a>
           <p class="footer__address">г. Барнаул, пер. Прудской, д. 69а, оф. 67</p>
           <p class="footer__hours">Пн–Пт: 9:00–17:00</p>
         </address>

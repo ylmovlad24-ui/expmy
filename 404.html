@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <base href="/">
@@ -19,29 +19,35 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
 
-  <link rel="stylesheet" href="assets/css/main.css?v=9">
+  <!-- BreadcrumbList -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "404 — Страница не найдена",
-  "description": "Страница не найдена. Независимая экспертиза — центр независимых экспертиз в Барнауле.",
-  "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "пер. Прудской, д. 69а, оф. 67",
-    "postalCode": "656049",
-    "addressLocality": "Барнаул",
-    "addressCountry": "RU"
-  },
-  "openingHours": "Mo-Fr 09:00-17:00",
-  "areaServed": {
-    "@type": "City",
-    "name": "Барнаул"
-  }
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://objektiv-expert.ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Информация",
+      "item": "https://objektiv-expert.ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Страница не найдена",
+      "item": "https://objektiv-expert.ru/404.html"
+    }
+  ]
 }
   </script>
+
+  <link rel="stylesheet" href="assets/css/main.css?v=9">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
