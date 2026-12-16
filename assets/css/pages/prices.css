@@ -64,6 +64,14 @@
   margin: 0;
 }
 
+.prices-hero__disclaimer {
+  font-size: 0.875rem;
+  color: var(--white-75, rgba(255, 255, 255, 0.75));
+  line-height: 1.5;
+  margin: 0;
+  font-style: italic;
+}
+
 .prices-hero__cta {
   margin-top: 8px;
 }
@@ -76,6 +84,52 @@
 
 .prices-hero__cta .btn--primary:hover {
   background: var(--accent-hover, #cf6d15);
+}
+
+/* --- Hero Price Range --- */
+
+.prices-hero-prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 4px;
+}
+
+.prices-hero-prices__item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 0.9375rem;
+}
+
+.prices-hero-prices__label {
+  color: var(--white-75, rgba(255, 255, 255, 0.75));
+  font-weight: 400;
+}
+
+.prices-hero-prices__range {
+  color: var(--white, #ffffff);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .prices-hero-prices {
+    gap: 8px 12px;
+  }
+
+  .prices-hero-prices__item {
+    padding: 8px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .prices-hero-prices__range {
+    font-size: 0.9375rem;
+  }
 }
 
 /* --- Calc Block (Formula + Tabs) --- */
@@ -145,6 +199,21 @@
   font-family: "SF Mono", "Fira Code", monospace;
 }
 
+.prices-formula__disclaimer {
+  background: var(--amber-light, #fef3c7);
+  border: 1px solid var(--amber, #f59e0b);
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 0.9375rem;
+  color: var(--text, #333333);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.prices-formula__disclaimer strong {
+  color: var(--accent, #e67e22);
+}
+
 .prices-formula__legend {
   display: flex;
   flex-direction: column;
@@ -169,38 +238,6 @@
   line-height: 1.6;
   font-style: italic;
   margin: 0;
-}
-
-/* Urgency selector */
-
-.prices-urgency {
-  display: flex;
-  gap: 8px;
-  margin-top: 16px;
-  flex-wrap: wrap;
-}
-
-.prices-urgency__btn {
-  padding: 8px 20px;
-  border: 2px solid var(--border, #e0e4e8);
-  border-radius: 8px;
-  background: var(--white, #ffffff);
-  color: var(--text, #333333);
-  font-size: 0.875rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.prices-urgency__btn:hover {
-  border-color: var(--accent, #e67e22);
-  color: var(--accent, #e67e22);
-}
-
-.prices-urgency__btn--active {
-  border-color: var(--accent, #e67e22);
-  background: var(--accent, #e67e22);
-  color: var(--white, #ffffff);
 }
 
 /* Summary Table */
@@ -282,10 +319,11 @@
   margin-bottom: 4px;
 }
 
-.prices-summary-table__price {
+.prices-summary-table__cell--price {
   font-weight: 600;
   color: var(--primary, #2a5b9a);
   font-size: 0.9375rem;
+  white-space: nowrap;
 }
 
 .prices-summary-table__price--range {
@@ -299,6 +337,11 @@
   font-style: italic;
   margin-top: 16px;
   text-align: center;
+}
+
+.prices-summary-table__note strong {
+  color: var(--accent, #e67e22);
+  font-style: normal;
 }
 
 /* --- Detail Section (Ущерб) --- */
@@ -695,14 +738,6 @@
 
   .prices-formula__equation {
     font-size: 1.125rem;
-  }
-
-  .prices-urgency {
-    flex-direction: column;
-  }
-
-  .prices-urgency__btn {
-    text-align: center;
   }
 
   /* Scrollable tables on mobile */
