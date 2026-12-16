@@ -187,5 +187,12 @@
         return isOpen;
       },
     };
+
+    // Auto-initialize
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
   }
 })();

@@ -39,6 +39,54 @@
     }
   });
 
+  // ===== DROPDOWN HOVER / CLICK =====
+
+  var dropdowns = document.querySelectorAll('.header__nav-dropdown');
+  dropdowns.forEach(function (dropdown) {
+    var toggle = dropdown.querySelector('.header__nav-link--dropdown');
+    var isOpen = false;
+
+    function handleEnter() {
+      if (isOpen) {
+        closeAllDropdowns();
+      } else {
+        openDropdown(dropdown);
+      }
+      isOpen = !isOpen;
+    }
+
+    if (toggle) {
+      toggle.addEventListener('click', function (e) {
+        e.preventDefault();
+        handleEnter();
+      });
+    }
+  });
+
+  // ===== MEGA MENU CATEGORY SWITCH (hover) =====
+
+  var sidebarItems = document.querySelectorAll('.header__mega-sidebar__item');
+  sidebarItems.forEach(function (item) {
+    item.addEventListener('mouseenter', function () {
+      var category = this.getAttribute('data-category');
+
+      // Переключаем активный sidebar item
+      sidebarItems.forEach(function (i) {
+        i.classList.remove('is-active');
+      });
+      this.classList.add('is-active');
+
+      // Переключаем правые панели
+      var panels = document.querySelectorAll('.header__mega-content__panel');
+      panels.forEach(function (panel) {
+        panel.classList.remove('is-active');
+        if (panel.getAttribute('data-category') === category) {
+          panel.classList.add('is-active');
+        }
+      });
+    });
+  });
+
   // ===== ACTIVE STATE =====
 
   var navLinks = document.querySelectorAll('.header__nav-link');
