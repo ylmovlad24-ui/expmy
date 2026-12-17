@@ -6,8 +6,8 @@
   "scripts": {
     "lint": "eslint assets/js/**/*.js",
     "format": "prettier --write assets/{js,css}/**/*.{js,css}",
-    "start": "npx serve . -s -l 8000",
-    "dev": "npx serve . -s -l 8000",
+    "start": "php -S localhost:8000 router.php",
+    "dev": "php -S localhost:8000 router.php",
     "build": "node build.js"
   },
   "dependencies": {

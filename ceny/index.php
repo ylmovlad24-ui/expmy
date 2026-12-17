@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
@@ -66,7 +66,7 @@
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
-  <?php include __DIR__ . '/components/header.php'; ?>
+  <?php include __DIR__ . '/../components/header.php'; ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
   
@@ -392,10 +392,9 @@
     </section>
 
   </main>
-  <?php include __DIR__ . '/components/footer.php'; ?>
+  <?php include __DIR__ . '/../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/burger.js" defer></script>
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>

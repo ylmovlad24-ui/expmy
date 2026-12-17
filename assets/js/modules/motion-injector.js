@@ -7,7 +7,11 @@
 (function () {
   "use strict";
 
-  const basePath = window.PathUtils.getBasePath();
+  // Guard: prevent double execution
+  if (window.__MOTION_INJECTOR_LOADED__) return;
+  window.__MOTION_INJECTOR_LOADED__ = true;
+
+  const basePath = "/";
   const path = window.location.pathname;
   const isSubpage =
     path.indexOf("/sudebnaya/") !== -1 ||
@@ -19,23 +23,22 @@
     path.indexOf("/tovarovedcheskaya-b2b/") !== -1 ||
     path.indexOf("/services/review/") !== -1;
 
-  // === 1. GSAP LOADER (загружается сразу, НЕ defer) ===
+  // === 1. GSAP LOADER (синхронный — выполняется ДО defer-скриптов) ===
   const gsapLoader = document.createElement("script");
-  gsapLoader.src = basePath + "assets/js/modules/gsap-loader.js";
-  gsapLoader.async = true;
+  gsapLoader.src = "/assets/js/modules/gsap-loader.js";
   document.head.appendChild(gsapLoader);
 
   // === 2. ЛЁГКИЕ СКРИПТЫ (defer — не блокируют рендеринг) ===
   const lightScripts = [
-    basePath + "assets/js/modules/form-micro-interactions.js",
-    basePath + "assets/js/modules/animated-icons.js",
-    basePath + "assets/js/modules/clip-reveals.js",
-    basePath + "assets/js/modules/page-transitions.js",
-    basePath + "assets/js/modules/scroll-velocity.js",
-    basePath + "assets/js/modules/marquee.js",
-    basePath + "assets/js/modules/card-glare.js",
-    basePath + "assets/js/modules/section-spotlight.js",
-    basePath + "assets/js/modules/section-transitions.js",
+    "/assets/js/modules/form-micro-interactions.js",
+    "/assets/js/modules/animated-icons.js",
+    "/assets/js/modules/clip-reveals.js",
+    "/assets/js/modules/page-transitions.js",
+    "/assets/js/modules/scroll-velocity.js",
+    "/assets/js/modules/marquee.js",
+    "/assets/js/modules/card-glare.js",
+    "/assets/js/modules/section-spotlight.js",
+    "/assets/js/modules/section-transitions.js",
   ];
 
   lightScripts.forEach(function (src) {
@@ -48,10 +51,10 @@
   // === 3. GSAP АНИМАЦИИ (defer — ждут загрузки GSAP) ===
   if (isSubpage) {
     const gsapScripts = [
-      basePath + "assets/js/modules/motion.js?v=3",
-      basePath + "assets/js/modules/uni-steps-motion.js",
-      basePath + "assets/js/modules/webgl-gradient.js",
-      basePath + "assets/js/modules/parallax.js",
+      "/assets/js/modules/motion.js?v=3",
+      "/assets/js/modules/uni-steps-motion.js",
+      "/assets/js/modules/webgl-gradient.js",
+      "/assets/js/modules/parallax.js",
     ];
 
     // Для страницы рецензий
@@ -59,7 +62,7 @@
       path.indexOf("/recenziya/") !== -1 ||
       path.indexOf("/services/review/") !== -1
     ) {
-      gsapScripts.push(basePath + "assets/js/modules/review-motion.js");
+      gsapScripts.push("/assets/js/modules/review-motion.js");
     }
 
     gsapScripts.forEach(function (src) {
@@ -74,9 +77,9 @@
   window.addEventListener("load", function () {
     if (!("ontouchstart" in window)) {
       const heavyScripts = [
-        basePath + "assets/js/modules/lenis-scroll.js",
-        basePath + "assets/js/modules/custom-cursor.js",
-        basePath + "assets/js/modules/3d-cards.js",
+        "/assets/js/modules/lenis-scroll.js",
+        "/assets/js/modules/custom-cursor.js",
+        "/assets/js/modules/3d-cards.js",
       ];
 
       heavyScripts.forEach(function (src) {

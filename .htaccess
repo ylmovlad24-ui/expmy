@@ -1,10 +1,7 @@
-# Включить重写模块
-RewriteEngine On
+# DirectoryIndex
+DirectoryIndex index.php index.html
 
-# Редирект privacy.html -> politika/
-RewriteRule ^privacy\.html$ politika/ [R=301,L]
-
-# MIME типы для статических файлов
+# MIME типы
 <FilesMatch "\.(?:css)$">
     AddType text/css .css
 </FilesMatch>

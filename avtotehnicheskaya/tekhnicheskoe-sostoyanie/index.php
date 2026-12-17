@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta charset="UTF-8">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=103560259', 'ym');
+
+    ym(103560259, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  
+  <!-- /Yandex.Metrika counter -->
+
+  <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Техническое состояние ТС — экспертиза</title>
+  <meta name="description" content="Судебная автотехническая экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы. 5 задач. Определение исправности до и после ДТП.">
+  <meta property="og:title" content="Техническое состояние ТС — Независимая экспертиза">
+  <meta property="og:description" content="Экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
+  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/hero.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/main-page.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/marquee.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/sections.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/buttons.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/velocity-effects.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/3d-cards.css?v=9">
+  <link rel="stylesheet" href="/assets/css/main.css?v=8">
+  <link rel="stylesheet" href="/assets/css/motion.css?v=8">
+  <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=111110">
+  <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=1">
+  <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Автотехническая экспертиза — Независимая экспертиза",
+  "description": "Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, следы на ТС и месте ДТП, техническое состояние дороги. 4 вида САТЭ.",
+  "telephone": "+79059830969",
+  "email": "info@objektiv-expert.ru",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "пер. Прудской, д. 69а, оф. 67",
+    "postalCode": "656049",
+    "addressLocality": "Барнаул",
+    "addressCountry": "RU"
+  },
+  "openingHours": "Mo-Fr 09:00-17:00",
+  "areaServed": {
+    "@type": "City",
+    "name": "Барнаул"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+  <?php include __DIR__ . '/../../components/header.php'; ?>
+  <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  
+
+  <main id="main-content">
+
+    <!-- 1. Hero -->
+    <section class="vnesud-hero reveal-entrance">
+      <div class="container vnesud-hero__inner">
+        <div class="vnesud-hero__text">
+          <h1 class="vnesud-hero__title">Судебная экспертиза технического состояния ТС</h1>
+          <div class="vnesud-hero-meta">
+            <p class="vnesud-hero__badge">Тормоза · Рулевое · Шины · Световые приборы</p>
+          </div>
+
+          <!-- Что установит экспертиза -->
+          <div class="vnesud-hero-subject">
+            <h3 class="vnesud-hero-subject__title">Что установит экспертиза</h3>
+            <p class="vnesud-hero-subject__desc">Исправность тормозов, рулевого управления, шин и световых приборов — до и после ДТП, а также влияние неисправностей на возникновение аварии.</p>
+            <div class="vnesud-hero-subject-tags">
+              <span class="vnesud-hero-subject-tag">Тормоза</span>
+              <span class="vnesud-hero-subject-tag">Рулевое управление</span>
+              <span class="vnesud-hero-subject-tag">Шины</span>
+              <span class="vnesud-hero-subject-tag">Световые приборы</span>
+              <span class="vnesud-hero-subject-tag">Время поломки</span>
+            </div>
+          </div>
+
+          <div class="vnesud-hero__actions">
+            <a href="/kontakty/" class="btn btn--primary">Получить консультацию</a>
+            <a href="#directions" class="vnesud-hero__link">Виды экспертизы ></a>
+          </div>
+        </div>
+
+        <div class="vnesud-hero-principles">
+          <div class="vnesud-hero-principle">
+            <svg class="vnesud-hero-principle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <h3 class="vnesud-hero-principle__title">Объективность</h3>
+            <p class="vnesud-hero-principle__desc">Не представляем ни одну из сторон — заключение основано на фактах и методиках, а не на чьих-либо интересах</p>
+          </div>
+          <div class="vnesud-hero-principle">
+            <svg class="vnesud-hero-principle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <h3 class="vnesud-hero-principle__title">Всесторонность</h3>
+            <p class="vnesud-hero-principle__desc">Анализируем все аспекты: тормоза, рулевое, шины, световые приборы, время возникновения неисправности</p>
+          </div>
+          <div class="vnesud-hero-principle">
+            <svg class="vnesud-hero-principle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <h3 class="vnesud-hero-principle__title">Полнота</h3>
+            <p class="vnesud-hero-principle__desc">Фиксируем всё: осмотры, эксперименты, расчёты, фототаблицы — чтобы ни у кого не осталось вопросов</p>
+          </div>
+          <div class="vnesud-hero-principle vnesud-hero-principle--highlight">
+            <svg class="vnesud-hero-principle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3 class="vnesud-hero-principle__title">Эксперты в реестре Минюста</h3>
+            <p class="vnesud-hero-principle__desc">Наши эксперты включены в ЕГР — это гарантирует право на проведение судебных экспертиз</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vnesud-section reveal">
+      <div class="container">
+        <h2 class="vnesud-section__title">Объекты экспертизы</h2>
+        <p class="vnesud-section__subtitle">То, что исследуется при проведении экспертизы</p>
+
+        <div class="vnesud-objects-grid">
+          <div class="vnesud-object-card">
+            <div class="vnesud-object-card__icon-wrap">
+              <svg class="vnesud-object-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M19 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M7 17v2a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2"/></svg>
+            </div>
+            <h3 class="vnesud-object-card__title">Транспортные средства</h3>
+            <p class="vnesud-object-card__desc">Автомототранспорт, городской электротранспорт, тракторы, самоходные механизмы — их агрегаты, детали, фрагменты и следы на них.</p>
+          </div>
+
+          <div class="vnesud-object-card">
+            <div class="vnesud-object-card__icon-wrap vnesud-object-card__icon-wrap--blue">
+              <svg class="vnesud-object-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3 class="vnesud-object-card__title">Фото- и видеоизображения</h3>
+            <p class="vnesud-object-card__desc">Фото места ДТП, ТС, следов, повреждений — не требующие правовой оценки.</p>
+          </div>
+
+          <div class="vnesud-object-card">
+            <div class="vnesud-object-card__icon-wrap vnesud-object-card__icon-wrap--purple">
+              <svg class="vnesud-object-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <h3 class="vnesud-object-card__title">Материалы дела</h3>
+            <p class="vnesud-object-card__desc">Схемы ДТП, протоколы осмотра ТС, материалы уголовного или гражданского дела.</p>
+          </div>
+        </div>
+
+        <p class="vnesud-section__subtitle" style="margin-top: 16px; font-size: 0.875rem; color: var(--text-light); margin-bottom: 0;">Не являются объектами исследования САТЭ: морские, речные, воздушные и железнодорожные ТС.</p>
+      </div>
+    </section>
+
+    <section class="vnesud-section vnesud-section--alt reveal">
+      <div class="container">
+        <h2 class="vnesud-section__title">Задачи экспертизы</h2>
+        <p class="vnesud-section__subtitle">Сгруппированы по направлениям</p>
+
+        <div class="vnesud-task-groups">
+          <!-- Группа 1: Состояние узлов -->
+          <div class="vnesud-task-group">
+            <div class="vnesud-task-group__header">
+              <div class="vnesud-task-group__icon-wrap">
+                <svg class="vnesud-task-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M19 17h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/><path d="M7 17v2a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2"/></svg>
+              </div>
+              <h3 class="vnesud-task-group__title">Состояние узлов и систем</h3>
+              <span class="vnesud-task-group__count">2 задачи</span>
+            </div>
+            <ul class="vnesud-task-group__list">
+              <li class="task-item"><span class="task-item__num">1</span><span class="task-item__text">Установление технического состояния ТС, их отдельных узлов, механизмов, систем, агрегатов.</span></li>
+              <li class="task-item"><span class="task-item__num">2</span><span class="task-item__text">Установление причин и времени возникновения неисправности, возможности своевременного выявления её лицами, ответственными за ТС.</span></li>
+            </ul>
+          </div>
+
+          <!-- Группа 2: Влияние на ДТП -->
+          <div class="vnesud-task-group">
+            <div class="vnesud-task-group__header">
+              <div class="vnesud-task-group__icon-wrap vnesud-task-group__icon-wrap--blue">
+                <svg class="vnesud-task-group__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <h3 class="vnesud-task-group__title">Влияние неисправностей на ДТП</h3>
+              <span class="vnesud-task-group__count">3 задачи</span>
+            </div>
+            <ul class="vnesud-task-group__list">
+              <li class="task-item"><span class="task-item__num">3</span><span class="task-item__text">Установление причинно-следственных связей между неисправностью и ДТП.</span></li>
+              <li class="task-item"><span class="task-item__num">4</span><span class="task-item__text">Установление технической возможности предотвращения ДТП при определённом техническом состоянии ТС.</span></li>
+              <li class="task-item"><span class="task-item__num">5</span><span class="task-item__text">Установление обстоятельств, связанных с техническим состоянием ТС, которые способствовали возникновению ДТП.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <?php $exclude_slug = 'tekhnicheskoe-sostoyanie'; include '../../components/avtotech-common/kak-issleduetsya.php'; ?>
+
+    <?php include '../../components/avtotech-common/ishodnye-dannie.php'; ?>
+
+    <?php include '../../components/avtotech-common/directions.php'; ?>
+
+    <?php include '../../components/avtotech-common/etapy.php'; ?>
+
+    <?php include '../../components/avtotech-common/faq.php'; ?>
+  </main>
+
+  <?php include __DIR__ . '/../../components/footer.php'; ?>
+
+  <script src="/assets/js/lib/utils.js" defer></script>
+  <script src="/assets/js/modules/faq.js" defer></script>
+  <script src="/assets/js/modules/smooth-scroll.js" defer></script>
+  <script src="/assets/js/modules/scroll-animations.js" defer></script>
+  <script src="/assets/js/modules/path-utils.js" defer></script>
+
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/modules/motion-injector.js" defer></script>
+<!-- Bitrix24 CRM button -->
+<script>
+  (function(w,d,u){
+    var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
+    var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
+  })(window,document,'https://cdn-ru.bitrix24.ru/b28395472/crm/site_button/loader_1_4bhu01.js');
+</script>
+</body>
+</html>

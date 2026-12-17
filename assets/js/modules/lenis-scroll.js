@@ -5,6 +5,10 @@
 (function () {
   "use strict";
 
+  // Guard: prevent double initialization
+  if (window.__LENIS_SCROLL_LOADED__) return;
+  window.__LENIS_SCROLL_LOADED__ = true;
+
   var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (prefersReducedMotion) return;
 

@@ -2,6 +2,11 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   root: '.',
+  server: {
+    port: 8000,
+    open: false,
+    strictPort: true,
+  },
   build: {
     outDir: 'dist',
     sourcemap: false,
