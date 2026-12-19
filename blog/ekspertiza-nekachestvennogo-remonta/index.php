@@ -77,6 +77,19 @@
   ]
 }
   </script>
+
+  <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/hero.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/main-page.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/marquee.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/sections.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/buttons.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/velocity-effects.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/3d-cards.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
+  <link rel="stylesheet" href="/assets/css/main.css?v=9">
+  <link rel="stylesheet" href="/assets/css/motion.css?v=9">
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
