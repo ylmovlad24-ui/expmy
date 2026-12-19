@@ -132,15 +132,29 @@
         </button>
         <div class="header__menu-accordion__content">
           <a href="/avtotehnicheskaya/" class="header__menu-accordion__item">Автотехническая</a>
+          <a href="/avtotehnicheskaya/obstoyatelstva-dtp/" class="header__menu-accordion__item">Обстоятельства ДТП</a>
+          <a href="/avtotehnicheskaya/tekhnicheskoe-sostoyanie/" class="header__menu-accordion__item">Техническое состояние ТС</a>
+          <a href="/avtotehnicheskaya/sledy/" class="header__menu-accordion__item">Следы на ТС и месте ДТП</a>
+
           <a href="/avtotovarovedcheskaya/" class="header__menu-accordion__item">Автотовароведческая</a>
+          <a href="/avtotovarovedcheskaya/osago/" class="header__menu-accordion__item">В рамках ОСАГО</a>
+          <a href="/avtotovarovedcheskaya/kasko/" class="header__menu-accordion__item">В рамках КАСКО</a>
+          <a href="/avtotovarovedcheskaya/sudebnyj-raschet/" class="header__menu-accordion__item">Судебный или внесудебный расчёт</a>
+          <a href="/avtotovarovedcheskaya/osago-repair/" class="header__menu-accordion__item">После ремонта по ОСАГО</a>
+          <a href="/avtotovarovedcheskaya/posle-remonta-sto/" class="header__menu-accordion__item">После ремонта в СТО</a>
+          <a href="/avtotovarovedcheskaya/otsenka-kachestva-ts/" class="header__menu-accordion__item">Оценка качества ТС</a>
+
           <a href="/tovarovedcheskaya/" class="header__menu-accordion__item">Товароведческая</a>
+          <a href="/tovarovedcheskaya/transportnye-sredstva/" class="header__menu-accordion__item">Транспортные средства</a>
+          <a href="/tovarovedcheskaya/stroitelnye-tovary/" class="header__menu-accordion__item">Строительные товары</a>
+          <a href="/tovarovedcheskaya/oborudovanie/" class="header__menu-accordion__item">Машины и оборудование</a>
         </div>
       </div>
 
-      <!-- Эксперты -->
-      <a href="/eksperty/" class="header__menu-link">Эксперты</a>
+      <!-- FAQ -->
+      <a href="/faq/" class="header__menu-link">FAQ</a>
 
-      <!-- Прямые ссылки -->
+      <!-- Цены -->
       <a href="/ceny/" class="header__menu-link">Цены</a>
 
       <!-- О компании -->

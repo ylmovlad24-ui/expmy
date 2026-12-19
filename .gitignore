@@ -41,3 +41,6 @@ api/config.php
 .env
 .env.local
 *.env
+
+# Deploy logs
+deploy_progress.txt

@@ -84,6 +84,27 @@
       });
     });
 
+    // Accordion toggle
+    const accordionToggles = menuPanel.querySelectorAll(".header__menu-accordion__toggle");
+    accordionToggles.forEach(function (toggle) {
+      toggle.addEventListener("click", function (e) {
+        e.preventDefault();
+        var accordion = toggle.closest(".header__menu-accordion");
+        var content = accordion ? accordion.querySelector(".header__menu-accordion__content") : null;
+        var expanded = toggle.getAttribute("aria-expanded") === "true";
+
+        toggle.setAttribute("aria-expanded", String(!expanded));
+
+        if (accordion) {
+          accordion.classList.toggle("open", !expanded);
+        }
+
+        if (content) {
+          content.style.display = expanded ? "none" : "block";
+        }
+      });
+    });
+
     // Store handlers for cleanup
     keydownEscapeHandler = function (e) {
       if (e.key === "Escape" && isOpen) {

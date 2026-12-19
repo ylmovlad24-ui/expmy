@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/vnesudebnaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Внесудебная экспертиза в Барнауле — объективная оценка</title>
-  <meta name="description" content="Независимая внесудебная экспертиза: объективная оценка на строго научной основе. Факты, методика, расчёты. Заключение для претензии и суда.">
-  <meta property="og:title" content="Внесудебная экспертиза — Независимая экспертиза">
-  <meta property="og:description" content="Независимая внесудебная экспертиза: объективная оценка на строго научной основе. Факты, методика, расчёты.">
+  <title>Внесудебная экспертиза в Барнауле — объективная оценка для претензии</title>
+  <meta name="description" content="Внесудебная экспертиза в Барнауле и Алтайском крае: объективная оценка для претензии и суда. Автотехническая, товароведческая. Заключение с расчётами.">
+  <meta property="og:title" content="Внесудебная экспертиза в Барнауле — объективная оценка для претензии">
+  <meta property="og:description" content="Внесудебная экспертиза в Барнауле и Алтайском крае: объективная оценка для претензии и суда. Автотехническая, товароведческая. Заключение с расчётами.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/vnesudebnaya/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -120,7 +120,7 @@
     <section class="cat-hero reveal-entrance">
       <div class="container cat-hero__inner">
         <div class="cat-hero__text">
-          <h1 class="cat-hero__title">Независимая внесудебная экспертиза: объективная оценка</h1>
+          <h1 class="cat-hero__title">Внесудебная экспертиза в Барнауле</h1>
           <p class="cat-hero__badge">Объективность обеспечивается структурой: вопросы, методика, расчёты — на каждом этапе</p>
           <div class="cat-hero__badges">
           <span class="cat-hero__badge">Объективная оценка</span>
@@ -383,7 +383,8 @@
   <?php include __DIR__ . "/../components/footer.php"; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

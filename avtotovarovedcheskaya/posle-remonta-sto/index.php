@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/posle-remonta-sto/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Оценка качества после ремонта в СТО — Независимая экспертиза</title>
-  <meta name="description" content="Проверка качества ремонта, выполненного в СТО: кузовной ремонт, покраска, электроника. Споры с СТО.">
-  <meta property="og:title" content="Оценка качества после ремонта в СТО — Независимая экспертиза">
-  <meta property="og:description" content="Проверка качества ремонта, выполненного в СТО: кузовной ремонт, покраска, электроника.">
+  <title>Экспертиза после ремонта в СТО в Барнауле — проверка качества</title>
+  <meta name="description" content="Экспертиза после ремонта в СТО в Барнауле: кузовной ремонт, покраска, электроника. Споры с автосервисом.">
+  <meta property="og:title" content="Экспертиза после ремонта в СТО в Барнауле — проверка качества">
+  <meta property="og:description" content="Экспертиза после ремонта в СТО в Барнауле: кузовной ремонт, покраска, электроника. Споры с автосервисом.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/posle-remonta-sto/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -77,7 +77,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Оценка качества после ремонта в СТО</h1>
+          <h1 class="vnesud-hero__title">Экспертиза после ремонта в СТО в Барнауле</h1>
           <p class="vnesud-hero__subtitle">Проверяем качество кузовного ремонта, покраски, электроники — споры с СТО</p>
         </div>
         <div class="vnesud-hero__actions">

@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/tovarovedcheskaya/oborudovanie/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Экспертиза оборудования — товароведческая экспертиза</title>
-  <meta name="description" content="Товароведческая экспертиза оборудования: характеристики, дефекты, безопасность, стоимость. Промышленное, торговое, офисное оборудование.">
-  <meta property="og:title" content="Экспертиза оборудования — товароведческая экспертиза">
-  <meta property="og:description" content="Товароведческая экспертиза оборудования: характеристики, дефекты, безопасность, стоимость.">
+  <title>Товароведческая экспертиза оборудования в Барнауле — проверка качества</title>
+  <meta name="description" content="Товароведческая экспертиза оборудования в Барнауле: характеристики, дефекты, безопасность. Промышленное, торговое.">
+  <meta property="og:title" content="Товароведческая экспертиза оборудования в Барнауле — проверка качества">
+  <meta property="og:description" content="Товароведческая экспертиза оборудования в Барнауле: характеристики, дефекты, безопасность. Промышленное, торговое.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/tovarovedcheskaya/oborudovanie/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -81,7 +81,7 @@
 
         <div class="vnesud-hero__text">
 
-          <h1 class="vnesud-hero__title">Экспертиза оборудования</h1>
+          <h1 class="vnesud-hero__title">Товароведческая экспертиза оборудования в Барнауле</h1>
 
           <div class="vnesud-hero-meta">
 
@@ -350,7 +350,8 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

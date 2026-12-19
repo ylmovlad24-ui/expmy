@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Автотехническая экспертиза — Независимая экспертиза</title>
-  <meta name="description" content="Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, следы на ТС и месте ДТП. 3 вида САТЭ.">
-  <meta property="og:title" content="Автотехническая экспертиза — Независимая экспертиза">
-  <meta property="og:description" content="Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, следы на ТС и месте ДТП. 3 вида САТЭ.">
+  <title>Автотехническая экспертиза в Барнауле — судебная и внесудебная</title>
+  <meta name="description" content="Автотехническая экспертиза в Барнауле: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.">
+  <meta property="og:title" content="Автотехническая экспертиза в Барнауле — судебная и внесудебная">
+  <meta property="og:description" content="Автотехническая экспертиза в Барнауле: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/">
   <meta property="og:locale" content="ru_RU">
@@ -81,7 +81,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Автотехническая экспертиза</h1>
+          <h1 class="vnesud-hero__title">Автотехническая экспертиза в Барнауле</h1>
           <p class="vnesud-hero__badge">Судебная экспертиза обстоятельств ДТП, технического состояния ТС, следов на ТС и месте ДТП, технического состояния дороги</p>
           <div class="vnesud-hero__actions">
             <a href="kontakty/" class="btn btn--primary">Получить консультацию</a>
@@ -202,7 +202,8 @@
   <?php include __DIR__ . '/../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

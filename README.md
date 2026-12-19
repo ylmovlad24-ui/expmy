@@ -189,6 +189,62 @@ npm run format  # Prettier
 
 Header и footer загружаются динамически через `components-loader.js` из файлов `components/header.html` и `components/footer.html`.
 
+## Локальная разработка
+
+```powershell
+# 1. Установить зависимости
+npm install
+
+# 2. Запустить сервер (рекомендуется)
+node server.js
+# или через PHP
+npm run dev
+
+# 3. Открыть http://localhost:8000
+```
+
+`server.js` — Node.js сервер с SPA-роутингом, BOM-stripping, правильными MIME-типами.
+`npm run dev` — PHP встроенный сервер через `router.php`.
+
+### Сборка
+
+```powershell
+# Сборка CSS/JS через Vite + копирование статики в dist/
+npm run build
+# или
+node build.js
+```
+
+Результат — директория `dist/`, готовая к деплою.
+
+## Деплой на продакшн
+
+Подробная документация: [DEPLOYMENT.md](DEPLOYMENT.md)
+
+### Быстрый деплой
+
+```powershell
+python deploy_ftp.py
+```
+
+Автоматически выгружает файлы на FTP, исключая dev-файлы (`node_modules`, `.git`, скрипты и т.д.).
+
+### Проверка соответствия
+
+```powershell
+python compare_ftp_direct.py
+```
+
+Сравнивает файлы на FTP с локальными без скачивания.
+
+### Параметры FTP
+
+| Параметр | Значение |
+|----------|----------|
+| Сервер | `ruvip69.hostiman.ru:21` |
+| Логин | `s277847` |
+| Корень | `/www/exper` |
+
 ## Готовность к миграции
 
 Проект готов к переносу в CMS 1С-Битрикс. Структура страниц плоская и логична для переноса в инфоблоки `bitrix:news`.

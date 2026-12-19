@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/sudebnyj-raschet/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Судебный или внесудебный расчёт ущерба — Независимая экспертиза</title>
-  <meta name="description" content="Автотовароведческая экспертиза: рыночная стоимость, реальный ущерб, УТС, износ. Для суда и досудебной претензии.">
-  <meta property="og:title" content="Судебный или внесудебный расчёт ущерба — Независимая экспертиза">
-  <meta property="og:description" content="Автотовароведческая экспертиза: рыночная стоимость, реальный ущерб, УТС, износ.">
+  <title>Расчёт ущерба автомобиля в Барнауле — судебная и внесудебная экспертиза</title>
+  <meta name="description" content="Расчёт ущерба автомобиля в Барнауле: рыночная стоимость, реальный ущерб, УТС, износ. Для суда и досудебной претензии.">
+  <meta property="og:title" content="Расчёт ущерба автомобиля в Барнауле — судебная и внесудебная экспертиза">
+  <meta property="og:description" content="Расчёт ущерба автомобиля в Барнауле: рыночная стоимость, реальный ущерб, УТС, износ. Для суда и досудебной претензии.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/sudebnyj-raschet/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -77,7 +77,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Судебный или внесудебный расчёт ущерба</h1>
+          <h1 class="vnesud-hero__title">Расчёт ущерба автомобиля в Барнауле</h1>
           <p class="vnesud-hero__subtitle">Определяем рыночную стоимость, реальный ущерб, УТС, износ — для суда или досудебной претензии</p>
         </div>
         <div class="vnesud-hero__actions">

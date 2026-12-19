@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/recenziya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Рецензия на экспертизу — оценка заключения эксперта</title>
-  <meta name="description" content="Рецензия на чужое заключение эксперта: бесплатная оценка перспектив, письменная рецензия по 110+ критериям. Ходатайство о повторной экспертизе.">
-  <meta property="og:title" content="Рецензия на экспертизу — Независимая экспертиза">
-  <meta property="og:description" content="Бесплатная оценка + письменная рецензия на чужое заключение. 110+ критериев.">
+  <title>Рецензия на судебную экспертизу — проверка заключения по 110+ критериям</title>
+  <meta name="description" content="Рецензия на судебную экспертизу: бесплатная оценка перспектив, письменная рецензия по 110+ критериям. Ходатайство о повторной экспертизе. По всей России.">
+  <meta property="og:title" content="Рецензия на судебную экспертизу — проверка заключения по 110+ критериям">
+  <meta property="og:description" content="Рецензия на судебную экспертизу: бесплатная оценка перспектив, письменная рецензия по 110+ критериям. Ходатайство о повторной экспертизе. По всей России.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://objektiv-expert.ru/recenziya/">
@@ -109,7 +109,7 @@
     <section class="cat-hero reveal-entrance">
       <div class="container cat-hero__inner">
         <div class="cat-hero__text">
-          <h1 class="cat-hero__title">Рецензия на чужое заключение — когда экспертизе оппонента верить нельзя</h1>
+          <h1 class="cat-hero__title">Рецензия на судебную экспертизу</h1>
           <p class="cat-hero__badge">Бесплатная оценка перспектив > письменная рецензия по 110+ критериям</p>
           <div class="cat-hero__badges">
           <span class="cat-hero__badge">Бесплатная оценка</span>
@@ -344,7 +344,8 @@
   <?php include __DIR__ . "/../components/footer.php"; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

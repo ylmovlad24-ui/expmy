@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Техническое состояние ТС — экспертиза</title>
-  <meta name="description" content="Судебная автотехническая экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы. 5 задач. Определение исправности до и после ДТП.">
-  <meta property="og:title" content="Техническое состояние ТС — Независимая экспертиза">
-  <meta property="og:description" content="Экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы.">
+  <title>Техническое состояние ТС — автотехническая экспертиза в Барнауле</title>
+  <meta name="description" content="Экспертиза технического состояния ТС в Барнауле: тормоза, рулевое, шины, светов��е приборы. Исправность до и после ДТП.">
+  <meta property="og:title" content="Техническое состояние ТС — автотехническая экспертиза в Барнауле">
+  <meta property="og:description" content="Экспертиза технического состояния ТС в Барнауле: тормоза, рулевое, шины, световые приборы. Исправность до и после ДТП.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -78,7 +78,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Судебная экспертиза технического состояния ТС</h1>
+          <h1 class="vnesud-hero__title">Экспертиза технического состояния ТС в Барнауле</h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Тормоза · Рулевое · Шины · Световые приборы</p>
           </div>
@@ -216,7 +216,8 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

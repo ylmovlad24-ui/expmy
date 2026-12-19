@@ -253,7 +253,8 @@
 
   <?php include __DIR__ . "/../components/footer.php"; ?>
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>

@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/osago/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Экспертиза в рамках ОСАГО — Независимая экспертиза</title>
-  <meta name="description" content="Автотовароведческая экспертиза в рамках ОСАГО по методике ЦБ РФ: стоимость ремонта, УТС, страховое возмещение. Помогаем получить полную выплату.">
-  <meta property="og:title" content="Экспертиза в рамках ОСАГО — Независимая экспертиза">
-  <meta property="og:description" content="Автотовароведческая экспертиза в рамках ОСАГО: стоимость ремонта, УТС, страховое возмещение.">
+  <title>Экспертиза по ОСАГО в Барнауле — проверка расчёта страховой</title>
+  <meta name="description" content="Экспертиза по ОСАГО в Барнауле: проверка расчёта страховой, УТС, износ. Помогаем получить полную выплату.">
+  <meta property="og:title" content="Экспертиза по ОСАГО в Барнауле — проверка расчёта страховой">
+  <meta property="og:description" content="Экспертиза по ОСАГО в Барнауле: проверка расчёта страховой, УТС, износ. Помогаем получить полную выплату.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/osago/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -79,7 +79,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Автотовароведческая экспертиза в рамках ОСАГО</h1>
+          <h1 class="vnesud-hero__title">Экспертиза по ОСАГО в Барнауле</h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Стоимость ремонта · УТС · Страховое возмещение</p>
           </div>
@@ -216,7 +216,8 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

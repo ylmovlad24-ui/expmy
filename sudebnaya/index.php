@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/sudebnaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Судебная экспертиза в Барнауле — назначение, ходатайство</title>
-  <meta name="description" content="Судебная экспертиза: механика назначения через ходатайство. Гарантийное письмо, депозит суда, исследование, пояснения эксперта в заседании. Шаблон ходатайства.">
-  <meta property="og:title" content="Судебная экспертиза — Независимая экспертиза">
-  <meta property="og:description" content="Судебная экспертиза: механика назначения через ходатайство. Гарантийное письмо, депозит суда, исследование, пояснения эксперта.">
+  <title>Судебная экспертиза в Барнауле — назначение, ходатайство, защита</title>
+  <meta name="description" content="Судебная экспертиза в Барнауле: ходатайство о назначении, гарантийное письмо, депозит суда, защита в заседании. Автотехническая, товароведческая.">
+  <meta property="og:title" content="Судебная экспертиза в Барнауле — назначение, ходатайство, защита">
+  <meta property="og:description" content="Судебная экспертиза в Барнауле: ходатайство о назначении, гарантийное письмо, депозит суда, защита в заседании. Автотехническая, товароведческая.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://objektiv-expert.ru/sudebnaya/">
@@ -111,7 +111,7 @@
     <section class="cat-hero reveal-entrance">
       <div class="container cat-hero__inner">
         <div class="cat-hero__text">
-          <h1 class="cat-hero__title">Судебная экспертиза</h1>
+          <h1 class="cat-hero__title">Судебная экспертиза в Барнауле</h1>
           <p class="cat-hero__badge">Механика назначения: вопросы > гарантийное письмо > ходатайство > депозит > исследование > пояснения</p>
           <div class="cat-hero__badges">
           <span class="cat-hero__badge">Ходатайство о назначении</span>
@@ -384,7 +384,8 @@
   <?php include __DIR__ . "/../components/footer.php"; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/kasko/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Экспертиза в рамках КАСКО — Независимая экспертиза</title>
-  <meta name="description" content="Автотовароведческая экспертиза в рамках КАСКО: определение ущерба, стоимости ремонта, УТС, износ. Помогаем получить полную выплату по полису КАСКО.">
-  <meta property="og:title" content="Экспертиза в рамках КАСКО — Независимая экспертиза">
-  <meta property="og:description" content="Автотовароведческая экспертиза в рамках КАСКО: стоимость ремонта, УТС, страховое возмещение.">
+  <title>Экспертиза по КАСКО в Барнауле — проверка выплаты страховой</title>
+  <meta name="description" content="Экспертиза по КАСКО в Барнауле: определение ущерба, стоимости ремонта, УТС. Помогаем получить полную выплату.">
+  <meta property="og:title" content="Экспертиза по КАСКО в Барнауле — проверка выплаты страховой">
+  <meta property="og:description" content="Экспертиза по КАСКО в Барнауле: определение ущерба, стоимости ремонта, УТС. Помогаем получить полную выплату.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/kasko/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -69,7 +69,7 @@
     <section class="vnesud-hero">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза в рамках КАСКО</h1>
+          <h1 class="vnesud-hero__title">Экспертиза по КАСКО в Барнауле</h1>
           <p class="vnesud-hero__subtitle">Определяем реальный ущерб, стоимость ремонта и УТС по полису КАСКО</p>
         </div>
         <div class="vnesud-hero__actions">

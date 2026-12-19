@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/osago-repair/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Экспертиза после некачественного ремонта ОСАГО — Независимая экспертиза</title>
-  <meta name="description" content="Экспертиза после некачественного ремонта ОСАГО: проверка качества ремонта по направлению страховой, неоригинальные запчасти, неустранённые повреждения.">
-  <meta property="og:title" content="Экспертиза после некачественного ремонта ОСАГО — Независимая экспертиза">
-  <meta property="og:description" content="Экспертиза после некачественного ремонта ОСАГО: проверка качества ремонта, неоригинальные запчасти, неустранённые повреждения.">
+  <title>Экспертиза после некачественного ремонта ОСАГО в Барнауле</title>
+  <meta name="description" content="Экспертиза после некачественного ремонта ОСАГО в Барнауле: проверка качества, неоригинальные запчасти, неустранённые повреждения.">
+  <meta property="og:title" content="Экспертиза после некачественного ремонта ОСАГО в Барнауле">
+  <meta property="og:description" content="Экспертиза после некачественного ремонта ОСАГО в Барнауле: проверка качества, неоригинальные ��апчасти, неустранённые повреждения.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/osago-repair/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -79,7 +79,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза после некачественного ремонта ОСАГО</h1>
+          <h1 class="vnesud-hero__title">Экспертиза после некачественного ремонта ОСАГО в Барнауле</h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Качество ремонта · Оригинальность запчастей · Соответствие протоколу</p>
           </div>
@@ -216,7 +216,8 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

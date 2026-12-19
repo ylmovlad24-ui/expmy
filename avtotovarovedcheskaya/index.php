@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Автотовароведческая экспертиза — Независимая экспертиза</title>
-  <meta name="description" content="Автотовароведческая экспертиза: рыночная стоимость, ремонт, УТС, износ, идентификация. Судебная, внесудебная, рецензия.">
-  <meta property="og:title" content="Автотовароведческая экспертиза — Независимая экспертиза">
-  <meta property="og:description" content="Автотовароведческая экспертиза: рыночная стоимость, ремонт, УТС, износ, идентификация. Судебная, внесудебная, рецензия.">
+  <title>Автотовароведческая экспертиза в Барнауле — ОСАГО, КАСКО</title>
+  <meta name="description" content="Автотовароведческая экспертиза в Барнауле: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.">
+  <meta property="og:title" content="Автотовароведческая экспертиза в Барнауле — ОСАГО, КАСКО">
+  <meta property="og:description" content="Автотовароведческая экспертиза в Барнауле: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/">
   <meta property="og:locale" content="ru_RU">
@@ -82,7 +82,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Автотовароведческая экспертиза</h1>
+          <h1 class="vnesud-hero__title">Автотовароведческая экспертиза в Барнауле</h1>
           <p class="vnesud-hero__badge">Специальность 13.4 — стоимость ТС, ремонт, УТС, износ, качество · Судебная и внесудебная</p>
           <div class="vnesud-hero__actions">
             <a href="kontakty/" class="btn btn--primary">Получить консультацию</a>
@@ -253,7 +253,8 @@
   <?php include __DIR__ . '/../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
+    <script src="/assets/js/modules/burger.js" defer></script>
+$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

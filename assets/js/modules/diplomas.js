@@ -183,6 +183,8 @@
     overlay.appendChild(nextBtn);
     overlay.appendChild(container);
     document.body.appendChild(overlay);
+    
+    lightboxEl = overlay;
   }
 
   // === Открыть lightbox ===

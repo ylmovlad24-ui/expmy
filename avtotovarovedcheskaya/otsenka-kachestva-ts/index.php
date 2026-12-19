@@ -19,10 +19,10 @@
 
   <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/otsenka-kachestva-ts/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Оценка качества транспортного средства — Независимая экспертиза</title>
-  <meta name="description" content="Проверка качества новых и б/у машин: заводской брак, дефекты сборки, несоответствие комплектации.">
-  <meta property="og:title" content="Оценка качества транспортного средства — Независимая экспертиза">
-  <meta property="og:description" content="Проверка качества новых и б/у машин: заводской брак, дефекты сборки, несоответствие комплектации.">
+  <title>Оценка качества автомобиля в Барнауле — проверка перед покупкой</title>
+  <meta name="description" content="Оценка качества автомобиля в Барнауле: заводской брак, дефекты сборки, комплектация. Проверка перед покупкой.">
+  <meta property="og:title" content="Оценка качества автомобиля в Барнауле — проверка перед покупкой">
+  <meta property="og:description" content="Оценка качества автомобиля в Барнауле: заводской брак, дефекты сборки, комплектация. Проверка перед покупкой.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/otsenka-kachestva-ts/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -77,7 +77,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Оценка качества транспортного средства</h1>
+          <h1 class="vnesud-hero__title">Оценка качества автомобиля в Барнауле</h1>
           <p class="vnesud-hero__subtitle">Проверяем новые и б/у машины — заводской брак, дефекты, несоответствие</p>
         </div>
         <div class="vnesud-hero__actions">
