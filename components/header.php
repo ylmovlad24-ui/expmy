@@ -73,6 +73,9 @@
       <!-- FAQ -->
       <a href="/faq/" class="header__nav-link">FAQ</a>
 
+      <!-- Блог -->
+      <a href="/blog/" class="header__nav-link">Блог</a>
+
       <!-- О компании — Dropdown -->
       <div class="header__nav-dropdown header__nav-dropdown--simple" data-dropdown="about">
         <button class="header__nav-link header__nav-link--dropdown" aria-expanded="false" aria-controls="dropdown-about">
@@ -153,6 +156,9 @@
 
       <!-- FAQ -->
       <a href="/faq/" class="header__menu-link">FAQ</a>
+
+      <!-- Блог -->
+      <a href="/blog/" class="header__menu-link">Блог</a>
 
       <!-- Цены -->
       <a href="/ceny/" class="header__menu-link">Цены</a>
