@@ -84,6 +84,22 @@
       });
     });
 
+    // Category links (close menu on click)
+    const categoryLinks = menuPanel.querySelectorAll(".header__menu-category__list a");
+    categoryLinks.forEach(function (link) {
+      link.addEventListener("click", function () {
+        closeMenu();
+      });
+    });
+
+    // Category "Все" links (close menu on click)
+    const categoryAllLinks = menuPanel.querySelectorAll(".header__menu-category__all");
+    categoryAllLinks.forEach(function (link) {
+      link.addEventListener("click", function () {
+        closeMenu();
+      });
+    });
+
     // Accordion toggle
     const accordionToggles = menuPanel.querySelectorAll(".header__menu-accordion__toggle");
     accordionToggles.forEach(function (toggle) {

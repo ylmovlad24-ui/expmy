@@ -35,6 +35,7 @@
                   <li><a href="/avtotehnicheskaya/obstoyatelstva-dtp/">Обстоятельства ДТП</a></li>
                   <li><a href="/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">Техническое состояние ТС</a></li>
                   <li><a href="/avtotehnicheskaya/sledy/">Следы на ТС и месте ДТП</a></li>
+                  <li><a href="/avtotehnicheskaya/video-zvuk/">Криминалистическая экспертиза видео- и звукозаписей</a></li>
                 </ul>
               </div>
 
@@ -69,9 +70,6 @@
 
       <!-- Цены -->
       <a href="/ceny/" class="header__nav-link" data-page="prices">Цены</a>
-
-      <!-- FAQ -->
-      <a href="/faq/" class="header__nav-link">FAQ</a>
 
       <!-- Блог -->
       <a href="/blog/" class="header__nav-link">Блог</a>
@@ -125,42 +123,55 @@
   <!-- Mobile Menu Panel -->
   <div class="header__menu-panel">
     <nav class="header__menu-nav">
-      <!-- Экспертизы -->
-      <div class="header__menu-accordion">
-        <button class="header__menu-accordion__toggle" aria-expanded="false">
-          <span>Экспертизы</span>
-          <svg class="header__menu-accordion__arrow" viewBox="0 0 12 8" fill="none">
-            <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-        <div class="header__menu-accordion__content">
-          <a href="/avtotehnicheskaya/" class="header__menu-accordion__item">Автотехническая</a>
-          <a href="/avtotehnicheskaya/obstoyatelstva-dtp/" class="header__menu-accordion__item">Обстоятельства ДТП</a>
-          <a href="/avtotehnicheskaya/tekhnicheskoe-sostoyanie/" class="header__menu-accordion__item">Техническое состояние ТС</a>
-          <a href="/avtotehnicheskaya/sledy/" class="header__menu-accordion__item">Следы на ТС и месте ДТП</a>
 
-          <a href="/avtotovarovedcheskaya/" class="header__menu-accordion__item">Автотовароведческая</a>
-          <a href="/avtotovarovedcheskaya/osago/" class="header__menu-accordion__item">В рамках ОСАГО</a>
-          <a href="/avtotovarovedcheskaya/kasko/" class="header__menu-accordion__item">В рамках КАСКО</a>
-          <a href="/avtotovarovedcheskaya/sudebnyj-raschet/" class="header__menu-accordion__item">Судебный или внесудебный расчёт</a>
-          <a href="/avtotovarovedcheskaya/osago-repair/" class="header__menu-accordion__item">После ремонта по ОСАГО</a>
-          <a href="/avtotovarovedcheskaya/posle-remonta-sto/" class="header__menu-accordion__item">После ремонта в СТО</a>
-          <a href="/avtotovarovedcheskaya/otsenka-kachestva-ts/" class="header__menu-accordion__item">Оценка качества ТС</a>
-
-          <a href="/tovarovedcheskaya/" class="header__menu-accordion__item">Товароведческая</a>
-          <a href="/tovarovedcheskaya/transportnye-sredstva/" class="header__menu-accordion__item">Транспортные средства</a>
-          <a href="/tovarovedcheskaya/stroitelnye-tovary/" class="header__menu-accordion__item">Строительные товары</a>
-          <a href="/tovarovedcheskaya/oborudovanie/" class="header__menu-accordion__item">Машины и оборудование</a>
+      <!-- Автотехническая экспертиза -->
+      <div class="header__menu-category">
+        <div class="header__menu-category__header">
+          <span class="header__menu-category__title">Автотехническая</span>
+          <a href="/avtotehnicheskaya/" class="header__menu-category__all">Все</a>
         </div>
+        <ul class="header__menu-category__list">
+          <li><a href="/avtotehnicheskaya/obstoyatelstva-dtp/">Обстоятельства ДТП</a></li>
+          <li><a href="/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">Техническое состояние ТС</a></li>
+          <li><a href="/avtotehnicheskaya/sledy/">Следы на ТС и месте ДТП</a></li>
+          <li><a href="/avtotehnicheskaya/video-zvuk/">Криминалистическая экспертиза видео- и звукозаписей</a></li>
+        </ul>
       </div>
 
-      <!-- FAQ -->
-      <a href="/faq/" class="header__menu-link">FAQ</a>
+      <!-- Автотовароведческая экспертиза -->
+      <div class="header__menu-category">
+        <div class="header__menu-category__header">
+          <span class="header__menu-category__title">Автотовароведческая</span>
+          <a href="/avtotovarovedcheskaya/" class="header__menu-category__all">Все</a>
+        </div>
+        <ul class="header__menu-category__list">
+          <li><a href="/avtotovarovedcheskaya/osago/">В рамках ОСАГО</a></li>
+          <li><a href="/avtotovarovedcheskaya/kasko/">В рамках КАСКО</a></li>
+          <li><a href="/avtotovarovedcheskaya/sudebnyj-raschet/">Судебный или внесудебный расчёт</a></li>
+          <li><a href="/avtotovarovedcheskaya/osago-repair/">После ремонта по ОСАГО</a></li>
+          <li><a href="/avtotovarovedcheskaya/posle-remonta-sto/">После ремонта в СТО</a></li>
+          <li><a href="/avtotovarovedcheskaya/otsenka-kachestva-ts/">Оценка качества ТС</a></li>
+        </ul>
+      </div>
 
-      <!-- Блог -->
+      <!-- Товароведческая экспертиза -->
+      <div class="header__menu-category">
+        <div class="header__menu-category__header">
+          <span class="header__menu-category__title">Товароведческая</span>
+          <a href="/tovarovedcheskaya/" class="header__menu-category__all">Все</a>
+        </div>
+        <ul class="header__menu-category__list">
+          <li><a href="/tovarovedcheskaya/transportnye-sredstva/">Транспортные средства</a></li>
+          <li><a href="/tovarovedcheskaya/stroitelnye-tovary/">Строительные товары</a></li>
+          <li><a href="/tovarovedcheskaya/oborudovanie/">Машины и оборудование</a></li>
+        </ul>
+      </div>
+
+      <!-- Разделитель -->
+      <div class="header__menu-divider"></div>
+
+      <!-- Прямые ссылки -->
       <a href="/blog/" class="header__menu-link">Блог</a>
-
-      <!-- Цены -->
       <a href="/ceny/" class="header__menu-link">Цены</a>
 
       <!-- О компании -->
@@ -174,6 +185,9 @@
         <div class="header__menu-accordion__content">
           <a href="/o-kompanii/" class="header__menu-accordion__item">О компании</a>
           <a href="/diplomy/" class="header__menu-accordion__item">Дипломы</a>
+          <div class="header__menu-accordion__sub-divider"></div>
+          <a href="/politika/" class="header__menu-accordion__item header__menu-accordion__item--small">Политика конфиденциальности</a>
+          <a href="/oferta/" class="header__menu-accordion__item header__menu-accordion__item--small">Публичная оферта</a>
         </div>
       </div>
 

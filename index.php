@@ -364,113 +364,6 @@
       </div>
     </section>
 
-    <!-- 8. FAQ — SEO-блок -->
-    <section class="section" aria-label="Частые вопросы">
-      <div class="container">
-        <h2 class="section__title reveal-clip">Частые вопросы</h2>
-        <div class="faq-seo-grid">
-          <!-- Стоимость -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Сколько стоит автотехническая экспертиза?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Стоимость зависит от вида и сложности. Автотехническая экспертиза — от 12 000 ₽, товароведческая — от 8 000 ₽. Точная стоимость определяется после бесплатной консультации.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Сколько стоит товароведческая экспертиза?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Стоимость товароведческой экспертизы — от 8 000 ₽ в зависимости от категории товара и сложности. Точную стоимость определяем после бесплатной консультации.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Сколько стоит рецензия на экспертизу?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Стоимость рецензии — от 10 000 ₽. Зависит от объёма материалов и сложности оспариваемого заключения. Стандартный срок — 1–3 рабочих дня.</p>
-            </div>
-          </details>
-          <!-- Сроки -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Сколько времени занимает экспертиза?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Средний срок — 5–15 рабочих дней от момента обращения. Срочная экспертиза — от 3 дней (с доплатой). Рецензия — 1–3 дня.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Чем судебная экспертиза отличается от внесудебной?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Внесудебная — для досудебной претензии, дешевле и быстрее (5–7 дней). Судебная — по ФЗ-73, принимается всеми судами (5–15 дней). Обе оформляются по одним стандартам.</p>
-            </div>
-          </details>
-          <!-- Документы и суд -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Примет ли суд ваше заключение?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да. Заключения оформляются в соответствии с ФЗ-73 и требованиями процессуального законодательства (ГПК РФ, АПК РФ, КоАП РФ). Все эксперты в реестре Минюста РФ.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Какие документы нужны для начала?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Паспорт, документы на товар или ТС, договор купли-продажи, претензии (если есть). Полный список обсудим на консультации.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Можно ли провести экспертизу после ремонта?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да, в 80% случаев — можно. Мы проводим экспертизу по фото- и видеоматериалам, схеме ДТП, акту осмотра, данным с ЭБУ и смете ремонта.</p>
-            </div>
-          </details>
-          <!-- Рецензия -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Что такое рецензия на судебную экспертизу?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Рецензия — это документ, в котором независимый эксперт оценивает качество, полноту и методическую обоснованность заключения судебной экспертизы. Может быть приобщена к делу.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Можно ли оспорить чужую экспертизу?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да, и это наша специализация. Проверяем по 110+ критериям. Средний прирост выплаты после рецензии: +180 000 ₽.</p>
-            </div>
-          </details>
-          <!-- Регионы -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Работаете ли вы с регионами?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да. Консультации и предварительная оценка — онлайн. Для экспертизы — выезжаем к вам по Барнаулу и Алтайскому краю или принимаете авто в нашем офисе.</p>
-            </div>
-          </details>
-          <details class="faq-seo-item reveal-blur">
-            <summary>Работаете ли вы с юрлицами?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да, мы работаем как с физическими, так и с юридическими лицами. Для юрлиц — безналичный расчёт.</p>
-            </div>
-          </details>
-          <!-- Рассрочка -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Можно ли оплатить в рассрочку?</summary>
-            <div class="faq-seo-item__answer">
-              <p>Да, рассрочка на 2–3 месяца без процентов. Оплата по этапам: 50% — при заключении договора, 50% — после выдачи заключения.</p>
-            </div>
-          </details>
-          <!-- Категории товаров -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Какие категории товаров исследуете?</summary>
-            <div class="faq-seo-item__answer">
-              <p>10 категорий: одежда и обувь, электробытовые товары, транспортные средства и запчасти, строительные, парфюмерно-косметические, бытовые химические, машины и оборудование, медицинские, предметы домашнего обихода, предметы для спорта.</p>
-            </div>
-          </details>
-          <!-- Контакты -->
-          <details class="faq-seo-item reveal-blur">
-            <summary>Где вы находитесь и как связаться?</summary>
-            <div class="faq-seo-item__answer">
-              <p>г. Барнаул, пер. Прудской, д. 69а, оф. 67. Телефон: +7 (905) 983-09-69. Email: 896675@bk.ru. Пн–Пт: 9:00–17:00.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <!-- Подвал -->
@@ -487,7 +380,6 @@
   <script src="/assets/js/lib/utils.js" defer></script>
 
   <script src="/assets/js/modules/burger.js" defer></script>
-  <script src="/assets/js/modules/faq.js" defer></script>
   <script src="/assets/js/modules/tabs.js" defer></script>
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/main.js" defer></script>
