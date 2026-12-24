@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Обстоятельства ДТП', 'Экспертиза обстоятельств ДТП: скорость, тормозной путь, возможность избежать столкновения. Судебная и внесудебная.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,12 +18,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/obstoyatelstva-dtp/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Обстоятельства ДТП — автотехническая экспертиза в Барнауле</title>
-  <meta name="description" content="Экспертиза обстоятельств ДТП в Барнауле: скорость, тормозной путь, возможность избежать столкновения. Судебная и внесудебная.">
-  <meta property="og:title" content="Обстоятельства ДТП — автотехническая экспертиза в Барнауле">
-  <meta property="og:description" content="Экспертиза обстоятельств ДТП в Барнауле: скорость, тормозной путь, возможность избежать столкновения. Судебная и внесудебная.">
+  <?php $geo->renderHead(); ?>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/obstoyatelstva-dtp/">
   <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
@@ -69,9 +65,8 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  
-  
   
 
   <main id="main-content">
@@ -80,7 +75,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза обстоятельств ДТП в Барнауле</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Скорость · Тормозной путь · ПДД · Время реакции</p>
             <span class="vnesud-hero-badge-count">11 задач</span>
@@ -243,6 +238,8 @@
     <?php include '../../components/avtotech-common/directions.php'; ?>
     <?php include '../../components/avtotech-common/etapy.php'; ?>
     <?php include '../../components/avtotech-common/faq.php'; ?>
+
+    <?php $geo->renderRemoteSection(); ?>
 
   </main>
 

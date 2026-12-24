@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Строительные товары', 'Товароведческая экспертиза строительных товаров: качество, соответствие.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -69,6 +70,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
 
@@ -81,7 +83,7 @@
 
         <div class="vnesud-hero__text">
 
-          <h1 class="vnesud-hero__title">Экспертиза строительных товаров</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
 
           <div class="vnesud-hero-meta">
 
@@ -344,6 +346,8 @@
     <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $geo->renderRemoteSection(); ?>
+
 
   </main>
 

@@ -1,4 +1,8 @@
-﻿<!DOCTYPE html>
+﻿<?php
+require_once __DIR__ . '/../geoip-helper.php';
+$geo = new GeoIPHelper('Автотехническая экспертиза', 'Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.');
+?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,12 +21,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Автотехническая экспертиза в Барнауле — судебная и внесудебная</title>
-  <meta name="description" content="Автотехническая экспертиза в Барнауле: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.">
-  <meta property="og:title" content="Автотехническая экспертиза в Барнауле — судебная и внесудебная">
-  <meta property="og:description" content="Автотехническая экспертиза в Барнауле: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.">
+  <?php $geo->renderHead(); ?>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/">
   <meta property="og:locale" content="ru_RU">
@@ -72,8 +71,7 @@
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
-  
-  
+  <?php $geo->renderBanner(); ?>
 
   <main id="main-content">
 
@@ -81,12 +79,9 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Автотехническая экспертиза в Барнауле</h1>
-          <p class="vnesud-hero__badge">Судебная экспертиза обстоятельств ДТП, технического состояния ТС, следов на ТС и месте ДТП, технического состояния дороги</p>
-          <div class="vnesud-hero__actions">
-            <a href="kontakty/" class="btn btn--primary">Получить консультацию</a>
-            <a href="#directions" class="vnesud-hero__link">Виды экспертизы ></a>
-          </div>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
+          <p class="vnesud-hero__badge"><?php $geo->renderBadge('Судебная экспертиза обстоятельств ДТП, технического состояния ТС, следов на ТС и месте ДТП, технического состояния дороги'); ?></p>
+          <?php $geo->renderCTA('#directions', 'Получить консультацию', 'Виды экспертизы >'); ?>
         </div>
 
         <!-- Принципы работы — карточки в hero -->
@@ -196,6 +191,8 @@
 
     <?php include __DIR__ . '/components/avtotech-common/etapy.php'; ?>
     <?php include __DIR__ . '/components/avtotech-common/faq.php'; ?>
+
+    <?php $geo->renderRemoteSection(); ?>
 
   </main>
 

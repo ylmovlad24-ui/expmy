@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая в рамках ОСАГО', 'Экспертиза в рамках ОСАГО: расчёт страховой, занижение выплаты, УТС.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -69,6 +70,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
   
@@ -79,7 +81,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза по ОСАГО в Барнауле</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Стоимость ремонта · УТС · Страховое возмещение</p>
           </div>
@@ -210,6 +212,8 @@
     <?php include '../../components/avtotovarovedcheskaya-common/etapy.php'; ?>
 
     <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php $geo->renderRemoteSection(); ?>
+
 
   </main>
 

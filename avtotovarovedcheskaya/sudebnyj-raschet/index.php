@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Судебный расчёт', 'Судебный расчёт ущерба: независимая проверка расчёта страховой.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -69,6 +70,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
 
@@ -77,7 +79,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Расчёт ущерба автомобиля в Барнауле</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
           <p class="vnesud-hero__subtitle">Определяем рыночную стоимость, реальный ущерб, УТС, износ — для суда или досудебной претензии</p>
         </div>
         <div class="vnesud-hero__actions">
@@ -152,6 +154,8 @@
     <?php include '../../components/avtotovarovedcheskaya-common/etapy.php'; ?>
 
     <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php $geo->renderRemoteSection(); ?>
+
 
   </main>
   <?php include __DIR__ . '/../../components/footer.php'; ?>

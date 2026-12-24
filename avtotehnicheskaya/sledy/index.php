@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Трасология — следы на ТС', 'Трасология: экспертиза следов на ТС и месте ДТП. Механизм столкновения, траектория, угол удара.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,15 +18,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/sledy/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Трасология — экспертиза следов на ТС и месте ДТП в Барнауле</title>
-  <meta name="description" content="Трасология в Барнауле: экспертиза следов на ТС и месте ДТП. Механизм столкновения, траектория, угол удара.">
-  <meta property="og:title" content="Трасология — экспертиза следов на ТС и месте ДТП в Барнауле">
-  <meta property="og:description" content="Трасология в Барнауле: экспертиза следов на ТС и месте ДТП. Механизм столкновения, траектория, угол удара.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/sledy/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <?php $geo->renderHead(); ?>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -69,6 +62,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
   
@@ -221,6 +215,7 @@
 
     <?php include '../../components/avtotech-common/faq.php'; ?>
 
+    <?php $geo->renderRemoteSection(); ?>
 
 
   </main>

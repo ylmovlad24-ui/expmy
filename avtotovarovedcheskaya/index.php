@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая экспертиза', 'Автотовароведческая экспертиза: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,19 +18,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Автотовароведческая экспертиза в Барнауле — ОСАГО, КАСКО</title>
-  <meta name="description" content="Автотовароведческая экспертиза в Барнауле: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.">
-  <meta property="og:title" content="Автотовароведческая экспертиза в Барнауле — ОСАГО, КАСКО">
-  <meta property="og:description" content="Автотовароведческая экспертиза в Барнауле: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
-
+  <?php $geo->renderHead(); ?>
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/hero.css?v=9">
@@ -71,6 +60,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
   
@@ -246,6 +236,7 @@
     <?php include __DIR__ . '/components/avtotovarovedcheskaya-common/etapy.php'; ?>
     <?php include __DIR__ . '/components/avtotovarovedcheskaya-common/faq.php'; ?>
 
+    <?php $geo->renderRemoteSection(); ?>
 
 
   </main>

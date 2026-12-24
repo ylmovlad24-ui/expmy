@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Техническое состояние ТС', 'Экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы. Исправность до и после ДТП.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,15 +18,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Техническое состояние ТС — автотехническая экспертиза в Барнауле</title>
-  <meta name="description" content="Экспертиза технического состояния ТС в Барнауле: тормоза, рулевое, шины, светов��е приборы. Исправность до и после ДТП.">
-  <meta property="og:title" content="Техническое состояние ТС — автотехническая экспертиза в Барнауле">
-  <meta property="og:description" content="Экспертиза технического состояния ТС в Барнауле: тормоза, рулевое, шины, световые приборы. Исправность до и после ДТП.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/tekhnicheskoe-sostoyanie/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <?php $geo->renderHead(); ?>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -69,6 +62,7 @@
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
   <?php include __DIR__ . '/../../components/header.php'; ?>
+  <?php $geo->renderBanner(); ?>
   <noscript><div><img src="https://mc.yandex.ru/watch/103560259" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   
 
@@ -78,7 +72,7 @@
     <section class="vnesud-hero reveal-entrance">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза технического состояния ТС в Барнауле</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
           <div class="vnesud-hero-meta">
             <p class="vnesud-hero__badge">Тормоза · Рулевое · Шины · Световые приборы</p>
           </div>
@@ -211,13 +205,14 @@
     <?php include '../../components/avtotech-common/etapy.php'; ?>
 
     <?php include '../../components/avtotech-common/faq.php'; ?>
+
+    <?php $geo->renderRemoteSection(); ?>
   </main>
 
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
     <script src="/assets/js/modules/burger.js" defer></script>
-$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая в рамках КАСКО', 'Экспертиза в рамках КАСКО: проверка расчёта страховой, занижение.'); ?>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -69,7 +70,7 @@
     <section class="vnesud-hero">
       <div class="container vnesud-hero__inner">
         <div class="vnesud-hero__text">
-          <h1 class="vnesud-hero__title">Экспертиза по КАСКО в Барнауле</h1>
+          <h1 class="vnesud-hero__title"><?php $geo->renderH1(); ?></h1>
           <p class="vnesud-hero__subtitle">Определяем реальный ущерб, стоимость ремонта и УТС по полису КАСКО</p>
         </div>
         <div class="vnesud-hero__actions">
@@ -119,6 +120,8 @@
 
     <!-- 4. FAQ -->
     <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php $geo->renderRemoteSection(); ?>
+
 
   </main>
   <?php include __DIR__ . '/../../components/footer.php'; ?>
