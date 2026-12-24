@@ -1,4 +1,5 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Как проверить качество ремонта после ДТП', 'Проверка качества ремонта автомобиля после ДТП: неоригинальные запчасти, неустранённые повреждения.'); $article->setCategory('Авто'); ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -91,7 +92,11 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
+  <?php $related->add('blog/ekspertiza-nekachestvennogo-remonta/', 'Экспертиза после некачественного ремонта', 'auto'); ?>
+    <?php $related->add('blog/spor-s-avtoservisom/', 'Спор с автосервисом за некачественный ремонт', 'auto'); ?>
+    <?php $related->add('blog/ekspertiza-skorosti-pri-dtp/', 'Экспертиза скорости автомобиля при ДТП', 'auto'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -179,6 +184,8 @@
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

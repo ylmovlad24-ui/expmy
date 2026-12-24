@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая в рамках КАСКО', 'Экспертиза в рамках КАСКО: проверка расчёта страховой, занижение.'); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -43,6 +44,7 @@
   <link rel="stylesheet" href="/assets/css/motion.css?v=8">
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=111110">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,6 +122,11 @@
 
     <!-- 4. FAQ -->
     <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php $serviceArticles->add('blog/kasko-ne-zaplatila-polnuyu-summu/', 'Страховая по КАСКО не заплатила полную сумму'); ?>
+    <?php $serviceArticles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО'); ?>
+    <?php $serviceArticles->add('blog/raschet-ushcherba-posle-dtp/', 'Расчёт ущерба после ДТП'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
 

@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Обстоятельства ДТП', 'Экспертиза обстоятельств ДТП: скорость, тормозной путь, возможность избежать столкновения. Судебная и внесудебная.'); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -39,6 +40,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -238,6 +240,11 @@
     <?php include '../../components/avtotech-common/directions.php'; ?>
     <?php include '../../components/avtotech-common/etapy.php'; ?>
     <?php include '../../components/avtotech-common/faq.php'; ?>
+
+    <?php $serviceArticles->add('blog/dtp-ne-vinovat-vmensyayut/', 'В ДТП виноваты не вы — но вменяют'); ?>
+    <?php $serviceArticles->add('blog/ne-uspel-zatormozhit/', 'Не успел затормозить — как доказать что не виноват'); ?>
+    <?php $serviceArticles->add('blog/vosstanovit-dtp-po-zapyasyam/', 'Как восстановить картину ДТП по видеорегистратору'); ?>
+        <?php $serviceArticles->render(); ?>
 
     <?php $geo->renderRemoteSection(); ?>
 

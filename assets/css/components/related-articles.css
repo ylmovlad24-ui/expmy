@@ -1,0 +1,114 @@
+/**
+ * Related Articles — стили для блока "Смотрите также" в статьях блога
+ */
+
+.related-articles {
+  margin: 40px 0;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.related-articles__title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: var(--color-text, #333333);
+}
+
+.related-articles__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.related-articles__card {
+  display: block;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.related-articles__card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: var(--color-primary, #4a90e2);
+}
+
+.related-articles__card--auto {
+  border-left: 4px solid #e74c3c;
+}
+
+.related-articles__card--tovar {
+  border-left: 4px solid #27ae60;
+}
+
+.related-articles__card--review {
+  border-left: 4px solid #8e44ad;
+}
+
+.related-articles__category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.related-articles__card--auto .related-articles__category {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+}
+
+.related-articles__card--tovar .related-articles__category {
+  background: rgba(39, 174, 96, 0.1);
+  color: #27ae60;
+}
+
+.related-articles__card--review .related-articles__category {
+  background: rgba(142, 68, 173, 0.1);
+  color: #8e44ad;
+}
+
+.related-articles__card-title {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+  color: var(--color-text, #333333);
+}
+
+.related-articles__card:hover .related-articles__card-title {
+  color: var(--color-primary, #4a90e2);
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+  .related-articles {
+    padding: 20px;
+    margin: 30px 0;
+  }
+
+  .related-articles__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .related-articles__title {
+    font-size: 18px;
+  }
+
+  .related-articles__card {
+    padding: 16px;
+  }
+
+  .related-articles__card-title {
+    font-size: 14px;
+  }
+}

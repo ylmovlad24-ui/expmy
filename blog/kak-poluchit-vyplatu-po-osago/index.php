@@ -6,6 +6,7 @@ $howto->addStep('Найти занижения', 'Сравните цены, н�
 $howto->addStep('Подготовить претензию', 'Направьте страховой с рецензией.');
 $howto->addStep('Обратиться в суд', 'Взыщите разницу и неустойку.');
 ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -49,6 +50,7 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
 
   <script type="application/ld+json">
 {
@@ -113,7 +115,11 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
+  <?php $related->add('blog/kasko-ne-zaplatila-polnuyu-summu/', 'Страховая по КАСКО не заплатила полную сумму', 'auto'); ?>
+    <?php $related->add('blog/strahovaya-otkazala-v-vyplate/', 'Страховая отказала в выплате — что делать', 'auto'); ?>
+    <?php $related->add('blog/raschet-ushcherba-posle-dtp/', 'Расчёт ущерба после ДТП — как проверить', 'auto'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -189,6 +195,8 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

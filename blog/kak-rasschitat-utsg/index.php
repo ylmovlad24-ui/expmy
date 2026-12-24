@@ -1,4 +1,5 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Как рассчитать УТСГ — утрату товарной стоимости', 'Расчёт утраты товарной стоимости автомобиля после ремонта. Проверка расчёта страховой.'); $article->setCategory('Авто'); ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -91,7 +92,11 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
+  <?php $related->add('blog/kasko-ne-zaplatila-polnuyu-summu/', 'Страховая по КАСКО не заплатила полную сумму', 'auto'); ?>
+    <?php $related->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО', 'auto'); ?>
+    <?php $related->add('blog/raschet-ushcherba-posle-dtp/', 'Расчёт ущерба после ДТП', 'auto'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -171,6 +176,8 @@
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

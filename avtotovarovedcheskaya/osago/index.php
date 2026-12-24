@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая в рамках ОСАГО', 'Экспертиза в рамках ОСАГО: расчёт страховой, занижение выплаты, УТС.'); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -44,6 +45,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=111110">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=1">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -212,6 +214,11 @@
     <?php include '../../components/avtotovarovedcheskaya-common/etapy.php'; ?>
 
     <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php $serviceArticles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО'); ?>
+    <?php $serviceArticles->add('blog/raschet-ushcherba-posle-dtp/', 'Расчёт ущерба после ДТП'); ?>
+    <?php $serviceArticles->add('blog/strahovaya-otkazala-v-vyplate/', 'Страховая отказала в выплате'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
 

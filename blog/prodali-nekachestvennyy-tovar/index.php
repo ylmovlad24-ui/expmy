@@ -1,4 +1,5 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Продали некачественный товар — как доказать и вернуть деньги', 'Продали некачественный товар: как проверить, доказать, вернуть деньги. Экспертиза качества.'); $article->setCategory('Товары'); ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -91,7 +92,11 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
+  <?php $related->add('blog/magazin-ne-primayet-vozvrat/', 'Магазин не принимает возврат товара', 'tovar'); ?>
+    <?php $related->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день', 'tovar'); ?>
+    <?php $related->add('blog/kak-proverit-mashinu-pered-pokupkoy/', 'Как проверить машину перед покупкой', 'auto'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -172,6 +177,8 @@
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

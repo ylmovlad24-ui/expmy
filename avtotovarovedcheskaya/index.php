@@ -1,5 +1,6 @@
 ﻿<?php require_once __DIR__ . '/../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая экспертиза', 'Автотовароведческая экспертиза: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.'); ?>
 <?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -34,6 +35,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
 
   <script type="application/ld+json">
 {
@@ -241,6 +243,11 @@
     <?php $faq->addQuestion('Сколько стоит автотовароведческая экспертиза?', 'Стоимость автотовароведческой экспертизы начинается от 12 000 ₽. Цена зависит от вида экспертизы (стоимость ТС, качество ремонта, УТС).'); ?>
     <?php $faq->addQuestion('Можно ли оспорить расчёт страховой?', 'Да, мы проверим расчёт страховой компании, найдём занижения и неточности. Средний прирост выплаты после нашей экспертизы — +180 000 ₽.'); ?>
     <?php $faq->addQuestion('Что такое УТС и как его рассчитать?', 'Утрата товарной стоимости (УТС) — это снижение рыночной стоимости автомобиля после ремонта. Мы рассчитаем УТС на основе методик ЦБ РФ.'); ?>
+    <?php $serviceArticles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО'); ?>
+    <?php $serviceArticles->add('blog/kasko-ne-zaplatila-polnuyu-summu/', 'Страховая по КАСКО не заплатила полную сумму'); ?>
+    <?php $serviceArticles->add('blog/kak-rasschitat-utsg/', 'Как рассчитать УТСГ'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
 

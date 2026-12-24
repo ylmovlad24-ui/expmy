@@ -1,4 +1,5 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Экспертиза оппонента — не согласен с выводами, что делать', 'Экспертиза оппонента не согласна с выводами. Рецензия по 110+ критериям. Как оспорить.'); $article->setCategory('Рецензия'); ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -91,7 +92,11 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
+  <?php $related->add('blog/osporit-chuzhuyu-ekspertizu/', 'Как оспорить чужую экспертизу в суде', 'review'); ?>
+    <?php $related->add('blog/nayti-eksperta-dlya-proverki/', 'Как найти эксперта для проверки чужого заключения', 'review'); ?>
+    <?php $related->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО', 'auto'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -173,6 +178,8 @@
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

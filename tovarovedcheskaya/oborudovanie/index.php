@@ -1,5 +1,6 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Машины и оборудование', 'Товароведческая экспертиза машин и оборудования: заводской брак.'); ?>
 <?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -45,6 +46,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -350,6 +352,11 @@
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
     <?php $faq->addQuestion('Сколько стоит экспертиза оборудования?', 'Стоимость экспертизы машин и оборудования начинается от 15 000 ₽. Цена зависит от типа оборудования (промышленное, медицинское, сельскохозяйственное).'); ?>
     <?php $faq->addQuestion('Как доказать заводской брак?', 'Мы проведём экспертизу, выявим дефекты, определим время их возникновения. Если дефекты заводские — поможем вернуть деньги или заменить оборудование.'); ?>
+    <?php $serviceArticles->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день'); ?>
+    <?php $serviceArticles->add('blog/prodali-nekachestvennyy-tovar/', 'Продали некачественный товар'); ?>
+    <?php $serviceArticles->add('blog/proverka-kachestva-remonta/', 'Как проверить качество ремонта после ДТП'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
 

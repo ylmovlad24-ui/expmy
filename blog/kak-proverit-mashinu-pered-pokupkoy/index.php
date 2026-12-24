@@ -6,6 +6,7 @@ $howto->addStep('Осмотреть кузов', 'Проверьте толщи�
 $howto->addStep('Проверить двигатель', 'Оцените состояние двигателя и трансмиссии.');
 $howto->addStep('Проверить документы', 'Проверьте ПТС, СТС, отсутствие ограничений.');
 ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -100,11 +101,15 @@ $howto->addStep('Проверить документы', 'Проверьте П�
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
   <?php $howto->addStep('Проверить пробег', 'Узнайте реальный пробег через базы ГИБДД и сервисов.'); ?>
     <?php $howto->addStep('Проверить VIN', 'Проверьте историю автомобиля по VIN.'); ?>
     <?php $howto->addStep('Осмотреть кузов', 'Проверьте толщину лакокрасочного покрытия.'); ?>
     <?php $howto->addStep('Проверить двигатель', 'Оцените состояние двигателя и трансмиссии.'); ?>
     <?php $howto->addStep('Проверить документы', 'Проверьте ПТС, СТС, отсутствие ограничений.'); ?>
+    <?php $related->add('blog/prodali-nekachestvennyy-tovar/', 'Продали некачественный товар — как вернуть деньги', 'tovar'); ?>
+    <?php $related->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день', 'tovar'); ?>
+    <?php $related->add('blog/magazin-ne-primayet-vozvrat/', 'Магазин не принимает возврат товара', 'tovar'); ?>
     <?php $article->render(); ?>
 </head>
 <body>
@@ -188,6 +193,8 @@ $howto->addStep('Проверить документы', 'Проверьте П�
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Техническое состояние ТС', 'Экспертиза технического состояния ТС: тормоза, рулевое, шины, световые приборы. Исправность до и после ДТП.'); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -36,6 +37,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=111110">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=1">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -205,6 +207,11 @@
     <?php include '../../components/avtotech-common/etapy.php'; ?>
 
     <?php include '../../components/avtotech-common/faq.php'; ?>
+
+    <?php $serviceArticles->add('blog/ekspertiza-nekachestvennogo-remonta/', 'Экспертиза после некачественного ремонта'); ?>
+    <?php $serviceArticles->add('blog/proverka-kachestva-remonta/', 'Как проверить качество ремонта после ДТП'); ?>
+    <?php $serviceArticles->add('blog/spor-s-avtoservisom/', 'Спор с автосервисом за некачественный ремонт'); ?>
+        <?php $serviceArticles->render(); ?>
 
     <?php $geo->renderRemoteSection(); ?>
   </main>

@@ -1,5 +1,6 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Строительные товары', 'Товароведческая экспертиза строительных товаров: качество, соответствие.'); ?>
 <?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -45,6 +46,7 @@
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -350,6 +352,11 @@
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
     <?php $faq->addQuestion('Сколько стоит экспертиза строительных товаров?', 'Стоимость экспертизы строительных товаров начинается от 12 000 ₽. Цена зависит от типа материалов (бетон, кирпич, пиломатериалы, изоляция).'); ?>
     <?php $faq->addQuestion('Можно ли проверить качество ремонта?', 'Да, мы проверим качество строительных работ и материалов. Выявим нарушения технологий, некачественные материалы, отступления от проекта.'); ?>
+    <?php $serviceArticles->add('blog/prodali-nekachestvennyy-tovar/', 'Продали некачественный товар'); ?>
+    <?php $serviceArticles->add('blog/magazin-ne-primayet-vozvrat/', 'Магазин не принимает возврат товара'); ?>
+    <?php $serviceArticles->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
 

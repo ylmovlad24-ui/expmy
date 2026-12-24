@@ -1,0 +1,83 @@
+/**
+ * Service Articles — стили для блока "Полезные статьи" на страницах услуг
+ */
+
+.service-articles {
+  margin: 40px 0;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.service-articles__title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: var(--color-text, #333333);
+}
+
+.service-articles__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-articles__item {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border, #e0e0e0);
+}
+
+.service-articles__item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.service-articles__link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--color-text, #333333);
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.service-articles__link:hover {
+  color: var(--color-primary, #4a90e2);
+}
+
+.service-articles__link-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background: var(--color-primary, #4a90e2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.service-articles__link:hover .service-articles__link-icon {
+  background: var(--color-primary-dark, #357abd);
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+  .service-articles {
+    padding: 20px;
+    margin: 30px 0;
+  }
+
+  .service-articles__title {
+    font-size: 18px;
+  }
+
+  .service-articles__link {
+    font-size: 14px;
+  }
+}

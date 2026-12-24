@@ -6,6 +6,7 @@ $howto->addStep('Направить претензию', 'Отправьте п�
 $howto->addStep('Обратиться в Роспотребнадзор', 'Подайте жалобу.');
 $howto->addStep('Обратиться в суд', 'Взыщите стоимость товара и штраф.');
 ?>
+<?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -100,11 +101,15 @@ $howto->addStep('Обратиться в суд', 'Взыщите стоимос
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
+  <link rel="stylesheet" href="/assets/css/components/related-articles.css?v=1">
   <?php $howto->addStep('Написать претензию', 'Составьте претензию в 2 экземплярах.'); ?>
     <?php $howto->addStep('Провести экспертизу', 'Закажите независимую экспертизу.'); ?>
     <?php $howto->addStep('Направить претензию', 'Отправьте претензию с экспертизой.'); ?>
     <?php $howto->addStep('Обратиться в Роспотребнадзор', 'Подайте жалобу.'); ?>
     <?php $howto->addStep('Обратиться в суд', 'Взыщите стоимость товара и штраф.'); ?>
+    <?php $related->add('blog/prodali-nekachestvennyy-tovar/', 'Продали некачественный товар — как вернуть деньги', 'tovar'); ?>
+    <?php $related->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день', 'tovar'); ?>
+    <?php $related->add('blog/nayti-eksperta-dlya-proverki/', 'Как найти эксперта для проверки чужого заключения', 'review'); ?>
     <?php $article->render(); ?>
 </head>
 <body>
@@ -183,6 +188,8 @@ $howto->addStep('Обратиться в суд', 'Взыщите стоимос
 
       </div>
     </article>
+
+      <?php $related->render(); ?>
 
   </main>
 

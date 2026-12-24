@@ -3,6 +3,7 @@ require_once __DIR__ . '/../geoip-helper.php';
 $geo = new GeoIPHelper('Автотехническая экспертиза', 'Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.');
 ?>
 <?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -44,6 +45,7 @@ $geo = new GeoIPHelper('Автотехническая экспертиза', '�
   <link rel="stylesheet" href="/assets/css/pages/vnesudebnaya.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/avtotech-common.css?v=1">
+  <link rel="stylesheet" href="/assets/css/components/service-articles.css?v=1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -198,6 +200,11 @@ $geo = new GeoIPHelper('Автотехническая экспертиза', '�
     <?php $faq->addQuestion('Сколько дней делается экспертиза?', 'Срок проведения экспертизы — 3-5 рабочих дней. В сложных случаях, требующих дополнительных исследований, срок может быть увеличен.'); ?>
     <?php $faq->addQuestion('Можно ли провести экспертизу удалённо?', 'Да, для жителей всех городов Алтайского края (Бийск, Рубцовск, Новоалтайск и др.) доступно удалённое заключение эксперта. Отправьте документы онлайн, проведите консультацию по видеосвязи.'); ?>
     <?php $faq->addQuestion('Принимается ли заключение в суде?', 'Да, наши заключения принимаются всеми судами РФ. Эксперты включены в реестр Минюста и имеют право проводить судебные экспертизы.'); ?>
+    <?php $serviceArticles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО'); ?>
+    <?php $serviceArticles->add('blog/ekspertiza-skorosti-pri-dtp/', 'Экспертиза скорости автомобиля при ДТП'); ?>
+    <?php $serviceArticles->add('blog/vozmozhnost-izbezhat-dtp/', 'Была ли возможность избежать ДТП'); ?>
+        <?php $serviceArticles->render(); ?>
+
     <?php $geo->renderRemoteSection(); ?>
 
   </main>
