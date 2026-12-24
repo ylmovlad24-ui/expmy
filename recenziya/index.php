@@ -64,6 +64,7 @@
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
   <link rel="stylesheet" href="/assets/css/pages/category-shared-base.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/uni-steps.css?v=9">
+  <link rel="stylesheet" href="/assets/css/pages/recenziya.css?v=1">
   
   <!-- Progress Bar -->
   <div class="progress-bar" aria-hidden="true"></div>
@@ -104,7 +105,7 @@
   
   
 
-  <main id="main-content">
+  <main id="main-content" class="recenziya-page">
 
     <!-- 1. Hero + Где используется -->
     <section class="cat-hero reveal-entrance">

@@ -1,0 +1,640 @@
+/* ============================================
+   RECENZIYA PAGE — Full Redesign
+   Modern, cohesive, visually striking
+   ============================================ */
+
+/* --- CSS Custom Properties for this page --- */
+:root {
+  --recz-accent-glow: rgba(230, 126, 34, 0.15);
+  --recz-primary-glow: rgba(42, 91, 154, 0.12);
+  --recz-card-radius: 16px;
+  --recz-transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   1. HERO SECTION
+   ============================================ */
+
+.recenziya-page .cat-hero {
+  position: relative;
+  overflow: visible;
+}
+
+.recenziya-page .cat-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: linear-gradient(180deg, transparent, var(--bg-light, #f8f9fa));
+  z-index: 2;
+}
+
+.recenziya-page .cat-hero__title {
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.3);
+  letter-spacing: -0.01em;
+}
+
+.recenziya-page .cat-hero__badge {
+  position: relative;
+  background: rgba(230, 126, 34, 0.15);
+  border: 1px solid rgba(230, 126, 34, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.recenziya-page .cat-hero__badges .cat-hero__badge {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .cat-hero__badges .cat-hero__badge:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Hero uses cards */
+.recenziya-page .cat-hero-use {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(224, 228, 232, 0.8);
+}
+
+.recenziya-page .cat-hero-use::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  border-radius: 0 2px 2px 0;
+}
+
+.recenziya-page .cat-hero-use__icon-wrap {
+  background: linear-gradient(135deg, rgba(230, 126, 34, 0.1) 0%, rgba(230, 126, 34, 0.05) 100%);
+  border: 1px solid rgba(230, 126, 34, 0.15);
+}
+
+.recenziya-page .cat-hero-use__icon {
+  color: var(--accent, #e67e22);
+}
+
+/* ============================================
+   2. SECTION BASE — improved rhythm
+   ============================================ */
+
+.recenziya-page .cat-section__title {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.recenziya-page .cat-section__title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  border-radius: 2px;
+  margin: 16px auto 0;
+}
+
+.recenziya-page .cat-section--alt {
+  position: relative;
+}
+
+.recenziya-page .cat-section--alt::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border, #e0e4e8), transparent);
+}
+
+/* ============================================
+   3. GUARANTEE CARDS (Что такое / Принципы)
+   ============================================ */
+
+.recenziya-page .guarantee-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border, #e0e4e8);
+  border-top: none;
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .guarantee-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary, #2a5b9a) 0%, var(--primary-dark, #1a4070) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.recenziya-page .guarantee-card:hover::before {
+  opacity: 1;
+}
+
+.recenziya-page .guarantee-card:hover {
+  border-top: 3px solid var(--primary, #2a5b9a);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(42, 91, 154, 0.12);
+}
+
+.recenziya-page .guarantee-card--highlight {
+  border-top: 3px solid var(--success, #059669) !important;
+  background: linear-gradient(135deg, rgba(5, 150, 105, 0.02) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.recenziya-page .guarantee-card--highlight::before {
+  background: linear-gradient(90deg, var(--success, #059669) 0%, #10b981 100%) !important;
+}
+
+.recenziya-page .guarantee-card__title {
+  position: relative;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.recenziya-page .guarantee-card__title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: var(--accent, #e67e22);
+  border-radius: 1px;
+}
+
+.recenziya-page .guarantee-card--highlight .guarantee-card__title::after {
+  background: var(--success, #059669);
+}
+
+/* ============================================
+   4. DIRECTIONS (К каким родам экспертизы)
+   ============================================ */
+
+.recenziya-page .cat-direction {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e0e4e8;
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .cat-direction::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.recenziya-page .cat-direction:hover::after {
+  transform: scaleX(1);
+}
+
+.recenziya-page .cat-direction:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+  border-color: rgba(230, 126, 34, 0.3);
+}
+
+.recenziya-page .cat-direction__icon-wrap {
+  background: linear-gradient(135deg, rgba(230, 126, 34, 0.08) 0%, rgba(230, 126, 34, 0.03) 100%);
+  border: 1px solid rgba(230, 126, 34, 0.12);
+}
+
+.recenziya-page .cat-direction__link {
+  position: relative;
+  padding-left: 0;
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .cat-direction__link:hover {
+  padding-left: 8px;
+}
+
+/* ============================================
+   5. CASES (Когда нужна / Примеры)
+   ============================================ */
+
+.recenziya-page .cat-case {
+  position: relative;
+  border: 1px solid var(--border, #e0e4e8);
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .cat-case::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 0;
+  background: linear-gradient(180deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  border-radius: 0 2px 2px 0;
+  transition: height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.recenziya-page .cat-case:hover::before {
+  height: 100%;
+}
+
+.recenziya-page .cat-case:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.recenziya-page .cat-case__result {
+  position: relative;
+  padding-top: 16px;
+  margin-top: 8px;
+  background: linear-gradient(180deg, rgba(5, 150, 105, 0.04) 0%, transparent 100%);
+  border-radius: 0 0 12px 12px;
+}
+
+/* ============================================
+   6. TABLES — Unified modern style
+   ============================================ */
+
+.recenziya-page .prices-table-scroll {
+  border-radius: var(--recz-card-radius);
+  overflow: hidden;
+  border: 1px solid var(--border, #e0e4e8);
+  box-shadow: 0 4px 20px rgba(42, 91, 154, 0.06);
+}
+
+.recenziya-page .prices-summary-table {
+  margin: 0;
+  border: none;
+}
+
+.recenziya-page .prices-summary-table thead th {
+  background: linear-gradient(135deg, var(--primary, #2a5b9a) 0%, var(--primary-dark, #1a4070) 100%);
+  color: var(--white, #ffffff);
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 18px 20px;
+  border: none;
+  position: relative;
+}
+
+.recenziya-page .prices-summary-table thead th::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+}
+
+.recenziya-page .prices-summary-table tbody tr {
+  border-bottom: 1px solid rgba(224, 228, 232, 0.5);
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .prices-summary-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.recenziya-page .prices-summary-table tbody tr:hover {
+  background: rgba(42, 91, 154, 0.04) !important;
+  transform: scale(1.002);
+}
+
+.recenziya-page .prices-summary-table tbody tr:nth-child(even):not(.prices-summary-table__group) {
+  background: rgba(248, 249, 250, 0.5) !important;
+}
+
+.recenziya-page .prices-summary-table tbody td {
+  padding: 20px 20px;
+  vertical-align: top;
+}
+
+.recenziya-page .prices-summary-table__service {
+  font-weight: 700;
+  color: var(--text, #333333);
+  position: relative;
+  padding-left: 20px !important;
+}
+
+.recenziya-page .prices-summary-table__service::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 60%;
+  background: var(--accent, #e67e22);
+  border-radius: 2px;
+}
+
+.recenziya-page .prices-summary-table__note {
+  background: linear-gradient(135deg, rgba(230, 126, 34, 0.06) 0%, rgba(230, 126, 34, 0.02) 100%);
+  border-left: 4px solid var(--accent, #e67e22);
+  border-radius: 0 12px 12px 0;
+  padding: 18px 24px;
+  margin-top: 24px;
+  font-size: 0.875rem;
+  color: var(--text-light, #666666);
+  line-height: 1.6;
+}
+
+/* Prices column — special styling for types section */
+.recenziya-page #types .prices-summary-table__cell--price {
+  font-weight: 800;
+  font-size: 1.1875rem;
+  color: var(--accent, #e67e22) !important;
+  background: linear-gradient(135deg, rgba(230, 126, 34, 0.08) 0%, rgba(230, 126, 34, 0.03) 100%);
+  border-radius: 10px;
+  padding: 14px 20px !important;
+  margin: -6px;
+  display: inline-block;
+  text-align: center;
+  box-shadow: inset 0 2px 6px rgba(230, 126, 34, 0.1);
+  border: 1px solid rgba(230, 126, 34, 0.15);
+  white-space: nowrap;
+}
+
+/* Duration column — special styling */
+.recenziya-page #types .prices-summary-table tbody td:nth-child(3) {
+  font-weight: 600;
+  color: var(--primary, #2a5b9a);
+  white-space: nowrap;
+}
+
+.recenziya-page #types .prices-summary-table tbody td:nth-child(3)::before {
+  content: "⏱ ";
+  margin-right: 6px;
+  opacity: 0.7;
+}
+
+/* Legal table — columns styling */
+.recenziya-page #legal .prices-summary-table__service {
+  font-family: "SF Mono", "Fira Code", monospace;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--primary, #2a5b9a);
+  background: rgba(42, 91, 154, 0.04);
+  padding: 16px 20px !important;
+  border-right: 1px solid rgba(224, 228, 232, 0.5);
+}
+
+/* ============================================
+   7. STEPS (Механика работы)
+   ============================================ */
+
+.recenziya-page .uni-steps {
+  position: relative;
+}
+
+.recenziya-page .uni-step {
+  position: relative;
+  border: 2px solid #e8ecef;
+  background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%);
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .uni-step::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 16px 16px 0 0;
+}
+
+.recenziya-page .uni-step:hover::before {
+  opacity: 1;
+}
+
+.recenziya-page .uni-step:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent, #e67e22);
+  box-shadow: 0 20px 50px rgba(230, 126, 34, 0.15);
+}
+
+.recenziya-page .uni-step__num {
+  background: linear-gradient(135deg, var(--accent, #e67e22) 0%, var(--accent-gradient-end, #f5a623) 100%);
+  box-shadow: 0 6px 16px rgba(230, 126, 34, 0.35);
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .uni-step:hover .uni-step__num {
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px rgba(230, 126, 34, 0.45);
+}
+
+/* ============================================
+   8. FAQ ACCORDION
+   ============================================ */
+
+.recenziya-page .cat-faq-item {
+  border: 1.5px solid var(--border, #e0e4e8);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: var(--recz-transition);
+  background: var(--bg, #ffffff);
+}
+
+.recenziya-page .cat-faq-item:hover {
+  border-color: rgba(42, 91, 154, 0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.recenziya-page .cat-faq-item[open] {
+  border-color: var(--primary, #2a5b9a);
+  box-shadow: 0 0 0 3px rgba(42, 91, 154, 0.1), 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.recenziya-page .cat-faq-item__summary {
+  padding: 24px 28px;
+  font-size: 1.0625rem;
+  transition: var(--recz-transition);
+}
+
+.recenziya-page .cat-faq-item__summary:hover {
+  background: var(--recz-primary-glow);
+}
+
+.recenziya-page .cat-faq-item__summary::after {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.recenziya-page .cat-faq-item__answer {
+  padding: 0 28px 24px;
+  line-height: 1.7;
+}
+
+/* ============================================
+   9. SUBTLE ANIMATIONS & DECORATION
+   ============================================ */
+
+/* Subtle dot pattern for alt sections */
+.recenziya-page .cat-section--alt {
+  background-image: radial-gradient(circle, rgba(42, 91, 154, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth scroll behavior */
+.recenziya-page {
+  scroll-behavior: smooth;
+}
+
+/* ============================================
+   10. RESPONSIVE — Tablet
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .recenziya-page .cat-cases {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .recenziya-page .uni-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .recenziya-page .uni-steps::before {
+    display: none;
+  }
+}
+
+/* ============================================
+   11. RESPONSIVE — Mobile
+   ============================================ */
+
+@media (max-width: 768px) {
+  .recenziya-page .cat-hero {
+    padding: 64px 0 48px;
+  }
+
+  .recenziya-page .cat-hero__title {
+    font-size: 1.5rem;
+  }
+
+  .recenziya-page .cat-hero__badge {
+    font-size: 0.875rem;
+  }
+
+  .recenziya-page .cat-section {
+    padding: 40px 0;
+  }
+
+  .recenziya-page .cat-section__title {
+    font-size: 1.375rem;
+  }
+
+  .recenziya-page .cat-section__title::after {
+    width: 40px;
+    height: 3px;
+    margin-top: 12px;
+  }
+
+  .recenziya-page .cat-directions {
+    grid-template-columns: 1fr;
+  }
+
+  .recenziya-page .cat-cases {
+    grid-template-columns: 1fr;
+  }
+
+  .recenziya-page .guarantees-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recenziya-page .uni-steps {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .recenziya-page .uni-step {
+    width: 100% !important;
+    padding: 24px 20px !important;
+  }
+
+  .recenziya-page .prices-table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 12px;
+  }
+
+  .recenziya-page .prices-summary-table {
+    min-width: 550px;
+  }
+
+  .recenziya-page .prices-summary-table thead th {
+    padding: 14px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .recenziya-page .prices-summary-table tbody td {
+    padding: 16px 12px;
+  }
+
+  .recenziya-page #types .prices-summary-table__cell--price {
+    font-size: 1rem;
+    padding: 10px 14px !important;
+  }
+
+  .recenziya-page .guarantee-card__title::after {
+    width: 30px;
+  }
+
+  .recenziya-page .cat-faq-item__summary {
+    padding: 20px 22px;
+    font-size: 1rem;
+  }
+
+  .recenziya-page .cat-faq-item__answer {
+    padding: 0 22px 20px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .recenziya-page .cat-hero__badges {
+    gap: 8px;
+  }
+
+  .recenziya-page .cat-hero__badges .cat-hero__badge {
+    font-size: 0.8125rem;
+    padding: 5px 12px;
+  }
+
+  .recenziya-page .cat-section__title {
+    font-size: 1.25rem;
+  }
+
+  .recenziya-page .prices-summary-table__service {
+    font-size: 0.875rem;
+  }
+
+  .recenziya-page #types .prices-summary-table__cell--price {
+    font-size: 0.9375rem;
+    padding: 8px 12px !important;
+  }
+}
