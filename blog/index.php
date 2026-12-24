@@ -92,14 +92,44 @@
       <!-- Фильтры -->
       <div class="blog-filters">
         <button class="blog-filter blog-filter--active" data-filter="all">Все</button>
-        <button class="blog-filter" data-filter="auto">Авто (12)</button>
+        <button class="blog-filter" data-filter="auto">Авто (15)</button>
         <button class="blog-filter" data-filter="tovar">Товары (3)</button>
         <button class="blog-filter" data-filter="review">Рецензия (3)</button>
       </div>
 
       <!-- Сетка карточек -->
       <div class="blog-grid">
-        <!-- Авто (12) -->
+        <!-- Авто (15) -->
+        <article class="blog-card" data-category="auto">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--auto">Авто</span>
+            <span class="blog-card__date">20.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Расчёт ущерба после ДТП: две методики, две даты, две цифры</h2>
+          <p class="blog-card__desc">Почему после ДТП в расчёте ущерба две разные цифры? Единая методика ОСАГО vs рыночная оценка для взыскания с виновника.</p>
+          <a href="raschet-ushcherba-posle-dtp/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="auto">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--auto">Авто</span>
+            <span class="blog-card__date">20.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Утрата товарной стоимости (УТС): как рассчитать и взыскать</h2>
+          <p class="blog-card__desc">Утрата товарной стоимости после ДТП: кто платит, как рассчитать УТС, порядок действий со страховой и виновником.</p>
+          <a href="kak-rasschitat-utsg/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="auto">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--auto">Авто</span>
+            <span class="blog-card__date">20.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Заключение эксперта vs заключение специалиста: в чём разница</h2>
+          <p class="blog-card__desc">Два разных правовых института, разная юридическая сила. Как оспорить чужую экспертизу, когда нужна рецензия.</p>
+          <a href="zaklyuchenie-eksperta-vs-spetsialista/" class="blog-card__link">Читать далее →</a>
+        </article>
+
         <article class="blog-card" data-category="auto">
           <div class="blog-card__header">
             <span class="blog-card__category blog-card__category--auto">Авто</span>

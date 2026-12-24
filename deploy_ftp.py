@@ -7,7 +7,7 @@ FTP_PORT = 21
 FTP_USER = 's277847'
 FTP_PASS = '!Vlad752312'
 REMOTE_DIR = '/www/exper'
-LOCAL_DIR = r'C:\Users\Vlad\Documents\Ptodjec\expmy'
+LOCAL_DIR = r'C:\Users\Анна\IdeaProjects\expmy'
 
 SKIP_DIRS = {'.git', '.gigacode', '.gigacode_vsc', '.gigaide', 'archive', 'content-extraction', '_ftp_sync', '_ftp_download', 'node_modules', '.idea'}
 SKIP_FILES = {
@@ -44,7 +44,7 @@ def should_skip(filename, rel_path):
     return False
 
 def upload_files(ftp):
-    log = open('C:/Users/Vlad/Documents/Ptodjec/expmy/deploy_progress.txt', 'w', encoding='utf-8')
+    log = open('deploy_progress.txt', 'w', encoding='utf-8')
     
     total = 0
     skipped = 0
