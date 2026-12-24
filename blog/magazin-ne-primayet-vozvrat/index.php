@@ -1,5 +1,11 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Магазин не принимает возврат товара — что делать', 'Магазин отказывается принимать возврат товара. Проверяем законность, экспертиза, претензия.'); $article->setCategory('Товары'); ?>
-<?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Что делать, если магазин не принимает возврат товара', 'Пошаговая инструкция по возврату товара ненадлежащего качества.', 'PT20M'); ?>
+<?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Что делать, если магазин не принимает возврат товара', 'Пошаговая инструкция по возврату товара ненадлежащего качества.', 'PT20M');
+$howto->addStep('Написать претензию', 'Составьте претензию в 2 экземплярах.');
+$howto->addStep('Провести экспертизу', 'Закажите независимую экспертизу.');
+$howto->addStep('Направить претензию', 'Отправьте претензию с экспертизой.');
+$howto->addStep('Обратиться в Роспотребнадзор', 'Подайте жалобу.');
+$howto->addStep('Обратиться в суд', 'Взыщите стоимость товара и штраф.');
+?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -16,8 +22,6 @@
 
     ym(103560259, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
-
-  <?php $howto->render(); ?>
   <!-- /Yandex.Metrika counter -->
 
   <link rel="canonical" href="https://objektiv-expert.ru/blog/magazin-ne-primayet-vozvrat/">
@@ -83,8 +87,6 @@
   ]
 }
   </script>
-
-  <?php $howto->render(); ?>
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -187,25 +189,11 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/burger.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/path-utils.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/main.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/motion-injector.js" defer></script>
-
-  <?php $howto->render(); ?>
 </body>
 </html>

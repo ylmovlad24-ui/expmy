@@ -1,5 +1,11 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Как проверить машину перед покупкой — чек-лист', 'Проверка автомобиля перед покупкой: пробег, VIN, кузов, двигатель, документы. Чек-лист из 15 пунктов.'); $article->setCategory('Авто'); ?>
-<?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Как проверить машину перед покупкой', 'Чек-лист из 15 пунктов для проверки автомобиля перед покупкой.', 'PT45M'); ?>
+<?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Как проверить машину перед покупкой', 'Чек-лист из 15 пунктов для проверки автомобиля перед покупкой.', 'PT45M');
+$howto->addStep('Проверить пробег', 'Узнайте реальный пробег через базы ГИБДД.');
+$howto->addStep('Проверить VIN', 'Проверьте историю автомобиля по VIN.');
+$howto->addStep('Осмотреть кузов', 'Проверьте толщину лакокрасочного покрытия.');
+$howto->addStep('Проверить двигатель', 'Оцените состояние двигателя и трансмиссии.');
+$howto->addStep('Проверить документы', 'Проверьте ПТС, СТС, отсутствие ограничений.');
+?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -16,8 +22,6 @@
 
     ym(103560259, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
-
-  <?php $howto->render(); ?>
   <!-- /Yandex.Metrika counter -->
 
   <link rel="canonical" href="https://objektiv-expert.ru/blog/kak-proverit-mashinu-pered-pokupkoy/">
@@ -83,8 +87,6 @@
   ]
 }
   </script>
-
-  <?php $howto->render(); ?>
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -192,25 +194,11 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/burger.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/path-utils.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/main.js" defer></script>
-
-  <?php $howto->render(); ?>
   <script src="/assets/js/modules/motion-injector.js" defer></script>
-
-  <?php $howto->render(); ?>
 </body>
 </html>
