@@ -1,4 +1,57 @@
+# Базовые правила для всех поисковых систем
 User-agent: *
 Allow: /
 
+# Запрет служебных файлов
+Disallow: /geoip.php
+Disallow: /geoip-helper.php
+Disallow: /router.php
+Disallow: /deploy_ftp.py
+Disallow: /mass-geoip.php
+Disallow: /add-geoip-to-pages.php
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Яндекс-специфичные правила
+User-agent: yandex
+Allow: /
+Disallow: /geoip.php
+Disallow: /geoip-helper.php
+Disallow: /router.php
+Disallow: /deploy_ftp.py
+Disallow: /*.js$
+Disallow: /*.css$
+Host: https://objektiv-expert.ru
+Sitemap: https://objektiv-expert.ru/sitemap.xml
+
+# Google
+User-agent: googlebot
+Allow: /
+Disallow: /geoip.php
+Disallow: /geoip-helper.php
+Disallow: /router.php
+Disallow: /deploy_ftp.py
+Disallow: /*.js$
+Disallow: /*.css$
+Sitemap: https://objektiv-expert.ru/sitemap.xml
+
+# Другие поисковые системы
+User-agent: mail.ru
+Allow: /
+Disallow: /geoip.php
+Disallow: /geoip-helper.php
+Disallow: /router.php
+Disallow: /deploy_ftp.py
+Disallow: /*.js$
+Disallow: /*.css$
+Sitemap: https://objektiv-expert.ru/sitemap.xml
+
+User-agent: bingbot
+Allow: /
+Disallow: /geoip.php
+Disallow: /geoip-helper.php
+Disallow: /router.php
+Disallow: /deploy_ftp.py
+Disallow: /*.js$
+Disallow: /*.css$
 Sitemap: https://objektiv-expert.ru/sitemap.xml

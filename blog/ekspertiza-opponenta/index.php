@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Экспертиза оппонента — не согласен с выводами, что делать', 'Экспертиза оппонента не согласна с выводами. Рецензия по 110+ критериям. Как оспорить.'); $article->setCategory('Рецензия'); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -90,6 +91,7 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
+  <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>

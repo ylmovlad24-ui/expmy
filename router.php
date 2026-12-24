@@ -60,6 +60,12 @@ if (!file_exists(__DIR__ . $url)) {
 
 // Для PHP-файлов
 if (pathinfo($url, PATHINFO_EXTENSION) === 'php') {
+    // SEO-заголовки для поисковых систем и AI-агентов
+    header('Content-Type: text/html; charset=utf-8');
+    header('X-Content-Type-Options: nosniff');
+    header('X-Frame-Options: SAMEORIGIN');
+    header('Cache-Control: public, max-age=3600'); // 1 час кэш
+    
     $_SERVER['SCRIPT_FILENAME'] = __DIR__ . $url;
     $_SERVER['SCRIPT_NAME'] = $url;
     $_SERVER['PHP_SELF'] = $url;

@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Заключение эксперта vs заключение специалиста', 'Различия между экспертизой и заключением специалиста. Когда какое использовать.'); $article->setCategory('Рецензия'); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -90,6 +91,7 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
+  <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>

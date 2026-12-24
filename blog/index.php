@@ -45,10 +45,41 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Блог — экспертные разборы",
-  "description": "Разборы ДТП, выплат ОСАГО/КАСКО, экспертизы товаров. Практические кейсы от центра независимых экспертиз в Барнауле.",
-  "url": "https://objektiv-expert.ru/blog/"
+  "@type": "Blog",
+  "name": "Блог экспертных разборов",
+  "description": "Разборы ДТП, выплат ОСАГО/КАСКО, экспертизы товаров. Практические кейсы и рекомендации от центра независимых экспертиз в Барнауле.",
+  "url": "https://objektiv-expert.ru/blog/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Объектив-Эксперт",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://objektiv-expert.ru/assets/logo.png"
+    }
+  },
+  "blogPost": [
+    "https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/",
+    "https://objektiv-expert.ru/blog/dtp-ne-vinovat-vmensyayut/",
+    "https://objektiv-expert.ru/blog/strahovaya-otkazala-v-vyplate/",
+    "https://objektiv-expert.ru/blog/kak-proverit-mashinu-pered-pokupkoy/",
+    "https://objektiv-expert.ru/blog/vozmozhnost-izbezhat-dtp/",
+    "https://objektiv-expert.ru/blog/ekspertiza-skorosti-pri-dtp/",
+    "https://objektiv-expert.ru/blog/kasko-ne-zaplatila-polnuyu-summu/",
+    "https://objektiv-expert.ru/blog/ekspertiza-nekachestvennogo-remonta/",
+    "https://objektiv-expert.ru/blog/proverka-kachestva-remonta/",
+    "https://objektiv-expert.ru/blog/spor-s-avtoservisom/",
+    "https://objektiv-expert.ru/blog/ne-uspel-zatormozhit/",
+    "https://objektiv-expert.ru/blog/vosstanovit-dtp-po-zapyasyam/",
+    "https://objektiv-expert.ru/blog/magazin-ne-primayet-vozvrat/",
+    "https://objektiv-expert.ru/blog/prodali-nekachestvennyy-tovar/",
+    "https://objektiv-expert.ru/blog/oborudovanie-slamalos-v-pervyy-den/",
+    "https://objektiv-expert.ru/blog/ekspertiza-opponenta/",
+    "https://objektiv-expert.ru/blog/osporit-chuzhuyu-ekspertizu/",
+    "https://objektiv-expert.ru/blog/nayti-eksperta-dlya-proverki/",
+    "https://objektiv-expert.ru/blog/kak-rasschitat-utsg/",
+    "https://objektiv-expert.ru/blog/raschet-ushcherba-posle-dtp/",
+    "https://objektiv-expert.ru/blog/zaklyuchenie-eksperta-vs-spetsialista/"
+  ]
 }
   </script>
 

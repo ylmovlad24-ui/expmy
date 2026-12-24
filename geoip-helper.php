@@ -11,6 +11,11 @@
  * $helper->renderRemoteSection(); // внутри <main>
  */
 
+// Подключаем BreadcrumbHelper
+if (!class_exists('BreadcrumbHelper')) {
+    require_once __DIR__ . '/../breadcrumb-helper.php';
+}
+
 class GeoIPHelper
 {
     private $pageTitle;
@@ -74,6 +79,54 @@ class GeoIPHelper
   <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
   <link rel="stylesheet" href="/assets/css/components/geoip.css?v=1">
   <link rel="stylesheet" href="/assets/css/pages/remote-expertise.css?v=1">
+  
+  <!-- BreadcrumbList Schema.org -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://objektiv-expert.ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "<?php echo $this->pageTitle; ?>",
+      "item": "<?php echo $this->pageCanonical; ?>"
+    }
+  ]
+}
+  </script>
+  
+  <!-- Service Schema.org -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "<?php echo $this->pageTitle; ?>",
+  "provider": {
+    "@type": "Organization",
+    "name": "Объектив-Эксперт",
+    "telephone": "+79059830969",
+    "email": "896675@bk.ru"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Барнаул"
+  },
+  "description": "<?php echo $this->pageDescription; ?>",
+  "offers": {
+    "@type": "Offer",
+    "price": "15000",
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/InStock"
+  }
+}
+  </script>
         <?php
     }
 
@@ -202,5 +255,18 @@ class GeoIPHelper
     private function getLinkText(): string
     {
         return 'Как работает удалённое заключение >';
+    }
+
+    /**
+     * Выводит BreadcrumbList JSON-LD
+     * @param array $breadcrumbs Массив ['Название' => 'URL', ...]
+     */
+    public function renderBreadcrumb(array $breadcrumbs)
+    {
+        $breadcrumb = new BreadcrumbHelper();
+        foreach ($breadcrumbs as $name => $url) {
+            $breadcrumb->add($name, is_string($url) ? $url : null);
+        }
+        $breadcrumb->render();
     }
 }
