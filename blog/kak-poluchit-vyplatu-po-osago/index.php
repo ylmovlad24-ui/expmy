@@ -1,4 +1,5 @@
 <?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Страховая занизила выплату по ОСАГО — как получить полную сумму', 'Проверим расчёт страховой по ОСАГО, найдём занижения в стоимости ремонта и УТС. Средний прирост выплаты: +180 000 ₽.'); $article->setCategory('Авто'); ?>
+<?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Как получить полную выплату по ОСАГО', 'Пошаговая инструкция по получению полной выплаты по ОСАГО через независимую экспертизу.', 'PT30M'); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -15,6 +16,8 @@
 
     ym(103560259, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
+
+  <?php $howto->render(); ?>
   <!-- /Yandex.Metrika counter -->
 
   <link rel="canonical" href="https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/">
@@ -65,6 +68,8 @@
 }
   </script>
 
+  <?php $howto->render(); ?>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,6 +97,8 @@
 }
   </script>
 
+  <?php $howto->render(); ?>
+
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/hero.css?v=9">
@@ -104,7 +111,12 @@
   <link rel="stylesheet" href="/assets/css/components/blog.css?v=1">
   <link rel="stylesheet" href="/assets/css/main.css?v=9">
   <link rel="stylesheet" href="/assets/css/motion.css?v=9">
-  <?php $article->render(); ?>
+  <?php $howto->addStep('Получить страховое заключение', 'Запросите акт осмотра и расчет у страховой компании.'); ?>
+    <?php $howto->addStep('Провести независимую экспертизу', 'Проверьте расчет по рыночным ценам.'); ?>
+    <?php $howto->addStep('Найти занижения', 'Сравните цены, нормо-часы, износ.'); ?>
+    <?php $howto->addStep('Подготовить претензию', 'Направьте страховой с рецензией.'); ?>
+    <?php $howto->addStep('Обратиться в суд', 'Взыщите разницу и неустойку.'); ?>
+    <?php $article->render(); ?>
 </head>
 <body>
   <?php include __DIR__ . '/../../components/header.php'; ?>
@@ -186,11 +198,25 @@
   <?php include __DIR__ . '/../../components/footer.php'; ?>
 
   <script src="/assets/js/lib/utils.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/modules/burger.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/modules/path-utils.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/main.js" defer></script>
+
+  <?php $howto->render(); ?>
   <script src="/assets/js/modules/motion-injector.js" defer></script>
+
+  <?php $howto->render(); ?>
 </body>
 </html>

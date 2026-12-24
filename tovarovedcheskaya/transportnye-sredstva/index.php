@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Транспортные средства', 'Товароведческая экспертиза транспортных средств: проверка качества.'); ?>
+<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -66,6 +67,7 @@
   }
 }
   </script>
+  <?php $faq->render(); ?>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
@@ -346,6 +348,8 @@
     <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $faq->addQuestion('Сколько стоит экспертиза транспортного средства?', 'Стоимость товароведческой экспертизы транспортных средств начинается от 10 000 ₽. Цена зависит от типа ТС (легковой автомобиль, грузовой, спецтехника).'); ?>
+    <?php $faq->addQuestion('Можно ли проверить товар после покупки?', 'Да, мы проводим экспертизу качества товаров, купленных в магазинах. Проверим на наличие дефектов, соответствие описанию и стандартам.'); ?>
     <?php $geo->renderRemoteSection(); ?>
 
 

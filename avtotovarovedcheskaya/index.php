@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая экспертиза', 'Автотовароведческая экспертиза: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.'); ?>
+<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -56,6 +57,7 @@
   }
 }
   </script>
+  <?php $faq->render(); ?>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
@@ -236,6 +238,9 @@
     <?php include __DIR__ . '/components/avtotovarovedcheskaya-common/etapy.php'; ?>
     <?php include __DIR__ . '/components/avtotovarovedcheskaya-common/faq.php'; ?>
 
+    <?php $faq->addQuestion('Сколько стоит автотовароведческая экспертиза?', 'Стоимость автотовароведческой экспертизы начинается от 12 000 ₽. Цена зависит от вида экспертизы (стоимость ТС, качество ремонта, УТС).'); ?>
+    <?php $faq->addQuestion('Можно ли оспорить расчёт страховой?', 'Да, мы проверим расчёт страховой компании, найдём занижения и неточности. Средний прирост выплаты после нашей экспертизы — +180 000 ₽.'); ?>
+    <?php $faq->addQuestion('Что такое УТС и как его рассчитать?', 'Утрата товарной стоимости (УТС) — это снижение рыночной стоимости автомобиля после ремонта. Мы рассчитаем УТС на основе методик ЦБ РФ.'); ?>
     <?php $geo->renderRemoteSection(); ?>
 
 

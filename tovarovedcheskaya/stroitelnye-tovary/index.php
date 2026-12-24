@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Строительные товары', 'Товароведческая экспертиза строительных товаров: качество, соответствие.'); ?>
+<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -66,6 +67,7 @@
   }
 }
   </script>
+  <?php $faq->render(); ?>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
@@ -346,6 +348,8 @@
     <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $faq->addQuestion('Сколько стоит экспертиза строительных товаров?', 'Стоимость экспертизы строительных товаров начинается от 12 000 ₽. Цена зависит от типа материалов (бетон, кирпич, пиломатериалы, изоляция).'); ?>
+    <?php $faq->addQuestion('Можно ли проверить качество ремонта?', 'Да, мы проверим качество строительных работ и материалов. Выявим нарушения технологий, некачественные материалы, отступления от проекта.'); ?>
     <?php $geo->renderRemoteSection(); ?>
 
 

@@ -1,4 +1,5 @@
 ﻿<?php require_once __DIR__ . '/../../geoip-helper.php'; $geo = new GeoIPHelper('Машины и оборудование', 'Товароведческая экспертиза машин и оборудования: заводской брак.'); ?>
+<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -66,6 +67,7 @@
   }
 }
   </script>
+  <?php $faq->render(); ?>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к содержимому</a>
@@ -346,6 +348,8 @@
     <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
     <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $faq->addQuestion('Сколько стоит экспертиза оборудования?', 'Стоимость экспертизы машин и оборудования начинается от 15 000 ₽. Цена зависит от типа оборудования (промышленное, медицинское, сельскохозяйственное).'); ?>
+    <?php $faq->addQuestion('Как доказать заводской брак?', 'Мы проведём экспертизу, выявим дефекты, определим время их возникновения. Если дефекты заводские — поможем вернуть деньги или заменить оборудование.'); ?>
     <?php $geo->renderRemoteSection(); ?>
 
 
