@@ -127,6 +127,11 @@
   color: #6f42b6;
 }
 
+.blog-card__category--vnesudeb {
+  background: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
 .blog-card__date {
   font-size: 12px;
   color: var(--color-text-secondary);
@@ -210,6 +215,11 @@
 .article-hero__category--review {
   background: rgba(111, 66, 182, 0.1);
   color: #6f42b6;
+}
+
+.article-hero__category--vnesudeb {
+  background: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
 }
 
 .article-hero__title {

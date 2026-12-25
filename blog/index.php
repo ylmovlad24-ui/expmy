@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -16,18 +16,18 @@
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Блог — экспертные разборы | Объектив-Эксперт</title>
   <meta name="description" content="Разборы ДТП, выплат ОСАГО/КАСКО, экспертизы товаров. Практические кейсы и рекомендации от центра независимых экспертиз в Барнауле.">
   <meta property="og:title" content="Блог — экспертные разборы | Объектив-Эксперт">
   <meta property="og:description" content="Разборы ДТП, выплат ОСАГО/КАСКО, экспертизы товаров. Практические кейсы и рекомендации от центра независимых экспертиз в Барнауле.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -48,37 +48,55 @@
   "@type": "Blog",
   "name": "Блог экспертных разборов",
   "description": "Разборы ДТП, выплат ОСАГО/КАСКО, экспертизы товаров. Практические кейсы и рекомендации от центра независимых экспертиз в Барнауле.",
-  "url": "https://objektiv-expert.ru/blog/",
+  "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/",
   "publisher": {
     "@type": "Organization",
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   },
   "blogPost": [
-    "https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/",
-    "https://objektiv-expert.ru/blog/dtp-ne-vinovat-vmensyayut/",
-    "https://objektiv-expert.ru/blog/strahovaya-otkazala-v-vyplate/",
-    "https://objektiv-expert.ru/blog/kak-proverit-mashinu-pered-pokupkoy/",
-    "https://objektiv-expert.ru/blog/vozmozhnost-izbezhat-dtp/",
-    "https://objektiv-expert.ru/blog/ekspertiza-skorosti-pri-dtp/",
-    "https://objektiv-expert.ru/blog/kasko-ne-zaplatila-polnuyu-summu/",
-    "https://objektiv-expert.ru/blog/ekspertiza-nekachestvennogo-remonta/",
-    "https://objektiv-expert.ru/blog/proverka-kachestva-remonta/",
-    "https://objektiv-expert.ru/blog/spor-s-avtoservisom/",
-    "https://objektiv-expert.ru/blog/ne-uspel-zatormozhit/",
-    "https://objektiv-expert.ru/blog/vosstanovit-dtp-po-zapyasyam/",
-    "https://objektiv-expert.ru/blog/magazin-ne-primayet-vozvrat/",
-    "https://objektiv-expert.ru/blog/prodali-nekachestvennyy-tovar/",
-    "https://objektiv-expert.ru/blog/oborudovanie-slamalos-v-pervyy-den/",
-    "https://objektiv-expert.ru/blog/ekspertiza-opponenta/",
-    "https://objektiv-expert.ru/blog/osporit-chuzhuyu-ekspertizu/",
-    "https://objektiv-expert.ru/blog/nayti-eksperta-dlya-proverki/",
-    "https://objektiv-expert.ru/blog/kak-rasschitat-utsg/",
-    "https://objektiv-expert.ru/blog/raschet-ushcherba-posle-dtp/",
-    "https://objektiv-expert.ru/blog/zaklyuchenie-eksperta-vs-spetsialista/"
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-poluchit-vyplatu-po-osago/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/dtp-ne-vinovat-vmensyayut/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/strahovaya-otkazala-v-vyplate/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-proverit-mashinu-pered-pokupkoy/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vozmozhnost-izbezhat-dtp/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-skorosti-pri-dtp/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kasko-ne-zaplatila-polnuyu-summu/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-nekachestvennogo-remonta/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/proverka-kachestva-remonta/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/spor-s-avtoservisom/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ne-uspel-zatormozhit/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vosstanovit-dtp-po-zapyasyam/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/magazin-ne-primayet-vozvrat/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/prodali-nekachestvennyy-tovar/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/oborudovanie-slamalos-v-pervyy-den/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-opponenta/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/osporit-chuzhuyu-ekspertizu/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/nayti-eksperta-dlya-proverki/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-rasschitat-utsg/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/raschet-ushcherba-posle-dtp/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/zaklyuchenie-eksperta-vs-spetsialista/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/nauchnaya-sostoyatelnost-ekspertnogo-zaklyucheniya/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/logika-ekspertnogo-issledovaniya/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/subekt-issledovaniya/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/pogreshnost-tochnost-metrologiya/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/veroyatnostnyy-vyvod/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/praktikum-recenzenta/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/iskhodnye-dannye/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vosproizvodimost/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/tipovye-defekty/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/pravovaya-priroda-zaklyucheniya-spencialista/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/dogovor-i-zadanie-voprosy-obekt-materialy/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/sbor-dannyh-vynuzhdennyy-dobytchik/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/issledovanie-bez-processualnoy-ramki/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/formalnaya-logika-samoproverka/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/dialektika-izmenchivost-obekta-versii/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/forma-i-yazyk-zaklyucheniya/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/put-v-sud-kak-zaklyuchenie-stanovitsya-dokazatelstvom/",
+    "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/vnesudebnoe-issledovanie/katalog-defektov-vnesudebnyh-zaklyucheniy/"
   ]
 }
   </script>
@@ -92,13 +110,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     }
   ]
 }
@@ -125,7 +143,8 @@
         <button class="blog-filter blog-filter--active" data-filter="all">Все</button>
         <button class="blog-filter" data-filter="auto">Авто (15)</button>
         <button class="blog-filter" data-filter="tovar">Товары (3)</button>
-        <button class="blog-filter" data-filter="review">Рецензия (3)</button>
+        <button class="blog-filter" data-filter="review">Рецензия (12)</button>
+        <button class="blog-filter" data-filter="vnesudeb">Внесудебная (9)</button>
       </div>
 
       <!-- Сетка карточек -->
@@ -341,6 +360,188 @@
           <h2 class="blog-card__title">Как найти эксперта для проверки чужого заключения</h2>
           <p class="blog-card__desc">Как выбрать эксперта для рецензии на чужое заключение. Критерии выбора, стоимость.</p>
           <a href="nayti-eksperta-dlya-proverki/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <!-- Новые статьи цикла о рецензии (9) -->
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Научная состоятельность экспертного заключения: 8 критериев проверки</h2>
+          <p class="blog-card__desc">Проверка по 8 критериям: объект, предмет, методика, исходные данные, погрешности, воспроизводимость. Формулировки замечаний.</p>
+          <a href="nauchnaya-sostoyatelnost-ekspertnogo-zaklyucheniya/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Логика экспертного исследования: формальная логика и диалектика</h2>
+          <p class="blog-card__desc">Как рецензент проверяет заключение по законам логики: тождество терминов, непротиворечивость, достаточность оснований. С примерами дефектов.</p>
+          <a href="logika-ekspertnogo-issledovaniya/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Субъект исследования: компетентность и независимость эксперта</h2>
+          <p class="blog-card__desc">Как рецензент оценивает компетентность и независимость эксперта по тексту заключения: признаки, маркеры пристрастности, самооценка.</p>
+          <a href="subekt-issledovaniya/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Погрешность и точность: почему эксперт обязан говорить интервалами</h2>
+          <p class="blog-card__desc">Источники неопределённости, метрологические правила измерений, поверка приборов и ФГИС АРШИН. Чек-лист и формулировки замечаний.</p>
+          <a href="pogreshnost-tochnost-metrologiya/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Вероятностный вывод — не дефект заключения</h2>
+          <p class="blog-card__desc">Когда вероятностная форма законна, что она обязана показывать и когда всё же даёт повод для замечания.</p>
+          <a href="veroyatnostnyy-vyvod/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Практикум рецензента: структура, данные, воспроизводимость, каталог дефектов</h2>
+          <p class="blog-card__desc">Завершающий раздел цикла: композиция рецензии, проверка исходных данных, воспроизводимость как тест качества.</p>
+          <a href="praktikum-recenzenta/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Исходные данные: источники, достоверность, противоречия</h2>
+          <p class="blog-card__desc">Граница компетенции эксперта: что проверяет, а что принимает. Нормативные значения против фактических, три способа работы с противоречиями.</p>
+          <a href="iskhodnye-dannye/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Воспроизводимость как тест качества экспертного заключения</h2>
+          <p class="blog-card__desc">Путь «данные → расчёт → вывод» либо проходится сторонним специалистом, либо заключение остаётся заявлением.</p>
+          <a href="vosproizvodimost/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="review">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--review">Рецензия</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Типовые дефекты заключений: каталог с формулировками</h2>
+          <p class="blog-card__desc">Сводный справочник цикла: все маркеры дефектов, сгруппированные по блокам проверки. Шесть блоков: объект, субъект, методика, точность, логика, форма выводов.</p>
+          <a href="tipovye-defekty/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <!-- Внесудебная (9) -->
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Правовая природа внесудебного исследования: статус специалиста в суде</h2>
+          <p class="blog-card__desc">Статус внесудебного исследования: специалист против эксперта, заключение специалиста по УПК, АПК и ГПК.</p>
+          <a href="vnesudebnoe-issledovanie/pravovaya-priroda-zaklyucheniya-spencialista/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Договор и задание на внесудебное исследование: как формулировать вопросы</h2>
+          <p class="blog-card__desc">Как перевести просьбу заказчика в проверяемое задание: вопросы без правовых категорий, границы ответственности.</p>
+          <a href="vnesudebnoe-issledovanie/dogovor-i-zadanie-voprosy-obekt-materialy/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Сбор данных во внесудебном исследовании: специалист как добытчик</h2>
+          <p class="blog-card__desc">Нет следователя и суда — специалист вынужденно выступает добытчиком данных. Как требовать всё необходимое.</p>
+          <a href="vnesudebnoe-issledovanie/sbor-dannyh-vynuzhdennyy-dobytchik/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Исследование без процессуальной рамки: компенсация отсутствия гарантий</h2>
+          <p class="blog-card__desc">Как внесудебное исследование компенсирует отсутствие процессуальных гарантий: фиксация, оговорки, осмотры.</p>
+          <a href="vnesudebnoe-issledovanie/issledovanie-bez-processualnoy-ramki/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Формальная логика во внесудебном исследовании: самопроверка до рецензии</h2>
+          <p class="blog-card__desc">Законы тождества, непротиворечия, достаточного основания — как инструмент самопроверки исполнителя.</p>
+          <a href="vnesudebnoe-issledovanie/formalnaya-logika-samoproverka/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Диалектика во внесудебном исследовании: изменчивость объекта и версии</h2>
+          <p class="blog-card__desc">Принципы диалектики: изменчивость объекта, всесторонность версий, конкретность истины. Защита от односторонности.</p>
+          <a href="vnesudebnoe-issledovanie/dialektika-izmenchivost-obekta-versii/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Форма и язык внесудебного заключения: три читателя и одна реплика</h2>
+          <p class="blog-card__desc">Три читателя заключения — заказчик, суд, оппонент. Почему язык должен быть строже судебного.</p>
+          <a href="vnesudebnoe-issledovanie/forma-i-yazyk-zaklyucheniya/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Путь в суд: как внесудебное заключение становится доказательством</h2>
+          <p class="blog-card__desc">Формы представления по АПК, ГПК и УПК, допрос исполнителя, атака оппонента и её закрытия.</p>
+          <a href="vnesudebnoe-issledovanie/put-v-sud-kak-zaklyuchenie-stanovitsya-dokazatelstvom/" class="blog-card__link">Читать далее →</a>
+        </article>
+
+        <article class="blog-card" data-category="vnesudeb">
+          <div class="blog-card__header">
+            <span class="blog-card__category blog-card__category--vnesudeb">Внесудебная</span>
+            <span class="blog-card__date">24.12.2026</span>
+          </div>
+          <h2 class="blog-card__title">Типовые дефекты внесудебных заключений: каталог с формулировками</h2>
+          <p class="blog-card__desc">Сводный каталог дефектов: 8 блоков проверки, маркеры и каркасы формулировок для самопроверки и рецензии.</p>
+          <a href="vnesudebnoe-issledovanie/katalog-defektov-vnesudebnyh-zaklyucheniy/" class="blog-card__link">Читать далее →</a>
         </article>
       </div>
     </div>

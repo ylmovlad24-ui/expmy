@@ -20,15 +20,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/tovarovedcheskaya/oborudovanie/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/tovarovedcheskaya/oborudovanie/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Товароведческая экспертиза оборудования в Барнауле — проверка качества</title>
   <meta name="description" content="Товароведческая экспертиза оборудования в Барнауле: характеристики, дефекты, безопасность. Промышленное, торговое.">
   <meta property="og:title" content="Товароведческая экспертиза оборудования в Барнауле — проверка качества">
   <meta property="og:description" content="Товароведческая экспертиза оборудования в Барнауле: характеристики, дефекты, безопасность. Промышленное, торговое.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/tovarovedcheskaya/oborudovanie/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/tovarovedcheskaya/oborudovanie/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -54,7 +54,7 @@
   "name": "Товароведческая экспертиза — Независимая экспертиза",
   "description": "Товароведческая экспертиза: качество товаров, состав, маркировка, подделка. Экспертиза транспортных средств, строительных товаров, оборудования.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -345,11 +345,11 @@
 
     </section>
 
-    <?php $exclude_slug = 'oborudovanie'; include '../../components/tovarovedcheskaya-common/kak-issleduetsya.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/ishodnye-danniye.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $exclude_slug = 'oborudovanie'; include '../components/tovarovedcheskaya-common/kak-issleduetsya.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/ishodnye-danniye.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/directions.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/etapy.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/faq.php'; ?>
     <?php $faq->addQuestion('Сколько стоит экспертиза оборудования?', 'Стоимость экспертизы машин и оборудования начинается от 15 000 ₽. Цена зависит от типа оборудования (промышленное, медицинское, сельскохозяйственное).'); ?>
     <?php $faq->addQuestion('Как доказать заводской брак?', 'Мы проведём экспертизу, выявим дефекты, определим время их возникновения. Если дефекты заводские — поможем вернуть деньги или заменить оборудование.'); ?>
     <?php $serviceArticles->add('blog/oborudovanie-slamalos-v-pervyy-den/', 'Оборудование сломалось в первый день'); ?>

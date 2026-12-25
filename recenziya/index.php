@@ -17,7 +17,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/recenziya/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Рецензия на экспертизу — проверка по 110+ критериям | Объектив-Эксперт</title>
   <meta name="description" content="Письменная рецензия на чужое заключение эксперта по 110+ критериям. Бесплатная оценка перспектив. Дистанционно по всей России. Ходатайство о повторной экспертизе.">
@@ -25,8 +25,8 @@
   <meta property="og:description" content="Письменная рецензия на чужое заключение эксперта по 110+ критериям. Бесплатная оценка перспектив. Дистанционно по всей России.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:url" content="https://objektiv-expert.ru/recenziya/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,19 +79,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Услуги",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Рецензия на экспертизу",
-      "item": "https://objektiv-expert.ru/recenziya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/"
     }
   ]
 }
@@ -394,7 +394,7 @@
           <div class="uni-step">
             <div class="uni-step__num">1</div>
             <h3 class="uni-step__title">Заявка</h3>
-            <p class="uni-step__desc">Присылаете заключение оппонента и материалы дела на info@objektiv-expert.ru или через форму на сайте.</p>
+            <p class="uni-step__desc">Присылаете заключение оппонента и материалы дела на info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf или через форму на сайте.</p>
           </div>
           <div class="uni-step">
             <div class="uni-step__num">2</div>

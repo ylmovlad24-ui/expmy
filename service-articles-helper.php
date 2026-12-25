@@ -3,7 +3,7 @@
  * Helper для добавления блока "Полезные статьи" на страницы услуг
  * 
  * Использование:
- * require_once __DIR__ . '/../service-articles-helper.php';
+ * require_once __DIR__ . '/service-articles-helper.php';
  * $articles = new ServiceArticlesHelper();
  * $articles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО');
  * $articles->render();
@@ -12,7 +12,7 @@
 class ServiceArticlesHelper
 {
     private $articles = [];
-    private $baseUrl = 'https://objektiv-expert.ru';
+    private $baseUrl = 'https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf';
 
     public function add(string $slug, string $title)
     {

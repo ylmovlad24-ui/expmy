@@ -21,8 +21,8 @@ Disallow: /router.php
 Disallow: /deploy_ftp.py
 Disallow: /*.js$
 Disallow: /*.css$
-Host: https://objektiv-expert.ru
-Sitemap: https://objektiv-expert.ru/sitemap.xml
+Host: https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf
+Sitemap: https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sitemap.xml
 
 # Google
 User-agent: googlebot
@@ -33,7 +33,7 @@ Disallow: /router.php
 Disallow: /deploy_ftp.py
 Disallow: /*.js$
 Disallow: /*.css$
-Sitemap: https://objektiv-expert.ru/sitemap.xml
+Sitemap: https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sitemap.xml
 
 # Другие поисковые системы
 User-agent: mail.ru
@@ -44,7 +44,7 @@ Disallow: /router.php
 Disallow: /deploy_ftp.py
 Disallow: /*.js$
 Disallow: /*.css$
-Sitemap: https://objektiv-expert.ru/sitemap.xml
+Sitemap: https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sitemap.xml
 
 User-agent: bingbot
 Allow: /
@@ -54,4 +54,4 @@ Disallow: /router.php
 Disallow: /deploy_ftp.py
 Disallow: /*.js$
 Disallow: /*.css$
-Sitemap: https://objektiv-expert.ru/sitemap.xml
+Sitemap: https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sitemap.xml

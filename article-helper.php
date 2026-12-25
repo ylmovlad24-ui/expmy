@@ -3,7 +3,7 @@
  * Helper для добавления Article Schema.org на страницы блога
  * 
  * Использование:
- * require_once __DIR__ . '/../article-helper.php';
+ * require_once __DIR__ . '/article-helper.php';
  * $article = new ArticleHelper('Страховая занизила выплату по ОСАГО', 'Проверим расчёт страховой...');
  * $article->setDate('2026-12-24');
  * $article->setCategory('Авто');
@@ -26,7 +26,7 @@ class ArticleHelper
         $this->datePublished = date('Y-m-d');
         $this->dateModified = date('Y-m-d');
         $this->category = '';
-        $this->url = 'https://objektiv-expert.ru' . $_SERVER['REQUEST_URI'];
+        $this->url = 'https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf' . $_SERVER['REQUEST_URI'];
     }
 
     public function setDate(string $date)
@@ -60,7 +60,7 @@ class ArticleHelper
                 'name' => 'Объектив-Эксперт',
                 'logo' => [
                     '@type' => 'ImageObject',
-                    'url' => 'https://objektiv-expert.ru/assets/logo.png',
+                    'url' => 'https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png',
                 ],
             ],
             'mainEntityOfPage' => [

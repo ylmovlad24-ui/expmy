@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Экспертиза оппонента — не согласен с выводами, что делать', 'Экспертиза оппонента не согласна с выводами. Рецензия по 110+ критериям. Как оспорить.'); $article->setCategory('Рецензия'); ?>
+﻿<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Экспертиза оппонента — не согласен с выводами, что делать', 'Экспертиза оппонента не согласна с выводами. Рецензия по 110+ критериям. Как оспорить.'); $article->setCategory('Рецензия'); ?>
 <?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -18,18 +18,18 @@
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/ekspertiza-opponenta/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-opponenta/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Экспертиза оппонента не согласна с выводами — что делать — Объектив-Эксперт</title>
   <meta name="description" content="Рецензия по 110+ критериям: методика, расчёты, выводы. Как оспорить чужую экспертизу.">
   <meta property="og:title" content="Экспертиза оппонента не согласна с выводами — что делать">
   <meta property="og:description" content="Рецензия по 110+ критериям: методика, расчёты, выводы. Как оспорить чужую экспертизу.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/ekspertiza-opponenta/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-opponenta/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <script type="application/ld+json">
 {
@@ -47,7 +47,7 @@
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   }
 }
@@ -62,19 +62,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Экспертиза оппонента не согласна с выводами — что делать",
-      "item": "https://objektiv-expert.ru/blog/ekspertiza-opponenta/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/ekspertiza-opponenta/"
     }
   ]
 }

@@ -17,18 +17,18 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/recenziya/dlya-suda/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/dlya-suda/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Рецензия для суда — ходатайство о повторной экспертизе | Объектив-Эксперт</title>
   <meta name="description" content="Рецензия для суда: обоснование ходатайства о повторной экспертизе. ГПК РФ, АПК РФ, КАС РФ. Дистанционно по всей России.">
   <meta property="og:title" content="Рецензия для суда — ходатайство о повторной экспертизе | Объектив-Эксперт">
   <meta property="og:description" content="Рецензия для суда: обоснование ходатайства о повторной экспертизе. ГПК РФ, АПК РФ, КАС РФ.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/recenziya/dlya-suda/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/dlya-suda/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -57,19 +57,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Рецензия",
-      "item": "https://objektiv-expert.ru/recenziya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Рецензия для суда",
-      "item": "https://objektiv-expert.ru/recenziya/dlya-suda/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/dlya-suda/"
     }
   ]
 }

@@ -19,15 +19,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/osago/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotovarovedcheskaya/osago/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Экспертиза по ОСАГО в Барнауле — проверка расчёта страховой</title>
   <meta name="description" content="Экспертиза по ОСАГО в Барнауле: проверка расчёта страховой, УТС, износ. Помогаем получить полную выплату.">
   <meta property="og:title" content="Экспертиза по ОСАГО в Барнауле — проверка расчёта страховой">
   <meta property="og:description" content="Экспертиза по ОСАГО в Барнауле: проверка расчёта страховой, УТС, износ. Помогаем получить полную выплату.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/osago/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotovarovedcheskaya/osago/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,7 +53,7 @@
   "name": "Автотовароведческая экспертиза — Независимая экспертиза",
   "description": "Судебная автотовароведческая экспертиза: качество ТС, соответствие описанию, последствия ДТП, ремонт. 3 вида САТЭ.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -205,15 +205,15 @@
       </div>
     </section>
 
-    <?php $exclude_slug = 'osago'; include '../../components/avtotovarovedcheskaya-common/kak-issleduetsya.php'; ?>
+    <?php $exclude_slug = 'osago'; include '../components/avtotovarovedcheskaya-common/kak-issleduetsya.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/ishodnye-danniye.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/ishodnye-danniye.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/directions.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/directions.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/etapy.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/etapy.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/faq.php'; ?>
     <?php $serviceArticles->add('blog/kak-poluchit-vyplatu-po-osago/', 'Страховая занизила выплату по ОСАГО'); ?>
     <?php $serviceArticles->add('blog/raschet-ushcherba-posle-dtp/', 'Расчёт ущерба после ДТП'); ?>
     <?php $serviceArticles->add('blog/strahovaya-otkazala-v-vyplate/', 'Страховая отказала в выплате'); ?>

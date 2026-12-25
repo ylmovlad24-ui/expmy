@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Расчёт ущерба после ДТП — как проверить', 'Проверка расчёта ущерба после ДТП: независимая экспертиза, сравнение со страховой.'); $article->setCategory('Авто'); ?>
+﻿<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Расчёт ущерба после ДТП — как проверить', 'Проверка расчёта ущерба после ДТП: независимая экспертиза, сравнение со страховой.'); $article->setCategory('Авто'); ?>
 <?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -18,18 +18,18 @@
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/raschet-ushcherba-posle-dtp/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/raschet-ushcherba-posle-dtp/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Расчёт ущерба после ДТП: две методики, две даты, две цифры — Объектив-Эксперт</title>
   <meta name="description" content="Почему после ДТП в расчёте ущерба две разные цифры? Единая методика ОСАГО vs рыночная оценка для взыскания с виновника. Разбираем даты, износ и когда какая применяется.">
   <meta property="og:title" content="Расчёт ущерба после ДТП: две методики, две даты, две цифры">
   <meta property="og:description" content="Почему после ДТП в расчёте ущерба две разные цифры? Единая методика ОСАГО vs рыночная оценка для взыскания с виновника.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/raschet-ushcherba-posle-dtp/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/raschet-ushcherba-posle-dtp/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <script type="application/ld+json">
 {
@@ -47,7 +47,7 @@
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   }
 }
@@ -62,19 +62,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Расчёт ущерба после ДТП: две методики, две даты, две цифры",
-      "item": "https://objektiv-expert.ru/blog/raschet-ushcherba-posle-dtp/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/raschet-ushcherba-posle-dtp/"
     }
   ]
 }

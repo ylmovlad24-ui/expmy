@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Оборудование сломалось в первый день — как доказать заводской брак', 'Промышленное оборудование сломалось в первый день работы. Проверка на заводской брак.'); $article->setCategory('Товары'); ?>
+﻿<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Оборудование сломалось в первый день — как доказать заводской брак', 'Промышленное оборудование сломалось в первый день работы. Проверка на заводской брак.'); $article->setCategory('Товары'); ?>
 <?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -18,18 +18,18 @@
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/oborudovanie-slamalos-v-pervyy-den/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/oborudovanie-slamalos-v-pervyy-den/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Оборудование сломалось в первый день — как доказать заводской брак — Объектив-Эксперт</title>
   <meta name="description" content="Промышленное оборудование сломалось в первый день работы. Проверка на заводской брак.">
   <meta property="og:title" content="Оборудование сломалось в первый день — как доказать заводской брак">
   <meta property="og:description" content="Промышленное оборудование сломалось в первый день работы. Проверка на заводской брак.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/oborudovanie-slamalos-v-pervyy-den/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/oborudovanie-slamalos-v-pervyy-den/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <script type="application/ld+json">
 {
@@ -47,7 +47,7 @@
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   }
 }
@@ -62,19 +62,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Оборудование сломалось в первый день — как доказать заводской брак",
-      "item": "https://objektiv-expert.ru/blog/oborudovanie-slamalos-v-pervyy-den/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/oborudovanie-slamalos-v-pervyy-den/"
     }
   ]
 }

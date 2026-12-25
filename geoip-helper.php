@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * Helper для интеграции GeoIP в сервисные страницы
  * Включает: определение города, SEO-данные, GeoIP-баннер, блок удалённой экспертизы
@@ -13,7 +13,7 @@
 
 // Подключаем BreadcrumbHelper
 if (!class_exists('BreadcrumbHelper')) {
-    require_once __DIR__ . '/../breadcrumb-helper.php';
+    require_once __DIR__ . '/breadcrumb-helper.php';
 }
 
 class GeoIPHelper
@@ -31,11 +31,11 @@ class GeoIPHelper
         $this->pageTitle = $pageTitle;
         $this->pageDescription = $pageDescription;
         $this->pageOgTitle = $pageOgTitle ?? $pageTitle;
-        $this->pageCanonical = 'https://objektiv-expert.ru' . $_SERVER['REQUEST_URI'] ?? '/';
+        $this->pageCanonical = 'https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf' . $_SERVER['REQUEST_URI'] ?? '/';
         
         // Определяем город
         if (!class_exists('GeoIPDetector')) {
-            require_once __DIR__ . '/../geoip.php';
+            require_once __DIR__ . '/geoip.php';
         }
         
         $this->city = GeoIPDetector::detectCity();
@@ -74,9 +74,9 @@ class GeoIPHelper
   <meta property="og:type" content="website">
   <meta property="og:url" content="<?php echo $this->pageCanonical; ?>">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="stylesheet" href="/assets/css/components/geoip.css?v=1">
   <link rel="stylesheet" href="/assets/css/pages/remote-expertise.css?v=1">
   
@@ -90,7 +90,7 @@ class GeoIPHelper
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",

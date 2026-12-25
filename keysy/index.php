@@ -17,15 +17,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/keysy/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/keysy/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кейсы — Независимая экспертиза в Барнауле</title>
   <meta name="description" content="Подтверждённые кейсы. Публикуем с реквизитами: ситуация > вопрос > что установил эксперт > что решил суд.">
   <meta property="og:title" content="Кейсы — Независимая экспертиза">
   <meta property="og:description" content="Реальные кейсы судебных экспертиз. Результаты и отзывы.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/keysy/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/keysy/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">

@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Страховая занизила выплату по ОСАГО — как получить полную сумму', 'Проверим расчёт страховой по ОСАГО, найдём занижения в стоимости ремонта и УТС. Средний прирост выплаты: +180 000 ₽.'); $article->setCategory('Авто'); ?>
+﻿<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Страховая занизила выплату по ОСАГО — как получить полную сумму', 'Проверим расчёт страховой по ОСАГО, найдём занижения в стоимости ремонта и УТС. Средний прирост выплаты: +180 000 ₽.'); $article->setCategory('Авто'); ?>
 <?php require_once __DIR__ . '/../../howto-helper.php'; $howto = new HowToHelper('Как получить полную выплату по ОСАГО', 'Пошаговая инструкция по получению полной выплаты по ОСАГО через независимую экспертизу.', 'PT30M');
 $howto->addStep('Получить страховое заключение', 'Запросите акт осмотра и расчет у страховой компании.');
 $howto->addStep('Провести независимую экспертизу', 'Проверьте расчет по рыночным ценам.');
@@ -25,18 +25,18 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-poluchit-vyplatu-po-osago/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Страховая занизила выплату по ОСАГО — как получить полную сумму — Объектив-Эксперт</title>
   <meta name="description" content="Проверим расчёт страховой по ОСАГО, найдём занижения в стоимости ремонта и УТС. Средний прирост выплаты: +180 000 ₽.">
   <meta property="og:title" content="Страховая занизила выплату по ОСАГО — как получить полную сумму">
   <meta property="og:description" content="Проверим расчёт страховой по ОСАГО, найдём занижения в стоимости ремонта и УТС. Средний прирост выплаты: +180 000 ₽.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-poluchit-vyplatu-po-osago/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -68,7 +68,7 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   }
 }
@@ -85,19 +85,19 @@ $howto->addStep('Обратиться в суд', 'Взыщите разницу
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Страховая занизила выплату по ОСАГО",
-      "item": "https://objektiv-expert.ru/blog/kak-poluchit-vyplatu-po-osago/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kak-poluchit-vyplatu-po-osago/"
     }
   ]
 }

@@ -17,15 +17,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/politika/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/politika/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Политика конфиденциальности — Независимая экспертиза</title>
   <meta name="description" content="Политика конфиденциальности центра независимых экспертиз Независимая экспертиза. Соответствие 152-ФЗ о персональных данных.">
   <meta property="og:title" content="Политика конфиденциальности — Независимая экспертиза">
   <meta property="og:description" content="Политика конфиденциальности. Соответствие 152-ФЗ.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/politika/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/politika/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">

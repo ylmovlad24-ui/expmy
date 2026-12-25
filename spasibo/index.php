@@ -17,15 +17,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/spasibo/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/spasibo/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Спасибо за заявку — Независимая экспертиза</title>
   <meta name="description" content="Спасибо за обращение! Мы свяжемся с вами в течение 15 минут в рабочее время. Бесплатная консультация по всем вопросам экспертиз.">
   <meta property="og:title" content="Спасибо — Независимая экспертиза">
   <meta property="og:description" content="Спасибо за обращение! Мы свяжемся с вами в ближайшее время.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/spasibo/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/spasibo/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">

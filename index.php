@@ -14,18 +14,18 @@
     ym(103560259, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
   <!-- /Yandex.Metrika counter -->
-  <link rel="canonical" href="https://objektiv-expert.ru/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Независимая экспертиза в Барнауле — автотехническая, товароведческая, рецензия</title>
   <meta name="description" content="Центр независимых технических экспертиз в Барнауле — автотехнические и товароведческие экспертизы, рецензирование по ФЗ-73. Работаем с 2016 года.">
   <meta property="og:title" content="Независимая экспертиза в Барнауле — автотехническая, товароведческая, рецензия">
   <meta property="og:description" content="Центр независимых технических экспертиз в Барнауле: автотехническая, товароведческая экспертиза и рецензирование по ФЗ-73. Заключения, которые принимают все суды РФ.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
-  <meta property="og:url" content="https://objektiv-expert.ru/">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/">
   <meta property="og:locale" content="ru_RU">
   <script type="application/ld+json">
 {
@@ -57,13 +57,13 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://objektiv-expert.ru/#organization",
+      "@id": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/#organization",
       "name": "Центр независимых экспертиз «Объектив-Эксперт»",
-      "url": "https://objektiv-expert.ru/",
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/",
       "telephone": "+79059830969",
       "email": "896675@bk.ru",
       "foundingDate": "2016",
-      "logo": "https://objektiv-expert.ru/assets/logo.png",
+      "logo": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -81,10 +81,10 @@
     },
     {
       "@type": "LocalBusiness",
-      "@id": "https://objektiv-expert.ru/#localbusiness",
+      "@id": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/#localbusiness",
       "name": "Центр независимых экспертиз «Объектив-Эксперт»",
-      "image": "https://objektiv-expert.ru/assets/og-image-1200x630.jpg",
-      "url": "https://objektiv-expert.ru/",
+      "image": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg",
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/",
       "telephone": "+79059830969",
       "email": "896675@bk.ru",
       "address": {
@@ -134,7 +134,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     }
   ]
 }
@@ -284,7 +284,7 @@
             <h3>Исследование промышленных (непродовольственных) товаров, в том числе с целью проведения их оценки</h3>
             <p class="service-card-new__tagline">Доказываем брак или подделку</p>
             <p class="service-card-new__desc">Комплектующие и запасные части для машин и оборудования. Проверяем подлинность, состав, соответствие ГОСТ. 11–15 конкретных ответов.</p>
-            <a href="/tovarovedcheskaya-b2b/" class="service-card-new__link">Подробнее →</a>
+            <a href="/tovarovedcheskaya/" class="service-card-new__link">Подробнее →</a>
           </div>
         </div>
       </div>

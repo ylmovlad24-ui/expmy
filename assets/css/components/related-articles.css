@@ -51,6 +51,10 @@
   border-left: 4px solid #8e44ad;
 }
 
+.related-articles__card--vnesudeb {
+  border-left: 4px solid #dc3545;
+}
+
 .related-articles__category {
   display: inline-block;
   font-size: 11px;
@@ -75,6 +79,11 @@
 .related-articles__card--review .related-articles__category {
   background: rgba(142, 68, 173, 0.1);
   color: #8e44ad;
+}
+
+.related-articles__card--vnesudeb .related-articles__category {
+  background: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
 }
 
 .related-articles__card-title {

@@ -17,15 +17,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.rurecenzii-dlya-yuristov/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acfrecenzii-dlya-yuristov/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Рецензии для юристов — Независимая экспертиза</title>
   <meta name="description" content="Рецензии на экспертизы для юридических компаний. Разовый, поток, White Label. Бесплатная оценка материалов.">
   <meta property="og:title" content="Рецензии для юристов — Независимая экспертиза">
   <meta property="og:description" content="Рецензия на заключение судебного эксперта для юристов. Оценка качества и обоснованности.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.rurecenzii-dlya-yuristov/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acfrecenzii-dlya-yuristov/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@
   "name": "Рецензии для юристов — Независимая экспертиза",
   "description": "Рецензия на заключение судебного эксперта для юристов. Оценка качества и обоснованности.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",

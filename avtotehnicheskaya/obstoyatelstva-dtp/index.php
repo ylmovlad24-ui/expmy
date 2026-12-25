@@ -21,8 +21,8 @@
 
   <?php $geo->renderHead(); ?>
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/obstoyatelstva-dtp/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotehnicheskaya/obstoyatelstva-dtp/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@
   "name": "Автотехническая экспертиза — Независимая экспертиза",
   "description": "Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, следы на ТС и месте ДТП, техническое состояние дороги. 4 вида САТЭ.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -235,11 +235,11 @@
       </div>
     </section>
 
-    <?php $exclude_slug = 'obstoyatelstva-dtp'; include '../../components/avtotech-common/kak-issleduetsya.php'; ?>
-    <?php include '../../components/avtotech-common/ishodnye-dannie.php'; ?>
-    <?php include '../../components/avtotech-common/directions.php'; ?>
-    <?php include '../../components/avtotech-common/etapy.php'; ?>
-    <?php include '../../components/avtotech-common/faq.php'; ?>
+    <?php $exclude_slug = 'obstoyatelstva-dtp'; include '../components/avtotech-common/kak-issleduetsya.php'; ?>
+    <?php include '../components/avtotech-common/ishodnye-dannie.php'; ?>
+    <?php include '../components/avtotech-common/directions.php'; ?>
+    <?php include '../components/avtotech-common/etapy.php'; ?>
+    <?php include '../components/avtotech-common/faq.php'; ?>
 
     <?php $serviceArticles->add('blog/dtp-ne-vinovat-vmensyayut/', 'В ДТП виноваты не вы — но вменяют'); ?>
     <?php $serviceArticles->add('blog/ne-uspel-zatormozhit/', 'Не успел затормозить — как доказать что не виноват'); ?>

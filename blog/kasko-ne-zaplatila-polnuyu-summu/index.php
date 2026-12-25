@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Страховая по КАСКО не заплатила полную сумму — что делать', 'Страховая по КАСКО занизила выплату. Проверим расчёт, найдём занижения, поможем получить полную сумму.'); $article->setCategory('Авто'); ?>
+﻿<?php require_once __DIR__ . '/../../article-helper.php'; $article = new ArticleHelper('Страховая по КАСКО не заплатила полную сумму — что делать', 'Страховая по КАСКО занизила выплату. Проверим расчёт, найдём занижения, поможем получить полную сумму.'); $article->setCategory('Авто'); ?>
 <?php require_once __DIR__ . '/../../related-articles-helper.php'; $related = new RelatedArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -18,18 +18,18 @@
   </script>
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/blog/kasko-ne-zaplatila-polnuyu-summu/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kasko-ne-zaplatila-polnuyu-summu/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Страховая по КАСКО не заплатила полную сумму — что делать — Объектив-Эксперт</title>
   <meta name="description" content="Страховая по КАСКО занизила выплату. Проверим расчёт, найдём занижения, поможем получить полную сумму.">
   <meta property="og:title" content="Страховая по КАСКО не заплатила полную сумму — что делать">
   <meta property="og:description" content="Страховая по КАСКО занизила выплату. Проверим расчёт, найдём занижения, поможем получить полную сумму.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://objektiv-expert.ru/blog/kasko-ne-zaplatila-polnuyu-summu/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kasko-ne-zaplatila-polnuyu-summu/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <script type="application/ld+json">
 {
@@ -47,7 +47,7 @@
     "name": "Объектив-Эксперт",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://objektiv-expert.ru/assets/logo.png"
+      "url": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/logo.png"
     }
   }
 }
@@ -62,19 +62,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Блог",
-      "item": "https://objektiv-expert.ru/blog/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Страховая по КАСКО не заплатила полную сумму — что делать",
-      "item": "https://objektiv-expert.ru/blog/kasko-ne-zaplatila-polnuyu-summu/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/blog/kasko-ne-zaplatila-polnuyu-summu/"
     }
   ]
 }

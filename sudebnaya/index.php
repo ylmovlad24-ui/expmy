@@ -17,7 +17,7 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/sudebnaya/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sudebnaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Судебная экспертиза в Барнауле — назначение, ходатайство, защита</title>
   <meta name="description" content="Судебная экспертиза в Барнауле: ходатайство о назначении, гарантийное письмо, депозит суда, защита в заседании. Автотехническая, товароведческая.">
@@ -25,10 +25,10 @@
   <meta property="og:description" content="Судебная экспертиза в Барнауле: ходатайство о назначении, гарантийное письмо, депозит суда, защита в заседании. Автотехническая, товароведческая.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:url" content="https://objektiv-expert.ru/sudebnaya/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sudebnaya/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,19 +79,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Услуги",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Судебная экспертиза",
-      "item": "https://objektiv-expert.ru/sudebnaya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/sudebnaya/"
     }
   ]
 }

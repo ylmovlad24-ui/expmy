@@ -44,6 +44,32 @@ class GeoIPDetector
     }
 
     /**
+     * HTTP GET запрос
+     */
+    private static function httpGet(string $url, int $timeout = 3): string|false
+    {
+        if (!function_exists('curl_init')) {
+            // Fallback: file_get_contents
+            $context = stream_context_create([
+                'http' => [
+                    'timeout' => $timeout,
+                    'ignore_errors' => true,
+                ],
+            ]);
+            return @file_get_contents($url, false, $context);
+        }
+
+        $ch = curl_init();
+        curl_setopt($ch, CURLOPT_URL, $url);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_TIMEOUT, $timeout);
+        curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+        $response = curl_exec($ch);
+        curl_close($ch);
+        return $response;
+    }
+
+    /**
      * Определить город по IP
      * Использует бесплатный API ipapi.co (бесплатно без ключа, до 1000 запросов/день)
      */

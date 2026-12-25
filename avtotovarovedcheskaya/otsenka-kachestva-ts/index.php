@@ -18,15 +18,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/avtotovarovedcheskaya/otsenka-kachestva-ts/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotovarovedcheskaya/otsenka-kachestva-ts/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Оценка качества автомобиля в Барнауле — проверка перед покупкой</title>
   <meta name="description" content="Оценка качества автомобиля в Барнауле: заводской брак, дефекты сборки, комплектация. Проверка перед покупкой.">
   <meta property="og:title" content="Оценка качества автомобиля в Барнауле — проверка перед покупкой">
   <meta property="og:description" content="Оценка качества автомобиля в Барнауле: заводской брак, дефекты сборки, комплектация. Проверка перед покупкой.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotovarovedcheskaya/otsenka-kachestva-ts/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotovarovedcheskaya/otsenka-kachestva-ts/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -140,15 +140,15 @@
       </div>
     </section>
 
-    <?php $exclude_slug = 'otsenka-kachestva-ts'; include '../../components/avtotovarovedcheskaya-common/kak-issleduetsya.php'; ?>
+    <?php $exclude_slug = 'otsenka-kachestva-ts'; include '../components/avtotovarovedcheskaya-common/kak-issleduetsya.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/ishodnye-danniye.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/ishodnye-danniye.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/directions.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/directions.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/etapy.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/etapy.php'; ?>
 
-    <?php include '../../components/avtotovarovedcheskaya-common/faq.php'; ?>
+    <?php include '../components/avtotovarovedcheskaya-common/faq.php'; ?>
     <?php $geo->renderRemoteSection(); ?>
 
 

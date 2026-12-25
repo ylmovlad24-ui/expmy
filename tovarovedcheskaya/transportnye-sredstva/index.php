@@ -20,15 +20,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/tovarovedcheskaya/transportnye-sredstva/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/tovarovedcheskaya/transportnye-sredstva/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Товароведческая экспертиза автомобилей в Барнауле — проверка запчастей</title>
   <meta name="description" content="Товароведческая экспертиза автомобилей в Барнауле: пробег, запчасти, подлинность. Проверка перед покупкой.">
   <meta property="og:title" content="Товароведческая экспертиза автомобилей в Барнауле — проверка запчастей">
   <meta property="og:description" content="Товароведческая экспертиза автомобилей в Барнауле: пробег, запчасти, подлинность. Проверка перед покупкой.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/tovarovedcheskaya/transportnye-sredstva/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/tovarovedcheskaya/transportnye-sredstva/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -54,7 +54,7 @@
   "name": "Товароведческая экспертиза — Независимая экспертиза",
   "description": "Товароведческая экспертиза: качество товаров, состав, маркировка, подделка. Экспертиза транспортных средств, строительных товаров, оборудования.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -345,11 +345,11 @@
 
     </section>
 
-    <?php $exclude_slug = 'transportnye-sredstva'; include '../../components/tovarovedcheskaya-common/kak-issleduetsya.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/ishodnye-danniye.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/directions.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/etapy.php'; ?>
-    <?php include '../../components/tovarovedcheskaya-common/faq.php'; ?>
+    <?php $exclude_slug = 'transportnye-sredstva'; include '../components/tovarovedcheskaya-common/kak-issleduetsya.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/ishodnye-danniye.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/directions.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/etapy.php'; ?>
+    <?php include '../components/tovarovedcheskaya-common/faq.php'; ?>
     <?php $faq->addQuestion('Сколько стоит экспертиза транспортного средства?', 'Стоимость товароведческой экспертизы транспортных средств начинается от 10 000 ₽. Цена зависит от типа ТС (легковой автомобиль, грузовой, спецтехника).'); ?>
     <?php $faq->addQuestion('Можно ли проверить товар после покупки?', 'Да, мы проводим экспертизу качества товаров, купленных в магазинах. Проверим на наличие дефектов, соответствие описанию и стандартам.'); ?>
     <?php $serviceArticles->add('blog/kak-proverit-mashinu-pered-pokupkoy/', 'Как проверить машину перед покупкой'); ?>

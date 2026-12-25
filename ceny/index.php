@@ -17,18 +17,18 @@
   <!-- /Yandex.Metrika counter -->
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="canonical" href="https://objektiv-expert.ru/ceny/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/ceny/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Цены на экспертизу — Стоимость по нормо-часам | Объектив-Эксперт</title>
   <meta name="description" content="Стоимость экспертизы по нормо-часам × ставка 1 500 ₽. Как в РФЦСЭ — прозрачно и воспроизводимо. Судебные и внесудебные экспертизы.">
   <meta property="og:title" content="Цены на экспертизу — Стоимость по нормо-часам | Объектив-Эксперт">
   <meta property="og:description" content="Стоимость экспертизы по нормо-часам × ставка 1 500 ₽. Как в РФЦСЭ — прозрачно и воспроизводимо.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/ceny/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/ceny/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

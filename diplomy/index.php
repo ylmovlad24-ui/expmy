@@ -16,14 +16,14 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/diplomy/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/diplomy/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Дипломы и сертификаты — Независимая экспертиза</title>
   <meta name="description" content="Дипломы и сертификаты экспертов Независимая экспертиза. Подтверждение квалификации и профессиональной подготовки в Барнауле.">
   <meta property="og:title" content="Дипломы и сертификаты — Независимая экспертиза">
   <meta property="og:description" content="Дипломы и сертификаты экспертов Независимая экспертиза. Подтверждение квалификации и профессиональной подготовки в Барнауле.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/diplomy/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/diplomy/">
   <meta property="og:locale" content="ru_RU">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">

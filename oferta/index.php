@@ -17,15 +17,15 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/oferta/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/oferta/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Публичная оферта — Независимая экспертиза</title>
   <meta name="description" content="Публичная оферта на оказание услуг независимой экспертизы в Барнауле. Условия, порядок заключения договора.">
   <meta property="og:title" content="Публичная оферта — Независимая экспертиза">
   <meta property="og:description" content="Публичная оферта на оказание услуг судебной и внесудебной экспертизы.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/oferta/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/oferta/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">

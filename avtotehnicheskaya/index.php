@@ -2,8 +2,8 @@
 require_once __DIR__ . '/../geoip-helper.php';
 $geo = new GeoIPHelper('Автотехническая экспертиза', 'Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, трасология. Судебная и внесудебная. Эксперты в реестре Минюста.');
 ?>
-<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
-<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
+<?php require_once __DIR__ . '/../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -25,11 +25,11 @@ $geo = new GeoIPHelper('Автотехническая экспертиза', '�
 
   <?php $geo->renderHead(); ?>
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/avtotehnicheskaya/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/avtotehnicheskaya/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -213,7 +213,6 @@ $geo = new GeoIPHelper('Автотехническая экспертиза', '�
 
   <script src="/assets/js/lib/utils.js" defer></script>
     <script src="/assets/js/modules/burger.js" defer></script>
-$1
   <script src="/assets/js/modules/smooth-scroll.js" defer></script>
   <script src="/assets/js/modules/scroll-animations.js" defer></script>
   <script src="/assets/js/modules/path-utils.js" defer></script>

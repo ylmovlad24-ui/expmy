@@ -17,18 +17,18 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/o-kompanii/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/o-kompanii/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>О компании — Независимая экспертиза в Барнауле</title>
   <meta name="description" content="Центр независимых экспертиз в Барнауле — 8 аттестованных экспертов, 10+ лет опыта, заключения принимают все суды РФ.">
   <meta property="og:title" content="О компании — Независимая экспертиза в Барнауле">
   <meta property="og:description" content="Центр независимых экспертиз в Барнауле — 8 аттестованных экспертов, 10+ лет опыта, заключения принимают все суды РФ.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/o-kompanii/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/o-kompanii/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -75,13 +75,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "О компании",
-      "item": "https://objektiv-expert.ru/o-kompanii/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/o-kompanii/"
     }
   ]
 }

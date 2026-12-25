@@ -17,18 +17,18 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/vnesudebnaya/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/vnesudebnaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Внесудебная экспертиза в Барнауле — объективная оценка для претензии</title>
   <meta name="description" content="Внесудебная экспертиза в Барнауле и Алтайском крае: объективная оценка для претензии и суда. Автотехническая, товароведческая. Заключение с расчётами.">
   <meta property="og:title" content="Внесудебная экспертиза в Барнауле — объективная оценка для претензии">
   <meta property="og:description" content="Внесудебная экспертиза в Барнауле и Алтайском крае: объективная оценка для претензии и суда. Автотехническая, товароведческая. Заключение с расчётами.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/vnesudebnaya/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/vnesudebnaya/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -72,11 +72,11 @@
   <meta property="og:title" content="Внесудебная экспертиза — Независимая экспертиза">
   <meta property="og:description" content="Независимая внесудебная экспертиза: объективная оценка на строго научной основе.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/vnesudebnaya/">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/vnesudebnaya/">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <!-- BreadcrumbList -->
   <script type="application/ld+json">
@@ -88,19 +88,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Услуги",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Внесудебная экспертиза",
-      "item": "https://objektiv-expert.ru/vnesudebnaya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/vnesudebnaya/"
     }
   ]
 }

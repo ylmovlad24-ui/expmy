@@ -17,15 +17,15 @@
   <!-- /Yandex.Metrika counter -->
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="canonical" href="https://objektiv-expert.ru/kontakty/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/kontakty/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Контакты — Независимая экспертиза в Барнауле | Объектив-Эксперт</title>
   <meta name="description" content="Контакты центра независимых экспертиз Объектив-Эксперт в Барнауле. Телефон: +7 (905) 983-09-69, WhatsApp, Telegram, email. Бесплатная консультация.">
   <meta property="og:title" content="Контакты — Независимая экспертиза | Объектив-Эксперт">
   <meta property="og:description" content="Центр независимых экспертиз в Барнауле. Телефон: +7 (905) 983-09-69, WhatsApp, Telegram. Бесплатная консультация.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/kontakty/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/kontakty/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,13 +72,13 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Контакты",
-      "item": "https://objektiv-expert.ru/kontakty/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/kontakty/"
     }
   ]
 }

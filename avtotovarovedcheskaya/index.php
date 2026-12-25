@@ -1,6 +1,6 @@
 ﻿<?php require_once __DIR__ . '/../geoip-helper.php'; $geo = new GeoIPHelper('Автотовароведческая экспертиза', 'Автотовароведческая экспертиза: стоимость ТС, ремонт, УТС, износ. В рамках ОСАГО и КАСКО. Судебная и внесудебная.'); ?>
-<?php require_once __DIR__ . '/../../faq-helper.php'; $faq = new FAQHelper(); ?>
-<?php require_once __DIR__ . '/../../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
+<?php require_once __DIR__ . '/../faq-helper.php'; $faq = new FAQHelper(); ?>
+<?php require_once __DIR__ . '/../service-articles-helper.php'; $serviceArticles = new ServiceArticlesHelper(); ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -44,7 +44,7 @@
   "name": "Автотовароведческая экспертиза — Независимая экспертиза",
   "description": "Судебная автотовароведческая экспертиза: качество ТС, соответствие описанию, последствия ДТП, ремонт. 3 вида САТЭ.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",

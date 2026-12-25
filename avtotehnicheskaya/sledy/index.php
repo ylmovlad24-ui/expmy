@@ -43,7 +43,7 @@
   "name": "Автотехническая экспертиза — Независимая экспертиза",
   "description": "Судебная автотехническая экспертиза: обстоятельства ДТП, техническое состояние ТС, следы на ТС и месте ДТП, техническое состояние дороги. 4 вида САТЭ.",
   "telephone": "+79059830969",
-  "email": "info@objektiv-expert.ru",
+  "email": "info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "пер. Прудской, д. 69а, оф. 67",
@@ -205,15 +205,15 @@
       </div>
     </section>
 
-    <?php $exclude_slug = 'sledy'; include '../../components/avtotech-common/kak-issleduetsya.php'; ?>
+    <?php $exclude_slug = 'sledy'; include '../components/avtotech-common/kak-issleduetsya.php'; ?>
 
-    <?php include '../../components/avtotech-common/ishodnye-dannie.php'; ?>
+    <?php include '../components/avtotech-common/ishodnye-dannie.php'; ?>
 
-    <?php include '../../components/avtotech-common/directions.php'; ?>
+    <?php include '../components/avtotech-common/directions.php'; ?>
 
-    <?php include '../../components/avtotech-common/etapy.php'; ?>
+    <?php include '../components/avtotech-common/etapy.php'; ?>
 
-    <?php include '../../components/avtotech-common/faq.php'; ?>
+    <?php include '../components/avtotech-common/faq.php'; ?>
 
     <?php $geo->renderRemoteSection(); ?>
 

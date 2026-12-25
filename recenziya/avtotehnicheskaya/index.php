@@ -17,18 +17,18 @@
   
   <!-- /Yandex.Metrika counter -->
 
-  <link rel="canonical" href="https://objektiv-expert.ru/recenziya/avtotehnicheskaya/">
+  <link rel="canonical" href="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/avtotehnicheskaya/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Рецензия на автотехническую экспертизу — проверка расчётов | Объектив-Эксперт</title>
   <meta name="description" content="Рецензия на автотехническую экспертизу: проверка расчёта скорости, тормозного пути, возможности избежать столкновения. 110+ критериев. Дистанционно по всей России.">
   <meta property="og:title" content="Рецензия на автотехническую экспертизу — проверка расчётов | Объектив-Эксперт">
   <meta property="og:description" content="Рецензия на автотехническую экспертизу: проверка расчёта скорости, тормозного пути, возможности избежать столкновения. 110+ критериев.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://objektiv-expert.ru/recenziya/avtotehnicheskaya/">
-  <meta property="og:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta property="og:url" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/avtotehnicheskaya/">
+  <meta property="og:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://objektiv-expert.ru/assets/og-image-1200x630.jpg">
+  <meta name="twitter:image" content="https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/assets/og-image-1200x630.jpg">
 
   <link rel="stylesheet" href="/assets/css/components/header.css?v=9">
   <link rel="stylesheet" href="/assets/css/components/footer.css?v=9">
@@ -57,19 +57,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Главная",
-      "item": "https://objektiv-expert.ru/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Рецензия",
-      "item": "https://objektiv-expert.ru/recenziya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Рецензия на автотехническую экспертизу",
-      "item": "https://objektiv-expert.ru/recenziya/avtotehnicheskaya/"
+      "item": "https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf/recenziya/avtotehnicheskaya/"
     }
   ]
 }

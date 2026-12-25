@@ -3,7 +3,7 @@
  * Helper для добавления блока "Смотрите также" в статьи блога
  * 
  * Использование:
- * require_once __DIR__ . '/../related-articles-helper.php';
+ * require_once __DIR__ . '/related-articles-helper.php';
  * $related = new RelatedArticlesHelper();
  * $related->add('blog/kak-proverit-mashinu-pered-pokupkoy/', 'Как проверить машину перед покупкой — чек-лист', 'auto');
  * $related->add('blog/strahovaya-otkazala-v-vyplate/', 'Страховая отказала в выплате — что делать', 'auto');
@@ -13,7 +13,7 @@
 class RelatedArticlesHelper
 {
     private $articles = [];
-    private $baseUrl = 'https://objektiv-expert.ru';
+    private $baseUrl = 'https://xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf';
 
     public function add(string $slug, string $title, string $category = 'auto')
     {

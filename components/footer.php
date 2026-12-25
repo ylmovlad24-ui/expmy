@@ -15,7 +15,7 @@
         
         <address class="footer__contact-info">
           <a href="tel:+79059830969" class="footer__contact-link">+7 (905) 983-09-69</a>
-          <a href="mailto:info@objektiv-expert.ru" class="footer__contact-link">info@objektiv-expert.ru</a>
+          <a href="mailto:info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf" class="footer__contact-link">info@xn----7sbabhqelfgadyzi6bskfx9tpb.xn--p1acf</a>
           <p class="footer__address">г. Барнаул, пер. Прудской, д. 69а, оф. 67</p>
           <p class="footer__hours">Пн–Пт: 9:00–17:00</p>
         </address>
